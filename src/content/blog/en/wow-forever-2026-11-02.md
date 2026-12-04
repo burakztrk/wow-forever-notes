@@ -51,7 +51,7 @@ Blizzard posted the development notes for everything changed since the October 1
   - New 1-point talent Predatory Discipline (row 4, column 3, replaces Shifting Power): :tip[Ferocious Bite] no longer converts extra Energy into damage but still deals bonus damage from excess Energy.
   - :tip[Predatory Strikes] moves to column 1, Natural Instinct to column 4, and :tip[Rend and Tear] to column 1 with a larger bonus of 3/6/9/12/15% (was 2/4/6/8/10%).
   - :tip[Leader of the Pack]'s critical strike bonus again applies to all crits and does not stack with Moonkin Aura.
-  - :tip[Berserk] is removed. Primal Bite takes its place on row 7, requires :tip[Leader of the Pack] and has 3 ranks. Shifting Power becomes a 1-point row 7 talent requiring Predatory Discipline, giving one Bear-focused and one Cat-focused 31-point talent.
+  - Berserk is removed. Primal Bite takes its place on row 7, requires :tip[Leader of the Pack] and has 3 ranks. Shifting Power becomes a 1-point row 7 talent requiring Predatory Discipline, giving one Bear-focused and one Cat-focused 31-point talent.
 - **Restoration:**
   - Furor moves to Feral (swap with :tip[Heart of the Wild]); Reflection and Subtlety swap rows.
   - :tip[Naturalist] now raises all damage by 2/4/6/8/10% (was 1/2/3/4/5%) and reduces :tip[Wild Growth]{class=druid}'s cast time by 0.1 to 0.5 seconds.
@@ -161,9 +161,9 @@ Blizzard posted the development notes for everything changed since the October 1
 ::class[Shaman]
 
 - :tip[Windfury Weapon] and :tip[Windfury Totem] now show an extra weapon swing animation.
-- :tip[Totemic Projection] is renamed Totemic Call: it teleports your totems to you, with a 30 second cooldown.
+- Totemic Projection is renamed Totemic Call: it teleports your totems to you, with a 30 second cooldown.
 - :tip[Lightning Bolt] base damage rises on all ranks (max rank +80%, roughly 78% of the Classic Era base with a shorter cast). :tip[Chain Lightning]'s cast is 2.5 seconds, with about 145% of :tip[Lightning Bolt]'s base damage and about 225% of its mana cost. Shock base damage returns to Classic Era values.
-- **Elemental:** :tip[Lightning Overload] gives 10/20/30% (was 3/7/10%). :tip[Lava Burst] is removed and replaced by :tip[Call of Thunder] (+5% crit for :tip[Lightning Bolt] and :tip[Chain Lightning]). :tip[Elemental Mastery]{class=shaman} is renamed Lightning Mastery. :tip[Elemental Reach] no longer affects :tip[Totemic Projection].
+- **Elemental:** :tip[Lightning Overload] gives 10/20/30% (was 3/7/10%). Lava Burst is removed and replaced by :tip[Call of Thunder] (+5% crit for :tip[Lightning Bolt] and :tip[Chain Lightning]). Elemental Mastery is renamed Lightning Mastery. :tip[Elemental Reach] no longer affects Totemic Projection.
 - **Enhancement:** :tip[Improved Ghost Wolf] moves to row 4. :tip[Maelstrom Weapon] proc chance doubles. :tip[Stormstrike]{class=shaman} deals 150% normalized weapon damage with a 6 second cooldown. :tip[Mental Dexterity] gives 50/100/150% of Intellect as attack power. :tip[Flurry]{class=shaman} gives 6 to 30% attack speed.
 - **Restoration:** :tip[Riptide]{class=shaman} costs about 40% less mana, has a 12 second cooldown (was 6) and no longer heals up front, only over time.
 

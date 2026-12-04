@@ -67,7 +67,7 @@ Build 70707 (30 Ekim) o gün resmi bir post olmadan geldi. Aşağıdaki değişi
   - :tip[Ferocious Bite]'a 24. seviyede yeni bir Rank 1 geliyor; :tip[Lacerate]{class=druid} talent oldu ve 25. ile 34. seviyede öğrenilen yeni rank'ler aldı.
   - Karşılaştırmada Primal Bite 60. seviyede öğreniliyor ve 7. satıra taşındı.
   - Shifting Power'ın bekleme süresi 16'dan 8 saniyeye düştü.
-  - :tip[Berserk] kaldırıldı. Yeni talent Predatory Discipline. :tip[Enrage]{class=druid} ve :tip[Heart of the Wild] ağaç değiştirdi (:tip[Heart of the Wild] Restoration'a gitti).
+  - Berserk kaldırıldı. Yeni talent Predatory Discipline. :tip[Enrage]{class=druid} ve :tip[Heart of the Wild] ağaç değiştirdi (:tip[Heart of the Wild] Restoration'a gitti).
 - Restoration:
   - :tip[Wild Growth]{class=druid} artık anlık değil; 3 saniyelik büyü süresi var.
   - :tip[Naturalist] ikinci bir büyünün süresini de kısaltıyor ve hasarı %10 artırıyor (önceden %5).

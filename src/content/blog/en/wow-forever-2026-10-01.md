@@ -27,7 +27,7 @@ The WoW Forever Beta realm was updated to build **1.60.1.70170** following the O
   - :talent[Booming Voice] now increases the area of effect of shouts by 10% to 50% and reduces their Rage cost by 5% to 25%.
   - New Talent Lingering Rage in Row 2 of Fury: increases the time before Rage begins to decay when leaving combat by 2 to 10 seconds.
   - New Talent Furious Precision in Row 3 of Fury: increases chance to hit with off-hand attacks by 4%/7%/10%.
-  - :talent[Raging Blow] now reduces the Rage cost of :spell[Cleave] and :spell[Whirlwind] by 3. Whirlwind now always strikes with both weapons without requiring a talent point.
+  - Raging Blow now reduces the Rage cost of :spell[Cleave] and :spell[Whirlwind] by 3. Whirlwind now always strikes with both weapons without requiring a talent point.
   - :talent[Flurry]{class=warrior} now requires :talent[Death Wish] instead of :talent[Enrage]{class=warrior}.
   - New Talent Gore Drinker in Row 6 of Fury.
   - :spell[Berserker Rage] is now available at level 30 (was 32).

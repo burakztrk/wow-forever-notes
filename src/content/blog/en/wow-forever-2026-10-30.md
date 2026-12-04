@@ -67,7 +67,7 @@ Build 70707 (October 30) came with no official post that day. The changes below 
   - :tip[Ferocious Bite] gets a new Rank 1 at level 24, and :tip[Lacerate]{class=druid} becomes a talent with new ranks learned at levels 25 and 34.
   - Primal Bite is now learned at level 60 in the comparison and moves to row 7.
   - Shifting Power's cooldown drops from 16 to 8 seconds.
-  - :tip[Berserk] is removed. New talent Predatory Discipline. :tip[Enrage]{class=druid} and :tip[Heart of the Wild] change trees (:tip[Heart of the Wild] goes to Restoration).
+  - Berserk is removed. New talent Predatory Discipline. :tip[Enrage]{class=druid} and :tip[Heart of the Wild] change trees (:tip[Heart of the Wild] goes to Restoration).
 - Restoration:
   - :tip[Wild Growth]{class=druid} is no longer instant; it has a 3 second cast.
   - :tip[Naturalist] now also shortens the cast time of a second spell and raises damage by 10% (was 5%).
