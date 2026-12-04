@@ -51,7 +51,7 @@ Blizzard, 15 Ekim beta güncellemesinden bu yana değişen her şeyi içeren gel
   - Yeni 1 puanlık talent Predatory Discipline (4. satır, 3. sütun, Shifting Power'ın yerinde): :tip[Ferocious Bite] artık fazla Energy'yi hasara çevirmiyor ama fazla Energy'ye göre ek hasar vermeye devam ediyor.
   - :tip[Predatory Strikes] 1. sütuna, Natural Instinct 4. sütuna taşındı; :tip[Rend and Tear] 1. sütuna taşındı ve bonusu %3/6/9/12/15 oldu (önceden %2/4/6/8/10).
   - :tip[Leader of the Pack]'in kritik bonusu yine tüm kritik vuruşlara uygulanıyor ve Moonkin Aura ile üst üste binmiyor.
-  - :tip[Berserk] talent'ı kaldırıldı. Yerine 7. satırda, :tip[Leader of the Pack] ön koşullu, 3 rank'lik Primal Bite geldi. Shifting Power, Predatory Discipline ön koşullu 7. satır 1 puanlık talent oldu; böylece Feral'in biri Bear, biri Cat odaklı iki 31 puanlık talent'ı var.
+  - Berserk talent'ı kaldırıldı. Yerine 7. satırda, :tip[Leader of the Pack] ön koşullu, 3 rank'lik Primal Bite geldi. Shifting Power, Predatory Discipline ön koşullu 7. satır 1 puanlık talent oldu; böylece Feral'in biri Bear, biri Cat odaklı iki 31 puanlık talent'ı var.
 - **Restoration:**
   - Furor Feral'e taşındı (:tip[Heart of the Wild] ile takas); Reflection ile Subtlety satır değiştirdi.
   - :tip[Naturalist] artık tüm hasarı %2/4/6/8/10 artırıyor (önceden %1/2/3/4/5) ve :tip[Wild Growth]{class=druid}'un büyü süresini 0,1 ila 0,5 saniye kısaltıyor.
@@ -161,9 +161,9 @@ Blizzard, 15 Ekim beta güncellemesinden bu yana değişen her şeyi içeren gel
 ::class[Shaman]
 
 - :tip[Windfury Weapon] ve :tip[Windfury Totem] artık ek bir silah savurma animasyonu gösteriyor.
-- :tip[Totemic Projection]'ın adı Totemic Call oldu: totemleri sana ışınlıyor, bekleme süresi 30 saniye.
+- Totemic Projection'ın adı Totemic Call oldu: totemleri sana ışınlıyor, bekleme süresi 30 saniye.
 - :tip[Lightning Bolt] temel hasarı tüm rank'lerde arttı (maksimum rank +%80, Classic Era temel hasarının yaklaşık %78'i ama daha kısa büyü süresiyle). :tip[Chain Lightning]'in büyü süresi 2,5 saniye, hasarı :tip[Lightning Bolt]'un yaklaşık %145'i, mana maliyeti yaklaşık %225'i. Shock temel hasarları Classic Era değerlerine döndü.
-- **Elemental:** :tip[Lightning Overload] %10/20/30 (önceden %3/7/10). :tip[Lava Burst] kaldırıldı, yerine :tip[Call of Thunder] geldi (:tip[Lightning Bolt] ve :tip[Chain Lightning] kritik şansı +%5). :tip[Elemental Mastery]{class=shaman}'nin adı Lightning Mastery oldu. :tip[Elemental Reach] artık :tip[Totemic Projection]'ı etkilemiyor.
+- **Elemental:** :tip[Lightning Overload] %10/20/30 (önceden %3/7/10). Lava Burst kaldırıldı, yerine :tip[Call of Thunder] geldi (:tip[Lightning Bolt] ve :tip[Chain Lightning] kritik şansı +%5). Elemental Mastery'nin adı Lightning Mastery oldu. :tip[Elemental Reach] artık Totemic Projection'ı etkilemiyor.
 - **Enhancement:** :tip[Improved Ghost Wolf] 4. satıra taşındı. :tip[Maelstrom Weapon] tetiklenme şansı iki katına çıktı. :tip[Stormstrike]{class=shaman} normalize silah hasarının %150'sini vuruyor, bekleme süresi 6 saniye. :tip[Mental Dexterity] Intellect'in %50/100/150'si kadar attack power veriyor. :tip[Flurry]{class=shaman} %6 ila %30 saldırı hızı veriyor.
 - **Restoration:** :tip[Riptide]{class=shaman} yaklaşık %40 daha ucuz, bekleme süresi 12 saniye (önceden 6) ve artık baştan iyileştirmiyor, yalnızca zamanla iyileştiriyor.
 

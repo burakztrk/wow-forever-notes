@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-03T10:12:29.333Z",
-  "build": "1.60.1.70753",
+  "generatedAt": "2026-12-04T20:18:56.313Z",
+  "build": "1.60.1.71139",
   "source": "https://wowforever.wclbox.com/en/zhuanye (新手盒子·魔兽世界无限数据库)",
   "professions": [
     {
@@ -9,7 +9,7 @@
       "icon": "trade_alchemy",
       "kind": "primary",
       "section": "crafting",
-      "newRecipes": 58,
+      "newRecipes": 59,
       "milestones": [
         {
           "skill": 150,
@@ -2054,7 +2054,7 @@
           "id": 279941,
           "name": "Tanning Rack",
           "icon": "inv_10_skinning_leather_rarehide_color1",
-          "skill": 140,
+          "skill": 125,
           "replaces": "Camp Tent",
           "reagents": [
             [
@@ -4254,6 +4254,19 @@
           ]
         },
         {
+          "id": 279961,
+          "name": "Journeyman Campfire Kit",
+          "icon": "inv_camelot_camping_welcomingcampfire",
+          "skill": 90,
+          "reagents": [
+            [
+              11291,
+              1
+            ]
+          ],
+          "blueprint": "Blueprint: Proficient Campfire"
+        },
+        {
           "id": 279957,
           "name": "Cookie's Feast",
           "icon": "inv_cooking_80_majorfeast",
@@ -4273,19 +4286,6 @@
             ]
           ],
           "blueprint": "Blueprint: Cookie Feast"
-        },
-        {
-          "id": 279961,
-          "name": "Journeyman Campfire Kit",
-          "icon": "inv_camelot_camping_welcomingcampfire",
-          "skill": 140,
-          "reagents": [
-            [
-              11291,
-              1
-            ]
-          ],
-          "blueprint": "Blueprint: Proficient Campfire"
         },
         {
           "id": 279974,
@@ -5038,7 +5038,7 @@
       "quality": 1,
       "lines": [
         "Potions",
-        "Use: Restores 70 to 90 HP. (2 min cooldown)",
+        "Use: Restores 88 to 113 HP. (2 min cooldown)",
         "Sell Price: 5c"
       ]
     },
@@ -5048,7 +5048,7 @@
       "quality": 1,
       "lines": [
         "Food & Drink",
-        "Use: Restores 151 mana in 18 seconds. Must remain seated while drinking.",
+        "Use: Restores 191 mana in 18 seconds. Must remain seated while drinking.",
         "Sell Price: 1c"
       ]
     },
@@ -5095,7 +5095,7 @@
       "lines": [
         "Potions",
         "Requires Level 12",
-        "Use: Heals 280 to 360 HP. (2 min cooldown)",
+        "Use: Restores 350 to 450 HP. (2 min cooldown)",
         "Sell Price: 75c"
       ]
     },
@@ -5115,7 +5115,7 @@
       "lines": [
         "Food & Drink",
         "Requires Level 5",
-        "Use: Restores 437 mana in 21 seconds. Must remain seated while drinking.",
+        "Use: Restores 546 mana in 21 seconds. Must remain seated while drinking.",
         "Sell Price: 6c"
       ]
     },
@@ -5135,7 +5135,7 @@
       "lines": [
         "Bandages",
         "Requires First Aid (1)",
-        "Use: Restores 66 HP in 6 seconds.",
+        "Use: Restores 84 HP in 6 seconds.",
         "Sell Price: 10c"
       ]
     },
@@ -5277,7 +5277,7 @@
       "lines": [
         "Bandages",
         "Requires First Aid (20)",
-        "Use: Restores 114 HP in 6 seconds.",
+        "Use: Restores 144 HP in 6 seconds.",
         "Sell Price: 20c"
       ]
     },
@@ -5365,7 +5365,7 @@
       "lines": [
         "Other",
         "\"To make the food taste slightly palatable.\"",
-        "Sell Price: 2c"
+        "Sell Price: 1c"
       ]
     },
     "2679": {
@@ -5374,7 +5374,7 @@
       "quality": 1,
       "lines": [
         "Food & Drink",
-        "Use: Restores a total of 17 health points in 18 seconds. Must remain seated while eating.",
+        "Use: Restores a total of 21 health points in 18 seconds. Must remain seated while eating.",
         "Sell Price: 5c"
       ]
     },
@@ -5385,7 +5385,7 @@
       "lines": [
         "Food & Drink",
         "Requires Level 5",
-        "Use: Restores a total of 58 health in 21 seconds. You must remain seated while eating. If you spend at least 10 seconds eating, you gain the full effect of eating, increasing your Intelligence by 3 for 15 minutes.",
+        "Use: Restores a total of 73 health points in 21 seconds. You must remain seated when eating. If you spend at least 10 seconds eating, you gain the full effect of eating, increasing your Intelligence by 3 for 15 minutes.",
         "Sell Price: 25c"
       ]
     },
@@ -5396,7 +5396,7 @@
       "lines": [
         "Food & Drink",
         "Requires Level 5",
-        "Use: Restores a total of 58 health in 21 seconds. You must remain seated when eating. If you spend at least 10 seconds eating, you gain the full effect of eating, increasing your agility by 3 for 15 minutes.",
+        "Use: Restores a total of 73 health points in 21 seconds. You must remain seated when eating. If you spend at least 10 seconds eating, you gain the full effect of eating, increasing your agility by 3 for 15 minutes.",
         "Sell Price: 20c"
       ]
     },
@@ -6156,7 +6156,7 @@
         "Explosives",
         "Requires Engineering (175)",
         "Use: Deals 132 to 218 fire damage and stuns targets within a 3 yard radius for 3 seconds. Any damage will interrupt this effect. (1 minute cooldown)",
-        "Sell Price: 5s"
+        "Sell Price: 1s 25c"
       ]
     },
     "4470": {
@@ -6220,7 +6220,7 @@
       "lines": [
         "Food & Drink",
         "Requires Level 5",
-        "Use: Restores a total of 58 health points in 21 seconds. Must remain seated while eating.",
+        "Use: Restores a total of 73 health points in 21 seconds. You must remain seated when eating. If you spend at least 10 seconds eating, you gain the full effect of eating, increasing your endurance by 3 for 15 minutes.",
         "Sell Price: 75c"
       ]
     },
@@ -6395,7 +6395,7 @@
       "quality": 1,
       "lines": [
         "Cooking",
-        "Use: Restores a total of 10 health points in 15 seconds. Must remain seated while eating.",
+        "Use: Restores a total of 13 health points in 15 seconds. Must remain seated while eating.",
         "Sell Price: 1c"
       ]
     },
@@ -6426,7 +6426,7 @@
       "lines": [
         "Bandages",
         "Requires First Aid (100)",
-        "Use: Recovers 400 health points in 8 seconds.",
+        "Use: Restores 504 HP in 8 seconds.",
         "Sell Price: 2s"
       ]
     },
@@ -6437,7 +6437,7 @@
       "lines": [
         "Bandages",
         "Requires First Aid (125)",
-        "Use: Restores 640 HP in 8 seconds.",
+        "Use: Restores 800 HP in 8 seconds.",
         "Sell Price: 4s"
       ]
     },
@@ -6785,7 +6785,7 @@
       "lines": [
         "Cooking",
         "Requires Level 25",
-        "Use: Recovers a total of 115 health points in 24 seconds. You must remain seated while eating.",
+        "Use: Restores a total of 144 health points in 24 seconds. Must remain seated while eating.",
         "Sell Price: 4c"
       ]
     },
@@ -6796,7 +6796,7 @@
       "lines": [
         "Bandages",
         "Requires First Aid (150)",
-        "Use: Restores 800 HP in 8 seconds.",
+        "Use: Restores 1000 HP in 8 seconds.",
         "Sell Price: 4s"
       ]
     },
@@ -6807,7 +6807,7 @@
       "lines": [
         "Bandages",
         "Requires First Aid (175)",
-        "Use: Restores 1104 HP in 8 seconds.",
+        "Use: Restores 1384 HP in 8 seconds.",
         "Sell Price: 6s"
       ]
     },
@@ -7054,7 +7054,7 @@
       "lines": [
         "Food & Drink",
         "Requires Level 25",
-        "Use: Restores 1345 mana in 27 seconds. Drink while sitting. If you spend at least 10 seconds drinking, you gain a full feed effect that increases your Herbology skills by 15 for 15 minutes.",
+        "Use: Restores 1679 mana over 27 sec. Must remain seated while drinking. If you spend at least 10 seconds drinking you will become well fed and gain 15 Herbalism skill for 15 min.",
         "Sell Price: 85c"
       ]
     },
@@ -7255,7 +7255,7 @@
       "lines": [
         "Food & Drink",
         "Requires Level 15",
-        "Use: Restores a total of 115 health in 24 seconds. You must remain seated while eating. If you spend at least 10 seconds eating, you gain the full effect of eating, increasing your agility by 5 for 15 minutes.",
+        "Use: Restores a total of 144 health points in 24 seconds. You must remain seated when eating. If you spend at least 10 seconds eating, you gain the full effect of eating, increasing your agility by 5 for 15 minutes.",
         "Sell Price: 95c"
       ]
     },
@@ -7266,7 +7266,7 @@
       "lines": [
         "Food & Drink",
         "Requires Level 25",
-        "Use: Restores a total of 162 health points in 27 seconds. You must remain seated when eating. If you spend at least 10 seconds eating, you gain the full effect of eating, increasing your Intelligence by 10 points for 15 minutes.",
+        "Use: Restores a total of 203 health points in 27 seconds. You must remain seated when eating. If you spend at least 10 seconds eating, you gain the full effect of eating, increasing your Intelligence by 10 for 15 minutes.",
         "Sell Price: 3s"
       ]
     },
@@ -7466,7 +7466,7 @@
       "lines": [
         "Cooking",
         "Requires Level 35",
-        "Use: Restores 162 HP in 27 seconds. Must remain seated while eating.",
+        "Use: Restores a total of 203 health points in 27 seconds. Must remain seated while eating.",
         "Sell Price: 10c"
       ]
     },
@@ -7528,7 +7528,7 @@
       "lines": [
         "Food & Drink",
         "Requires Level 35",
-        "Use: Restores a total of 358 health points in 30 seconds. You must remain seated when eating. If you spend at least 10 seconds eating, you gain the full effect of eating, increasing your attack power by 40 points for 15 minutes.",
+        "Use: Restores a total of 448 health points in 30 seconds. You must remain seated when eating. If you spend at least 10 seconds eating, you gain the full effect of eating, increasing your attack power by 40 points for 15 minutes.",
         "Sell Price: 12c"
       ]
     },
@@ -7602,7 +7602,7 @@
       "lines": [
         "Bandages",
         "Requires First Aid (200)",
-        "Use: Restores 1360 HP in 8 seconds.",
+        "Use: Restores 1704 HP in 8 seconds.",
         "Sell Price: 5s"
       ]
     },
@@ -7613,7 +7613,7 @@
       "lines": [
         "Bandages",
         "Requires First Aid (225)",
-        "Use: Restores 2000 HP in 8 seconds.",
+        "Use: Restores 2504 HP in 8 seconds.",
         "Sell Price: 10s"
       ]
     },
@@ -7884,7 +7884,7 @@
       "lines": [
         "Potions",
         "Requires Level 12",
-        "Use: Instantly restores 600 to 680 health, but you gradually lose 75% of your healing. Symptoms of this effect may manifest as a 6 second poison or a 12 second disease. (2 minute cooldown)",
+        "Use: Instantly restores 750 to 850 health, but you gradually lose 75% of your healing. Symptoms of this effect may manifest as a 6 second poison or a 12 second disease. (2 minute cooldown)",
         "Sell Price: 75c"
       ]
     },
@@ -7895,7 +7895,7 @@
       "lines": [
         "Elixirs",
         "Use: Increases spell damage by up to 5 for 30 min. (3 sec cooldown)",
-        "Sell Price: 25c"
+        "Sell Price: 5c"
       ]
     },
     "247786": {

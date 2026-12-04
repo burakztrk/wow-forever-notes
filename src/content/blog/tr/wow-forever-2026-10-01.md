@@ -27,7 +27,7 @@ Beta realm 1 Ekim bakımında **1.60.1.70170** build'ine güncellendi. Bu günce
   - :talent[Booming Voice] artık shout'ların etki alanını %10 ila %50 artırıyor ve Öfke maliyetini %5 ila %25 düşürüyor.
   - 2. sıraya yeni Lingering Rage talent'ı eklendi: Savaştan çıktıktan sonra Öfke'nin azalmaya başlamasını 2 ila 10 saniye geciktiriyor.
   - 3. sıraya yeni Furious Precision talent'ı eklendi: Yan el saldırılarının isabet şansını %4/%7/%10 artırıyor.
-  - :talent[Raging Blow] artık :spell[Cleave] ve :spell[Whirlwind]'in Öfke maliyetini 3 azaltıyor. Whirlwind artık talent gerektirmeden her zaman iki silahla birden vuruyor.
+  - Raging Blow artık :spell[Cleave] ve :spell[Whirlwind]'in Öfke maliyetini 3 azaltıyor. Whirlwind artık talent gerektirmeden her zaman iki silahla birden vuruyor.
   - :talent[Flurry]{class=warrior}'ye ulaşmak için artık :talent[Enrage]{class=warrior} değil, :talent[Death Wish] gerekiyor.
   - 6. sıraya yeni Gore Drinker talent'ı eklendi.
   - :spell[Berserker Rage] artık 30. seviyede öğreniliyor (önceden 32).

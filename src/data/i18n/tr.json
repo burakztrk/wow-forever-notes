@@ -1,4 +1,8 @@
 {
+  "0019430a0e74ea54": {
+    "en": "Move your activated totems to your position.",
+    "tr": "Aktif totemlerini bulunduğun yere taşır."
+  },
   "00471c314a3009ac": {
     "en": "Your Searing Pain generates 50% less threat and brands the target for 10 sec. Your pet's next 6 attacks against the target deal 65 to 68 Fire or Shadow damage based on the pet. If Shadow damage is dealt, it has high threat.",
     "tr": "Searing Pain %50 daha az tehdit üretir ve hedefi 10 saniye damgalar. Pet'inin hedefe yaptığı sonraki 6 saldırı, pet'e göre 65 - 68 Fire veya Shadow hasarı verir. Shadow hasarı verilirse yüksek tehdit üretir."
@@ -14,6 +18,14 @@
   "006960871d1fba6c": {
     "en": "Conjures a mana jade that can be used to instantly restore 550 to 650 mana. Conjured items disappear if logged out for more than 15 minutes.",
     "tr": "Anında 550 - 650 mana yenilemek için kullanılabilen bir mana yeşimi yaratır. Yaratılan eşyalar 15 dakikadan uzun süre çevrimdışı kalınırsa kaybolur."
+  },
+  "00cd5956038bdc2f": {
+    "en": "Rank 4:Value: 76 points (Classic Era: 58 points), 126 points (Classic Era: 96 points)",
+    "tr": "Rank 4: Değer 76 puan (Classic Era: 58 puan), 126 puan (Classic Era: 96 puan)"
+  },
+  "00cfcf9cf7999d1a": {
+    "en": "Move from Tier 3 to Tier 2. Numerical adjustments: 17%(Classic Era: 5%), 33%(Classic Era: 10%), 50%(Classic Era: 15%).",
+    "tr": "Tier 3'ten tier 2'ye taşındı. Sayısal ayarlar: %17 (Classic Era: %5), %33 (Classic Era: %10), %50 (Classic Era: %15)."
   },
   "00ef4492a5d5d6bb": {
     "en": "Increases the range of your ranged weapon by 4 yards.",
@@ -34,6 +46,10 @@
   "0233191bdae6f2d1": {
     "en": "Feed your pet the selected item. Feeding your pet increases happiness. Using food close to the pet's level will have a better result.",
     "tr": "Pet'ini seçili eşyayla besler. Beslemek mutluluğunu artırır. Pet'in seviyesine yakın yiyecekler daha iyi sonuç verir."
+  },
+  "02f7b65aed495bc2": {
+    "en": "Immerse a weapon with poison. Lasts for 30 minutes.\nEach attack has a 30% chance to poison the enemy, reducing all healing effects by 165 for 15 seconds. Stacks up to 5 times on a single target. Can be used 240 times.",
+    "tr": "Silaha zehir sürer. 30 dakika sürer.\nHer saldırının %30 şansla düşmanı zehirleyip 15 saniye boyunca tüm iyileştirme etkilerini 165 azaltma şansı vardır. Tek bir hedefte en fazla 5 kez birikir. 240 kez kullanılabilir."
   },
   "030f1bd2be37b6a1": {
     "en": "A balanced combat stance.",
@@ -79,6 +95,10 @@
     "en": "Maximum rank changed from 5 to 3. Moved from column 4 to column 3. Effect override.",
     "tr": "Maksimum rank 5'ten 3'e değişti. Sütun 4'ten sütun 3'e taşındı. Efekt değiştirildi."
   },
+  "048c7cfc04b4e7e4": {
+    "en": "Classic Era is called Element Mastery.",
+    "tr": "Classic Era'daki adı Elemental Mastery."
+  },
   "04d7b785088ee34c": {
     "en": "Summons a Fire Resistance Totem with 5 health at the feet of the caster for 5 min that increases the fire resistance of party or raid members within 30 yards by 60.",
     "tr": "Büyücünün ayaklarının dibinde 5 canlı bir Fire Resistance Totem çağırır; 5 dakika boyunca 30 yard içindeki parti veya raid üyelerinin fire direncini 60 artırır."
@@ -107,6 +127,10 @@
     "en": "Increases the movement speed of your pets by 30%.",
     "tr": "Pet'lerinin hareket hızını %30 artırır."
   },
+  "064cc7cd2f293290": {
+    "en": "Rank 3:Value: 186 (Classic Era: 150)",
+    "tr": "Rank 3: Değer 186 (Classic Era: 150)"
+  },
   "065c0212020aa782": {
     "en": "Your Ferious Bite no longer converts extra energy into damage, but will still do extra damage based on your excess energy.",
     "tr": "Ferocious Bite artık fazla enerjiyi hasara çevirmez, ama fazla enerjine göre ek hasar vermeye devam eder."
@@ -119,6 +143,10 @@
     "en": "Rank 5:Cost: 230 mana (Classic Era: 580 mana)",
     "tr": "Rank 5: Maliyet 230 mana (Classic Era: 580 mana)"
   },
+  "067114eff0c779d5": {
+    "en": "Move from Tier 6 to Tier 4. Numerical adjustments: 5%(Classic Era: 2%), 10%(Classic Era: 4%), 15%(Classic Era: 6%).",
+    "tr": "Tier 6'dan tier 4'e taşındı. Sayısal ayarlar: %5 (Classic Era: %2), %10 (Classic Era: %4), %15 (Classic Era: %6)."
+  },
   "06c230a8aeb7708c": {
     "en": "Ravage the target, causing 350% damage plus 343 to the target. Must be prowling and behind the target. Awards 1 combo point.",
     "tr": "Hedefi parçalar; %350 hasar artı 343 hasar verir. Prowl halinde ve hedefin arkasında olmak gerekir. 1 combo puanı kazandırır."
@@ -127,13 +155,21 @@
     "en": "Your Fire and Frost critical strikes will refund 30% of their base mana cost.",
     "tr": "Fire ve Frost kritik vuruşların temel mana maliyetlerinin %30'unu iade eder."
   },
+  "07569f04554bcdf7": {
+    "en": "Rank 6:Value: 292 (Classic Era: 348), 325 points (Classic Era: 388 points)",
+    "tr": "Rank 6: Değer 292 (Classic Era: 348), 325 puan (Classic Era: 388 puan)"
+  },
   "07878f624decb5da": {
     "en": "Performs a feint, causing no damage but lowering your threat by a large amount, making the enemy less likely to attack you.",
     "tr": "Bir aldatmaca yapar; hasar vermez ama tehdidini büyük ölçüde azaltır, düşmanın sana saldırma olasılığı düşer."
   },
-  "07a87cfc1ff58a3f": {
-    "en": "Delays the time when your anger starts to decay after you leave combat by 10 seconds.",
-    "tr": "Savaştan çıktıktan sonra öfkenin azalmaya başlama zamanını 10 saniye geciktirir."
+  "081eeec577160190": {
+    "en": "Maximum rating changed from 5 to 3. Numerical adjustments: 20%(Classic Era: 15%), 30%(Classic Era: 20%).",
+    "tr": "Maksimum rank 5'ten 3'e değişti. Sayısal ayarlar: %20 (Classic Era: %15), %30 (Classic Era: %20)."
+  },
+  "08241558d4c88fe5": {
+    "en": "Move from column 3 to column 4. Numerical adjustments: 17%(Classic Era: 5%), 33%(Classic Era: 10%), 50%(Classic Era: 15%).",
+    "tr": "Sütun 3'ten sütun 4'e taşındı. Sayısal ayarlar: %17 (Classic Era: %5), %33 (Classic Era: %10), %50 (Classic Era: %15)."
   },
   "0825e6ae1ec3e511": {
     "en": "Greatly increased chance to detect traps.",
@@ -163,6 +199,10 @@
     "en": "Absorbs 913 Frost damage. Lasts 30 sec.",
     "tr": "913 Frost hasarı emer. 30 saniye sürer."
   },
+  "0998a94774eeb3d7": {
+    "en": "Numerical adjustment: 8%(Classic Era: 4%), 15%(Classic Era: 8%).",
+    "tr": "Sayısal ayar: %8 (Classic Era: %4), %15 (Classic Era: %8)."
+  },
   "09bf5825771d080d": {
     "en": "Increases your melee Attack Power in Cat Form, Bear Form, and Dire Bear Form by 150% of your level.",
     "tr": "Cat Form, Bear Form ve Dire Bear Form'da yakın dövüş Attack Power'ını seviyenin %150'si kadar artırır."
@@ -183,6 +223,10 @@
     "en": "Rank 7:Value: 178 (Classic Era: 198)",
     "tr": "Rank 7: Değer 178 (Classic Era: 198)"
   },
+  "0ab2d2ec0488700b": {
+    "en": "Your jab has a 20% chance to add 2 combo points to your target.",
+    "tr": "Shank'in hedefine %20 şansla 2 Combo Point ekler."
+  },
   "0ad3154dce028929": {
     "en": "Increases your Intellect by 10% and increases the critical strike damage bonus of your Arcane spells by 100%.",
     "tr": "Intellect'ini %10 artırır ve Arcane büyülerinin kritik vuruş hasar bonusunu %100 artırır."
@@ -195,17 +239,9 @@
     "en": "Gives you a 15% chance to add one combo point to a target after dodging attacks or completely resisting spells.",
     "tr": "Saldırıdan kaçındıktan ya da bir büyüye tamamen direndikten sonra hedefe %15 şansla 1 combo point ekler."
   },
-  "0ba2775b24b9d122": {
-    "en": "You hurl molten lava at the target, dealing 192 to 248 (+71.4% of spell power) Fire damage. If your Flame Shock is on the target, Lava Burst deals 20% increased damage.",
-    "tr": "Hedefe erimiş lav fırlatırsın; 192 - 248 (+büyü gücünün %71.4'ü) Fire hasarı verir. Hedefte Flame Shock'ın varsa Lava Burst %20 daha fazla hasar verir."
-  },
   "0bac65dc7ff626ca": {
     "en": "Roots the target in place and causes 234 (+54% of spell power) Nature damage over 27 sec. Damage caused may interrupt the effect. You may only have 1 target Rooted at a time.",
     "tr": "Hedefi olduğu yere kökler ve 27 saniye boyunca 234 (+büyü gücünün %54'ü) Nature hasarı verir. Verilen hasar etkiyi bozabilir. Aynı anda yalnızca 1 hedef köklenebilir."
-  },
-  "0c3fee85c5c910fa": {
-    "en": "Rank 3:Value: 206 (Classic Era: 208)",
-    "tr": "Rank 3: Değer 206 (Classic Era: 208)"
   },
   "0c4bdb39cd3ec9f3": {
     "en": "Improves your chance to hit with Shadow spells by 5%.",
@@ -287,6 +323,10 @@
     "en": "Classic Era named Parry. Moved from column 3 to column 1. Effect override.",
     "tr": "Classic Era'daki adı Parry. Sütun 3'ten sütun 1'e taşındı. Efekt değiştirildi."
   },
+  "101f856b296d55b5": {
+    "en": "Your jab has a 40% chance to add 2 combo points to your target.",
+    "tr": "Shank'in hedefine %40 şansla 2 Combo Point ekler."
+  },
   "105450045ebb219b": {
     "en": "Grants your melee and ranged attacks against enemies afflicted by Hunter's Mark a 5% chance to allow an activation of Mongoose Bite. Lasts 10 sec.",
     "tr": "Hunter's Mark'ın etkisindeki düşmanlara yaptığın yakın dövüş ve menzilli saldırılara %5 ihtimalle Mongoose Bite kullanma hakkı verir. 10 saniye sürer."
@@ -303,6 +343,10 @@
     "en": "Rank 6:Value: 775 (Classic Era: 832), 865 points (Classic Era: 928 points)",
     "tr": "Rank 6: Değer 775 (Classic Era: 832), 865 puan (Classic Era: 928 puan)"
   },
+  "108984e9c9ea7650": {
+    "en": "Your non-periodic damage spell critical strikes allow 100% of your mana regeneration to continue while casting for 8 sec.",
+    "tr": "Periyodik olmayan hasar büyülerinle yaptığın kritik vuruşlar, 8 saniye boyunca cast ederken mana yenilenmenin %100'ünün devam etmesini sağlar."
+  },
   "109f613707b259eb": {
     "en": "Rank 4:Value: 40 seconds (Classic Era: 10 seconds)",
     "tr": "Rank 4: Değer 40 saniye (Classic Era: 10 saniye)"
@@ -314,10 +358,6 @@
   "10bc9e8f96de1850": {
     "en": "Maximum rank changed from 3 to 2. Moved from column 3 to column 4. Effect override.",
     "tr": "Maksimum rank 3'ten 2'ye değişti. Sütun 3'ten sütun 4'e taşındı. Efekt değiştirildi."
-  },
-  "10c30e831e878e73": {
-    "en": "Bite the target, dealing 100% normal damage plus 77 damage, and generating a large threat.",
-    "tr": "Hedefi ısırır; normal hasarın %100'ü artı 77 hasar verir ve yüksek tehdit üretir."
   },
   "110895e24065379b": {
     "en": "Corrupts the target, causing 438 (+120% of spell power) Shadow damage over 18 sec.",
@@ -379,6 +419,10 @@
     "en": "Allows 30% of your Mana regeneration to continue while casting.",
     "tr": "Cast ederken mana yenilenmenin %30'unun devam etmesini sağlar."
   },
+  "147765233659168e": {
+    "en": "Moved from tier 7 to tier 3. Effect override.",
+    "tr": "Tier 7'den tier 3'e taşındı. Efekt değiştirildi."
+  },
   "148099554639f612": {
     "en": "Displays the location of all nearby undead on the minimap. Only one tracking skill can be activated at a time.",
     "tr": "Yakındaki tüm undead'lerin yerini minimap'te gösterir. Aynı anda yalnızca bir izleme yeteneği aktif olabilir."
@@ -395,13 +439,13 @@
     "en": "Allows the Druid to prowl around, but reduces your movement speed by 30%. Lasts until cancelled.",
     "tr": "Druid'in sinsice dolaşmasını sağlar, ancak hareket hızı %30 azalır. İptal edilene kadar sürer."
   },
+  "14e459ca164ac73e": {
+    "en": "Rank 2:Value: 390 (Classic Era: 715), 487 points (Classic Era: 893 points)",
+    "tr": "Rank 2: Değer 390 (Classic Era: 715), 487 puan (Classic Era: 893 puan)"
+  },
   "14ebc7378e6edc84": {
     "en": "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec.",
     "tr": "Hedefe güç aşılar; 15 saniye boyunca büyü hasarını ve yaptığı iyileştirmeyi %20 artırır."
-  },
-  "153eea30172b63bf": {
-    "en": "Rank 10:Values: 124 (Classic Era: 189), 146 points (Classic Era: 221 points), 240 points (Classic Era: 384 points)",
-    "tr": "Rank 10: Değerler 124 (Classic Era: 189), 146 puan (Classic Era: 221 puan), 240 puan (Classic Era: 384 puan)"
   },
   "1597d361350c3e9d": {
     "en": "Rank 5:Value: 135 (Classic Era: 90), 270 (Classic Era: 180)",
@@ -443,9 +487,17 @@
     "en": "Maximum rating changed from 5 to 3. Value unchanged, wording adjusted.",
     "tr": "Maksimum rank 5'ten 3'e değişti. Değer aynı, metin düzenlendi."
   },
+  "178542380d85af78": {
+    "en": "Rank 6:Values: 305 (Classic Era: 270), 497 (Classic Era: 438), 688 (Classic Era: 606), 880 (Classic Era: 774)",
+    "tr": "Rank 6: Değerler 305 (Classic Era: 270), 497 (Classic Era: 438), 688 (Classic Era: 606), 880 (Classic Era: 774)"
+  },
   "17ff696bc5a8a748": {
     "en": "Sends bolts of holy power in all directions, causing 490 to 576 (+19% of spell power) Holy damage to all Undead and Demon targets within 20 yds and stunning them for 2 sec.",
     "tr": "Her yöne kutsal güç okları gönderir; 20 yard içindeki tüm Undead ve Demon hedeflere 490 - 576 (+büyü gücünün %19'u) Holy hasar verir ve onları 2 saniye sersemletir."
+  },
+  "18e508aecd85517e": {
+    "en": "Your Enrage, Berserker Rage, Bloodrage, Death Wish, and Bloodthirst abilities cause your next 3 melee attacks to restore 0.5% of your maximum Health.",
+    "tr": "Enrage, Berserker Rage, Bloodrage, Death Wish ve Bloodthirst yeteneklerin, sonraki 3 yakın dövüş saldırının maksimum canının %0,5'ini yenilemesini sağlar."
   },
   "18ebd346ee8adaae": {
     "en": "Restores 50% of maximum health over 6 seconds. Any movement, action, or damage cancels the effect.",
@@ -507,10 +559,6 @@
     "en": "Binds when picked up",
     "tr": "Alınca bağlanır"
   },
-  "1b664a13094e6793": {
-    "en": "Immerse a weapon with poison. Lasts for 30 minutes.\nEach attack has a 30% chance to poison the enemy, dealing 72 Nature damage over 12 seconds. Can stack up to 5 times on a single target. Can be used 160 times.",
-    "tr": "Silaha zehir sürer. 30 dakika sürer.\nHer saldırının düşmanı zehirleme şansı %30'dur; zehir 12 saniye boyunca 72 Nature hasarı verir. Tek bir hedefte en fazla 5 kez birikir. 160 kez kullanılabilir."
-  },
   "1b879c31f82aa446": {
     "en": "Increases your Parry chance by 5%.",
     "tr": "Parry şansını %5 artırır."
@@ -535,10 +583,6 @@
     "en": "Reduces the gold price of items from all vendors by 10%.",
     "tr": "Tüm vendor'lardaki eşyaların altın fiyatı %10 düşer."
   },
-  "1c8b11ea12bddbbd": {
-    "en": "Increases the energy generated by your Lancing ability by 9 points and reduces the cooldown by 1.2 seconds.",
-    "tr": "Shank yeteneğinin ürettiği enerjiyi 9 puan artırır ve bekleme süresini 1,2 saniye kısaltır."
-  },
   "1c8ff6fb993c4d41": {
     "en": "Immerse a weapon with poison. Lasts for 30 minutes.\nEach attack has a 20% chance to poison the enemy, instantly dealing 62 to 80 Nature damage. Can be used 150 times.",
     "tr": "Silaha zehir sürer. 30 dakika sürer.\nHer saldırının düşmanı zehirleme şansı %20'dir; zehir anında 62 - 80 Nature hasarı verir. 150 kez kullanılabilir."
@@ -546,6 +590,14 @@
   "1cbd5e7d78f02cee": {
     "en": "Moved from Divine tree to Protection tree. Moved from column 3 to column 2.",
     "tr": "Divine ağacından Protection ağacına taşındı. 3. sütundan 2. sütuna taşındı."
+  },
+  "1cce2a62d6e6b746": {
+    "en": "Your Enrage, Berserker Rage, Bloodrage, Death Wish, and Bloodthirst abilities cause your next 3 melee attacks to restore 1.0% of your maximum Health.",
+    "tr": "Enrage, Berserker Rage, Bloodrage, Death Wish ve Bloodthirst yeteneklerin, sonraki 3 yakın dövüş saldırının maksimum canının %1,0'ını yenilemesini sağlar."
+  },
+  "1cd79986f028f359": {
+    "en": "Moved from tier 6 to tier 4. Effect override.",
+    "tr": "Tier 6'dan tier 4'e taşındı. Efekt değiştirildi."
   },
   "1d43e7b448f8d455": {
     "en": "Regenerates 3% of your total Health over 6 sec after being the victim of a critical strike or suffering more than 20% of your maximum Health from a single attack.",
@@ -618,10 +670,6 @@
   "2001740bdf558d0f": {
     "en": "Reduces the casting time of your Smite, Holy Fire, Heal, and Greater Heal spells by 0.5 sec.",
     "tr": "Smite, Holy Fire, Heal ve Greater Heal büyülerinin cast süresini 0.5 saniye kısaltır."
-  },
-  "201794436a8e62c1": {
-    "en": "Move from Tier 1 to Tier 2. Value adjustment: 15 points (Classic Era: 10 points), 30%(Classic Era: 40%).",
-    "tr": "Tier 1'den tier 2'ye taşındı. Değer ayarı: 15 puan (Classic Era: 10 puan), %30 (Classic Era: %40)."
   },
   "2091c5b6a1345751": {
     "en": "Increases the range of your offensive Balance spells by 20% and improves your chance to hit by 4%.",
@@ -739,17 +787,21 @@
     "en": "Finishes the remaining cooldown on your Judgement ability and reduces the Mana cost of your next Judgement by 100%.",
     "tr": "Judgement yeteneğinin kalan bekleme süresini sıfırlar ve bir sonraki Judgement'ın mana maliyetini %100 azaltır."
   },
+  "2680c04b4c473fea": {
+    "en": "Rank 6:Value: 20 (Classic Era: 18)",
+    "tr": "Rank 6: Değer 20 (Classic Era: 18)"
+  },
   "271afa1fefc84552": {
     "en": "Reduces the mana cost of your Cleanse and Purify spells by 20% and reduces the cooldown of your Exorcism and Holy Wrath spells by 33%.",
     "tr": "Cleanse ve Purify büyülerinin mana maliyetini %20 azaltır, Exorcism ve Holy Wrath büyülerinin bekleme süresini %33 azaltır."
   },
-  "271ce682198c5e22": {
-    "en": "Rank 5:Value: 158 points (Classic Era: 175 points), 60 minutes (Classic Era: 5 minutes)",
-    "tr": "Rank 5: Değer 158 puan (Classic Era: 175 puan), 60 dakika (Classic Era: 5 dakika)"
-  },
   "2764e6f1d0c1e909": {
     "en": "Gives you a 100% chance to add an additional combo point to your target when using your Ambush, Garrote, or Cheap Shot ability.",
     "tr": "Ambush, Garrote veya Cheap Shot kullandığında %100 şansla hedefine ek bir combo puanı eklersin."
+  },
+  "2768f1f71d7acf4c": {
+    "en": "Increases the damage done by your Fire Nova spell by 20% and reduces its cooldown by 4 sec, and increases the duration of your Magma Totem by 20 sec.",
+    "tr": "Fire Nova büyünün hasarını %20 artırır, bekleme süresini 4 saniye kısaltır ve Magma Totem'inin süresini 20 saniye uzatır."
   },
   "2776a8ebb2ec5e66": {
     "en": "Cooldown: Cooldown 8 seconds (Classic Era: Cooldown 10 seconds)",
@@ -807,6 +859,10 @@
     "en": "Max rank changed from 3 to 2. Effect override.",
     "tr": "Maksimum rank 3'ten 2'ye değişti. Efekt değiştirildi."
   },
+  "2b80551ea01268d3": {
+    "en": "Rank 5:Value: 169 points (Classic Era: 186 points), 60 minutes (Classic Era: 5 minutes)",
+    "tr": "Rank 5: Değer 169 puan (Classic Era: 186 puan), 60 dakika (Classic Era: 5 dakika)"
+  },
   "2b85bfcf256d3943": {
     "en": "Value: 7 seconds (Classic Era: 5 seconds), 2 times (Classic Era: 1 time)",
     "tr": "Değer: 7 saniye (Classic Era: 5 saniye), 2 kez (Classic Era: 1 kez)"
@@ -835,10 +891,6 @@
     "en": "Summons a Healing Stream Totem with 5 health at the feet of the caster for 5 min that heals group members within 30 yards for 11 every 2 seconds.",
     "tr": "Cast edenin ayağının dibine 5 dakikalığına 5 canlı bir Healing Stream Totem çağırır; 30 yard içindeki grup üyelerini her 2 saniyede 11 iyileştirir."
   },
-  "2d5579f9de5221ba": {
-    "en": "Make an oath to protect an allied target for 5 minutes, increasing the healing of Holy Light by up to 0, Flash of Light by up to 0, Holy Shock by up to 0. Paladins can only make one oath of Holy Light at a time.",
-    "tr": "Bir müttefik hedefi 5 dakika boyunca korumak için yemin et; Holy Light iyileştirmesini en fazla 0, Flash of Light iyileştirmesini en fazla 0, Holy Shock iyileştirmesini en fazla 0 artırır. Paladin'ler aynı anda yalnızca bir Holy Light yemini edebilir."
-  },
   "2d66f8482b45c72e": {
     "en": "Levels 1 to 4 are learned earlier than Classic Era",
     "tr": "Seviye 1-4 Classic Era'dan daha erken öğreniliyor"
@@ -846,6 +898,10 @@
   "2d7443505ee361c6": {
     "en": "Begins taming a beast to be your companion. Your armor is reduced by 100% while you focus on taming the beast for 20 sec. If you lose the beast's attention for any reason, the taming process will fail. Once tamed, the beast will be very unhappy and disloyal. Try feeding the pet immediately to make it happy.",
     "tr": "Bir beast'i yoldaşın olması için evcilleştirmeye başlar. 20 saniye boyunca evcilleştirmeye odaklanırken Armor'un %100 azalır. Hayvanın dikkatini herhangi bir nedenle kaybedersen evcilleştirme başarısız olur. Evcilleştirildiğinde hayvan çok mutsuz ve sadakatsiz olur; hemen besleyerek mutlu etmeyi dene."
+  },
+  "2dc1e9b906fe0b76": {
+    "en": "Finish skill. Mark the target. For each combo point, store a portion of the damage your attacks deal to the target. Double the damage stored for Garrote and Split. After 6 seconds, deal the stored damage to the target, but the damage does not exceed the upper limit determined by attack power and critical hit chance:\n   1: Store 12% damage. Damage cap is 401 + 4% melee attack power.\n   2 Points: Store 24% damage. Damage cap is 646 + 8% melee attack power.\n   3 Points: 36% damage stored. Maximum damage is 891 + 12% melee attack power.\n   4 Points: Store 48% damage. Damage cap is 1136 + 16% melee attack power.\n   5 Points: Store 60% damage. Damage cap is 1381 + 20% melee attack power.",
+    "tr": "Bitirici yetenek. Hedefi işaretler. Her Combo Point için saldırılarının hedefe verdiği hasarın bir kısmını depolar; Garrote ve Rupture için depolanan hasar iki katıdır. 6 saniye sonra depolanan hasarı hedefe verir, ancak hasar attack power ve kritik vuruş şansıyla belirlenen sınırı aşmaz:\n   1: Hasarın %12'sini depolar. Hasar sınırı 401 + yakın dövüş attack power'ın %4'ü.\n   2 puan: Hasarın %24'ünü depolar. Hasar sınırı 646 + yakın dövüş attack power'ın %8'i.\n   3 puan: Hasarın %36'sını depolar. Hasar sınırı 891 + yakın dövüş attack power'ın %12'si.\n   4 puan: Hasarın %48'ini depolar. Hasar sınırı 1136 + yakın dövüş attack power'ın %16'sı.\n   5 puan: Hasarın %60'ını depolar. Hasar sınırı 1381 + yakın dövüş attack power'ın %20'si."
   },
   "2e3b2d04a8a2a8b4": {
     "en": "The enemy target is swarmed by insects, decreasing their chance to hit with attacks by 2% and causing 186 (+94.8% of spell power) Nature damage over 12 sec.",
@@ -855,9 +911,9 @@
     "en": "Howl, causing 5 enemies within 10 yds to flee in terror for 15 sec. Damage caused may interrupt the effect.",
     "tr": "Uluyarak 10 yard içindeki 5 düşmanın 15 saniye boyunca dehşet içinde kaçmasına neden olur. Verilen hasar etkiyi bozabilir."
   },
-  "2ec6e61c88c4ff4d": {
-    "en": "Maximum rating changed from 2 to 3. Moved from column 4 to column 1. Numerical adjustments: 47%(Classic Era: 70%), 20%(Classic Era: 30%).",
-    "tr": "Maksimum rank 2'den 3'e değişti. Sütun 4'ten sütun 1'e taşındı. Sayısal ayar: %47 (Classic Era: %70), %20 (Classic Era: %30)."
+  "2e9cd4f3978eb67a": {
+    "en": "Causing your next 4 melee attacks to generate 5 additional rage each. Lasts 8 seconds.",
+    "tr": "Sonraki 4 yakın dövüş saldırının her biri 5 ek Öfke üretir. 8 saniye sürer."
   },
   "2eecbbc92ed7a63a": {
     "en": "Reduces the mana cost of your Consecration, Holy Wrath, Exorcism, and Hammer of Wrath spells by 40%.",
@@ -903,17 +959,9 @@
     "en": "Increases the maximum number of targets you can Sap simultaneously by 1 and increases your movement speed by 30% after Sap a target for 3 seconds.",
     "tr": "Aynı anda Sap yapabileceğin hedef sayısını 1 artırır ve bir hedefe Sap yaptıktan sonra 3 saniye boyunca hareket hızını %30 artırır."
   },
-  "3119e2ce17d1bc70": {
-    "en": "Reduces the rage cost of your Cleave and Whirlwind by 3.",
-    "tr": "Cleave ve Whirlwind'in Öfke maliyetini 3 azaltır."
-  },
   "314b8dcf3a83ef6d": {
     "en": "Increases the amount healed by your Renew spell by 15%.",
     "tr": "Renew büyünün iyileştirme miktarını %15 artırır."
-  },
-  "31d234946a4ed3c1": {
-    "en": "Rank 9:Value: 472 (Classic Era: 503), 498 points (Classic Era: 531 points)",
-    "tr": "Rank 9: Değer 472 (Classic Era: 503), 498 puan (Classic Era: 531 puan)"
   },
   "3221a56022ab571c": {
     "en": "Instantly attack the target causing damage equal to 45% of your Attack Power plus 48 and increasing your movement speed by 10% for 10 sec.",
@@ -954,6 +1002,10 @@
   "32fb4abd32e7d756": {
     "en": "Increases the critical strike chance of your Fire spells by 10%.",
     "tr": "Fire büyülerinin kritik vuruş şansını %10 artırır."
+  },
+  "33315c6477e49552": {
+    "en": "Your non-periodic damage spell critical strikes allow 40% of your mana regeneration to continue while casting for 8 sec.",
+    "tr": "Periyodik olmayan hasar büyülerinle yaptığın kritik vuruşlar, 8 saniye boyunca cast ederken mana yenilenmenin %40'ının devam etmesini sağlar."
   },
   "3353d6f49a2ddd70": {
     "en": "Transfers 11 health from the target to the caster every 3 sec. Lasts 30 sec.",
@@ -1007,10 +1059,6 @@
     "en": "Your Berserker Rage ability will instantly generate 10 Rage and has a 100% chance to remove all movement impairing effects when activated.",
     "tr": "Berserker Rage etkinleştirildiğinde anında 10 Öfke üretir ve %100 şansla tüm hareket kısıtlayan etkileri kaldırır."
   },
-  "359048c13d288fcf": {
-    "en": "Rank 7:Value: 757 (Classic Era: 812), 893 points (Classic Era: 958 points)",
-    "tr": "Rank 7: Değer 757 (Classic Era: 812), 893 puan (Classic Era: 958 puan)"
-  },
   "35b57513d332ec92": {
     "en": "You take 40% less durability loss when you die.",
     "tr": "Öldüğünde %40 daha az dayanıklılık (durability) kaybedersin."
@@ -1034,6 +1082,14 @@
   "36f8370f341928d4": {
     "en": "When your traps are triggered, all affected targets are Entrapped, preventing them from moving for 5 sec.",
     "tr": "Tuzakların tetiklendiğinde etkilenen tüm hedefler tuzağa düşer ve 5 saniye hareket edemez."
+  },
+  "371dc206317ff9f9": {
+    "en": "Max rank changed from 5 to 1. Moved from tier 3 to tier 5. Effect override.",
+    "tr": "Maksimum rank 5'ten 1'e değişti. Tier 3'ten tier 5'e taşındı. Efekt değiştirildi."
+  },
+  "374870169ec7a5f6": {
+    "en": "Instantly attacks with a sidearm, dealing 50% weapon damage and generating 25 energy. Stab does not miss.",
+    "tr": "Off-hand silahınla anında saldırır, silah hasarının %50'sini verir ve 25 Enerji üretir. Shank ıskalamaz."
   },
   "37f587b3e45f29a0": {
     "en": "Increases resistance to all spells by 15. The caster can maintain 50% mana regeneration in any situation. The mage can only maintain one magic armor effect at a time. Lasts 30 minutes.",
@@ -1079,9 +1135,9 @@
     "en": "Gives your Wing Clip ability a 20% chance to immobilize the target for 5 sec.",
     "tr": "Wing Clip yeteneğine hedefi 5 saniye hareketsiz bırakma şansı %20 verir."
   },
-  "39c5f57a0773219b": {
-    "en": "Increases the hit rate of your secondary attacks by 10%.",
-    "tr": "İkincil saldırılarının isabet oranını %10 artırır."
+  "39b56627a0dcfeda": {
+    "en": "Immerse a weapon with poison. Lasts for 30 minutes.\nEach attack has a 30% chance to poison the enemy, dealing 92 Nature damage over 12 seconds. Can stack up to 5 times on a single target. Can be used 240 times.",
+    "tr": "Silaha zehir sürer. 30 dakika sürer.\nHer saldırının %30 şansla düşmanı zehirleyip 12 saniye boyunca 92 Nature hasarı verme şansı vardır. Tek bir hedefte en fazla 5 kez birikir. 240 kez kullanılabilir."
   },
   "39d3e3a13e00668b": {
     "en": "Backstab the target, causing 150% weapon damage plus 150 to the target. Must be behind the target. Requires a dagger in the main hand. Awards 1 combo point.",
@@ -1094,10 +1150,6 @@
   "3a1c828982f2bdb5": {
     "en": "You become encased in a block of ice, protecting you from all physical attacks and spells for 10 sec, but during that time you cannot attack, move, or cast spells.",
     "tr": "Bir buz bloğuna gömülürsün; 10 saniye boyunca tüm fiziksel saldırı ve büyülerden korunursun, ancak bu sürede saldıramaz, hareket edemez ve büyü yapamazsın."
-  },
-  "3a48553f291294cb": {
-    "en": "Max level changed from 3 to 2. Moved from Tier 4 to Tier 2. Value adjustment: 20%(Classic Era: 13%).",
-    "tr": "Maksimum seviye 3'ten 2'ye değişti. Tier 4'ten tier 2'ye taşındı. Değer ayarı: %20 (Classic Era: %13)."
   },
   "3a6f27658d196d78": {
     "en": "Heal your target for 156 to 182 (+71.4% of spell power).",
@@ -1123,10 +1175,6 @@
     "en": "Hurls a lightning bolt at the enemy, dealing 119 to 133 (+57.1% of spell power) Nature damage and then jumping to additional nearby enemies. Each jump reduces the damage by 30%. Affects 3 total targets.",
     "tr": "Düşmana bir yıldırım fırlatır; 119 - 133 (+büyü gücünün %57.1'i) Nature hasarı verir, ardından yakındaki ek düşmanlara sıçrar. Her sıçrama hasarı %30 azaltır. Toplam 3 hedefi etkiler."
   },
-  "3b203fade126476a": {
-    "en": "Your Lancing ability has a 40% chance to add 2 combo points to your target.",
-    "tr": "Shank yeteneğin hedefe %40 şansla 2 combo point ekler."
-  },
   "3b326c95456aa5a2": {
     "en": "While fishing with a Lure active, you have a 50% chance to catch an extra fish.",
     "tr": "Aktif bir Lure ile balık tutarken %50 ihtimalle fazladan bir balık yakalarsın."
@@ -1143,13 +1191,13 @@
     "en": "Increases your armor by 75% Intelligence.",
     "tr": "Zırhını Intellect'inin %75'i kadar artırır."
   },
-  "3bf9fd4b00e4f201": {
-    "en": "Increases the hit chance of your secondary attack by 7%.",
-    "tr": "İkincil saldırının isabet ihtimalini %7 artırır."
-  },
   "3c02c94eadb7f877": {
     "en": "Creates a portal, teleporting group members that use it to Ironforge.",
     "tr": "Kullanan grup üyelerini Ironforge'a ışınlayan bir portal açar."
+  },
+  "3c377fddb0b3856f": {
+    "en": "Maximum level changed from 5 to 3. Moved from Tier 1 to Tier 2. Numerical adjustments: 3%(Classic Era: 1%), 6%(Classic Era: 2%), 10%(Classic Era: 3%).",
+    "tr": "Maksimum rank 5'ten 3'e değişti. Tier 1'den tier 2'ye taşındı. Sayısal ayarlar: %3 (Classic Era: %1), %6 (Classic Era: %2), %10 (Classic Era: %3)."
   },
   "3c49263be9c6171e": {
     "en": "Increases the critical damage bonus of your Sinister Strike, Gouge, Backstab, Mutilate, Ghostly Strike, and Bleed abilities by 10%.",
@@ -1163,10 +1211,6 @@
     "en": "Gives your Lightning Bolt and Chain Lightning spells a 10% chance to cast a second, similar spell on the same target at no additional cost that causes half damage and no threat.",
     "tr": "Lightning Bolt ve Chain Lightning büyülerine, aynı hedefe ek maliyet olmadan yarım hasar veren ve tehdit üretmeyen ikinci benzer bir büyü cast etme şansı %10 verir."
   },
-  "3c9c5b6108fb71f7": {
-    "en": "Your Fury, Berserker Rage, Blood Fury, Death Wish, and Bloodlust abilities restore 1.0% of your maximum health for your next 3 melee attacks.",
-    "tr": "Fury, Berserker Rage, Blood Fury, Death Wish ve Bloodlust yeteneklerin bir sonraki 3 yakın dövüş saldırın için maksimum canının %1,0'ını geri verir."
-  },
   "3d1ae18d85fa3905": {
     "en": "Inflicts 50 damage and reduces the enemy target's movement speed by 60% for 10 sec.",
     "tr": "50 hasar verir ve düşman hedefin hareket hızını 10 saniye boyunca %60 azaltır."
@@ -1174,6 +1218,10 @@
   "3d2570dc2cf4f1f9": {
     "en": "A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec.",
     "tr": "Yakın dövüş silah hasarının %100'ü kadar hasar veren ve 3 saniye boyunca hareket hızını %30 artıran güçlü bir tekme."
+  },
+  "3d673e442add275f": {
+    "en": "When in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 178 additional base armor per level; each defense skill point that exceeds your level five times also provides 0.67 base armor. This number can be further multiplied by these forms.",
+    "tr": "Bear Form, Cat Form, Dire Bear Form ya da Moonkin Form'dayken seviye başına 178 ek temel zırh kazanırsın; savunma becerinin seviyenin beş katını aşan her puanı da 0,67 temel zırh verir. Bu değer formların çarpanlarıyla daha da artabilir."
   },
   "3d9845c8359ae188": {
     "en": "Heals a friendly target for 799 to 883 (+21.4% of spell power), an additional 805 (+50% of spell power) over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
@@ -1191,10 +1239,6 @@
     "en": "Your spells and attacks have a 20% chance of draining the target's health, up to 5% of your maximum health.",
     "tr": "Büyü ve saldırılarının hedefin canını emme şansı %20'dir; en fazla maksimum canının %5'i kadar."
   },
-  "3e600f6d71ec7f08": {
-    "en": "Consumes 25% of your base health, causing your next 4 melee attacks to generate 5 rage each. Lasts 8 seconds. 15 second cooldown.",
-    "tr": "Temel canının %25'ini harcar; sonraki 4 yakın dövüş saldırın 5'er Öfke üretir. 8 saniye sürer. 15 saniye bekleme süresi."
-  },
   "3e9fd17dd32cbb51": {
     "en": "Gives your pet a 100% chance to gain a 30% attack speed increase for 8 sec after dealing a critical strike.",
     "tr": "Pet'in kritik vuruş yaptıktan sonra %100 şansla 8 saniye boyunca %30 saldırı hızı artışı kazanır."
@@ -1210,6 +1254,22 @@
   "3f863534a3d7bff1": {
     "en": "Summons a Stoneskin Totem with 5 health at the feet of the caster. The totem protects party members within 30 yards, reducing Physical damage taken by 30. Lasts 5 min.",
     "tr": "Cast edenin ayağının dibine 5 canlı bir Stoneskin Totem çağırır. Totem 30 yard içindeki grup üyelerini korur ve aldıkları fiziksel hasarı 30 azaltır. 5 dakika sürer."
+  },
+  "3f8c20390e57ad41": {
+    "en": "Rank 4:Value: 435 (Classic Era: 350%), 98 (Classic Era: 343)",
+    "tr": "Rank 4: Değer 435 (Classic Era: %350), 98 (Classic Era: 343)"
+  },
+  "3fa0053efa1b902c": {
+    "en": "When Holy Shock is cast on allies unaffected by your Oath of Light, the critical strike chance increases by 15%.",
+    "tr": "Oath of Light'ın etkilemediği müttefiklere Holy Shock cast edildiğinde kritik vuruş şansı %15 artar."
+  },
+  "3fb05289d9967bd8": {
+    "en": "Mastering the power of lightning reduces the casting time of Lightning Bolt by 0.5 seconds and removes the cooldown of Chain Lightning. Lasts 15 seconds.",
+    "tr": "Yıldırımın gücüne hâkim olarak Lightning Bolt'un cast süresini 0,5 saniye kısaltır ve Chain Lightning'in bekleme süresini kaldırır. 15 saniye sürer."
+  },
+  "3fe28d4d21c0a708": {
+    "en": "Maximum rating changed from 5 to 3. Moved from column 3 to column 4. Numerical adjustments: 7%(Classic Era: 4%), 13%(Classic Era: 8%), 20%(Classic Era: 12%).",
+    "tr": "Maksimum rank 5'ten 3'e değişti. Sütun 3'ten sütun 4'e taşındı. Sayısal ayarlar: %7 (Classic Era: %4), %13 (Classic Era: %8), %20 (Classic Era: %12)."
   },
   "40005a8e99dc54a2": {
     "en": "Increases the damage and critical strike chance of your Moonfire spell by 10%.",
@@ -1227,10 +1287,6 @@
     "en": "Attempts to cure 1 poison effect on the target, and 1 more poison effect every 2 seconds for 8 sec.",
     "tr": "Hedefteki 1 zehir etkisini temizlemeye çalışır ve 8 saniye boyunca her 2 saniyede 1 zehir etkisini daha temizler."
   },
-  "4091eb346d11d1c3": {
-    "en": "Move from column 4 to column 3. Value adjustment: 50%(Classic Era: 15%).",
-    "tr": "Sütun 4'ten sütun 3'e taşındı. Değer ayarı: %50 (Classic Era: %15)."
-  },
   "41771185d9852dbd": {
     "en": "Drains the soul of the target, causing 420 (+50% of spell power) Shadow damage over 15 sec. Non-trivial targets damaged by Drain Soul have a chance to grant you a Soul Shard. Non-trivial targets killed by Drain Soul will always grant you a Soul shard. Soul Shards are required for other spells.",
     "tr": "Hedefin ruhunu emer; 15 saniye boyunca 420 (+büyü gücünün %50'si) Shadow hasarı verir. Drain Soul ile hasar alan önemsiz olmayan hedeflerin sana Soul Shard verme şansı vardır; Drain Soul ile öldürülen önemsiz olmayan hedefler her zaman Soul Shard verir. Soul Shard'lar başka büyüler için gerekir."
@@ -1238,6 +1294,10 @@
   "41e59fd511db285f": {
     "en": "Increases your Physical and Holy damage dealt by 1% for 30 sec after landing a non-periodic critical strike. Stacks up to 3 times.",
     "tr": "Periyodik olmayan bir kritik vuruş yaptıktan sonra 30 saniye boyunca Physical ve Holy hasarını %1 artırır. En fazla 3 kez birikir."
+  },
+  "41f676c426bc1a4f": {
+    "en": "Increases the energy generated by your Stabbing ability by 15 and reduces the cooldown by 2.0 seconds.",
+    "tr": "Shank'in ürettiği Enerji'yi 15 artırır ve bekleme süresini 2,0 saniye kısaltır."
   },
   "4211b8093afc1b38": {
     "en": "Increases Honor Points gained by 10%.",
@@ -1303,6 +1363,10 @@
     "en": "Collect the items the target carries.",
     "tr": "Hedefin taşıdığı eşyaları toplar."
   },
+  "44bab25a07cb1ed3": {
+    "en": "Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by 9% for 10 sec.",
+    "tr": "Mind Blast ve tam kanallanan Mind Flay, Dark Inspiration'ı tetikler; senin ve grubunun Spirit'ini 10 saniye boyunca %9 artırır."
+  },
   "44ca42a546fc6f51": {
     "en": "Hurls a hammer that strikes an enemy for 474 to 522 (+42.9% of spell power) Holy damage. Only usable on enemies that have 20% or less health.",
     "tr": "Bir düşmana çekiç fırlatır; 474 - 522 (+büyü gücünün %42.9'u) Holy hasar verir. Yalnızca canı %20 veya altında olan düşmanlara kullanılabilir."
@@ -1343,6 +1407,10 @@
     "en": "Increases the target's Intellect by 31 for 1 hour.",
     "tr": "Hedefin Intellect'ini 1 saat boyunca 31 artırır."
   },
+  "46496c83f81e6bf0": {
+    "en": "Your jab has a 60% chance to add 2 combo points to your target.",
+    "tr": "Shank'in hedefine %60 şansla 2 Combo Point ekler."
+  },
   "46744fcf00b0ed9a": {
     "en": "Increases the threat generated by Holy Strike by 10%. Holy Strike also reduces damage taken by 2% for 6 seconds while Righteous Fury is active.",
     "tr": "Holy Strike'ın yarattığı tehdidi %10 artırır. Righteous Fury aktifken Holy Strike ayrıca 6 saniye boyunca aldığın hasarı %2 azaltır."
@@ -1367,10 +1435,6 @@
     "en": "Summons a Poison Cleansing Totem with 5 health at the feet of the caster that attempts to remove 1 poison effect from party members within 30 yards every 5 seconds. Lasts 5 min.",
     "tr": "Cast edenin ayağının dibine 5 canlı bir Poison Cleansing Totem çağırır; totem her 5 saniyede 30 yard içindeki grup üyelerinden 1 zehir etkisini kaldırmaya çalışır. 5 dakika sürer."
   },
-  "4748897db548f22a": {
-    "en": "Move from column 3 to column 4. Value adjustment: 50%(Classic Era: 15%).",
-    "tr": "Sütun 3'ten sütun 4'e taşındı. Değer ayarı: %50 (Classic Era: %15)."
-  },
   "476997eae40d8db7": {
     "en": "Reduces the casting time of your Healing Wave spell by 0.5 sec.",
     "tr": "Healing Wave büyünün cast süresini 0.5 saniye kısaltır."
@@ -1390,10 +1454,6 @@
   "485ea6499cdea8c8": {
     "en": "Blasts enemies near the caster for 71 to 80 (+2.9% of spell power) Frost damage and freezes them in place for up to 8 sec. Damage caused may interrupt the effect.",
     "tr": "Cast edenin yakınındaki düşmanlara 71 - 80 (+büyü gücünün %2.9'u) Frost hasarı verir ve onları en fazla 8 saniye olduğu yere dondurur. Verilen hasar etkiyi bozabilir."
-  },
-  "4862864c61798967": {
-    "en": "Move from Tier 1 to Tier 2. Value adjustment: 20 points (Classic Era: 10 points).",
-    "tr": "Tier 1'den tier 2'ye taşındı. Değer ayarı: 20 puan (Classic Era: 10 puan)."
   },
   "4864267ba69390f9": {
     "en": "Causes the enemy target to run in horror for 3 sec and causes 460 (+21.4% of spell power) Shadow damage. The caster gains 100% of the damage caused in health.",
@@ -1427,13 +1487,13 @@
     "en": "Confuse up to 5 enemies within 8 yards for 3 seconds. Any damage will interrupt this effect.",
     "tr": "8 yard içindeki en fazla 5 düşmanı 3 saniye şaşırtır. Herhangi bir hasar etkiyi keser."
   },
+  "4938c34a07b55b89": {
+    "en": "Increases the energy generated by your Stabbing ability by 6 and reduces the cooldown by 0.8 seconds.",
+    "tr": "Shank'in ürettiği Enerji'yi 6 artırır ve bekleme süresini 0,8 saniye kısaltır."
+  },
   "4954e884d4ee6c89": {
     "en": "Killing a non-trivial target afflicted by your Drain Soul increases your Mana regeneration by 100% for 10 sec and allows 100% of normal Mana regeneration to continue while casting.",
     "tr": "Drain Soul etkisindeki önemsiz olmayan bir hedefi öldürmek 10 saniye boyunca Mana yenilenmeni %100 artırır ve cast ederken normal Mana yenilenmenin %100'ünün devam etmesini sağlar."
-  },
-  "498288fd6cab6ff6": {
-    "en": "Rank 7:Value: 402 (Classic Era: 431), 474 points (Classic Era: 509 points)",
-    "tr": "Rank 7: Değer 402 (Classic Era: 431), 474 puan (Classic Era: 509 puan)"
   },
   "49937c29441d293a": {
     "en": "Rank 11:Value: 457 (Classic Era: 515), 493 points (Classic Era: 555 points)",
@@ -1483,6 +1543,10 @@
     "en": "Grants you a 100% chance to generate 5 Rage when you Dodge or Parry while a shield is equipped.",
     "tr": "Kalkan kuşanılmışken Dodge veya Parry yaptığında %100 şansla 5 Öfke üretirsin."
   },
+  "4bf4eabe96cff153": {
+    "en": "Rank 7:Value: 167 (Classic Era: 237), 196 points (Classic Era: 279 points)",
+    "tr": "Rank 7: Değer 167 (Classic Era: 237), 196 puan (Classic Era: 279 puan)"
+  },
   "4c008a554ac6cdd5": {
     "en": "\"I'll teach you how to summon this mount.\"",
     "tr": "\"Bu bineği nasıl çağıracağını sana öğreteceğim.\""
@@ -1507,6 +1571,10 @@
     "en": "Reduces the casting time of Fireball, Frostfire Bolt and Arcane Wrath by 0.5 seconds.",
     "tr": "Fireball, Frostfire Bolt ve Arcane Wrath cast süresini 0,5 saniye kısaltır."
   },
+  "4ce9386cbf720fcb": {
+    "en": "Max level changed from 1 to 2. Moved from Tier 7 to Tier 3. Value adjustment: 5 points (Classic Era: 10 points).",
+    "tr": "Maksimum rank 1'den 2'ye değişti. Tier 7'den tier 3'e taşındı. Değer ayarı: 5 puan (Classic Era: 10 puan)."
+  },
   "4d50dfde59786413": {
     "en": "Increases the maximum number of targets you may have affected by Entangling Roots by 2.",
     "tr": "Entangling Roots ile aynı anda etkileyebileceğin maksimum hedef sayısını 2 artırır."
@@ -1514,6 +1582,10 @@
   "4d8aa8f5bcb566d6": {
     "en": "Increases your spell damage and healing by up to 30% of your Intelligence.",
     "tr": "Büyü hasarını ve iyileştirmeni Intellect'inin en fazla %30'u kadar artırır."
+  },
+  "4e08e3bf6d49fb6c": {
+    "en": "Increases the time before your Rage begins to decay after leaving combat by 8 sec.",
+    "tr": "Savaştan çıktıktan sonra Öfke'nin azalmaya başlamasından önceki süreyi 8 saniye uzatır."
   },
   "4e85daea0ed4701c": {
     "en": "Instantly counterattack any enemy that strikes you in melee for 15 sec. Melee attacks made from behind cannot be counterattacked. A maximum of 30 attacks will cause retaliation.",
@@ -1530,6 +1602,10 @@
   "4f181e09be08bd10": {
     "en": "Immerse a weapon with poison. Lasts for 30 minutes.\nEach attack has a 20% chance to poison the enemy, instantly dealing 20 to 26 Nature damage. Can be used 85 times.",
     "tr": "Silaha zehir sürer. 30 dakika sürer.\nHer saldırının düşmanı zehirleme şansı %20'dir; zehir anında 20 - 26 Nature hasarı verir. 85 kez kullanılabilir."
+  },
+  "4f315293f43b2601": {
+    "en": "Maximum rank changed from 5 to 3. Moved from column 2 to column 3. Effect override.",
+    "tr": "Maksimum rank 5'ten 3'e değişti. Sütun 2'den sütun 3'e taşındı. Efekt değiştirildi."
   },
   "4f88437b004edb51": {
     "en": "Creates a portal, teleporting group members that use it to Thunder Bluff.",
@@ -1554,6 +1630,18 @@
   "5176570882e23dcf": {
     "en": "Calls down a fiery rain to burn enemies in the area of effect for 884 Fire damage over 8 sec.",
     "tr": "Alevli bir yağmur indirir; alandaki düşmanlara 8 saniye boyunca 884 Fire hasarı verir."
+  },
+  "5184ce1987ba4f25": {
+    "en": "Numerical adjustments: 101 (Classic Era: 148), 131 points (Classic Era: 194), 44 points (Classic Era: 56).",
+    "tr": "Sayısal ayarlar: 101 (Classic Era: 148), 131 puan (Classic Era: 194), 44 puan (Classic Era: 56)."
+  },
+  "5232da80ab4c8557": {
+    "en": "When in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 179 additional base armor points per level; each point of defense that exceeds your level five times also gives you 1.33 base armor points. This number can be further multiplied by these forms.",
+    "tr": "Bear Form, Cat Form, Dire Bear Form ya da Moonkin Form'dayken seviye başına 179 ek temel zırh kazanırsın; savunma becerinin seviyenin beş katını aşan her puanı da 1,33 temel zırh verir. Bu değer formların çarpanlarıyla daha da artabilir."
+  },
+  "5244d5946cabd5b3": {
+    "en": "Rank 2:Value: 336 (Classic Era: 335)",
+    "tr": "Rank 2: Değer 336 (Classic Era: 335)"
   },
   "52533f9f48a1f7c7": {
     "en": "Allows the friendly target to detect greater invisibility for 10 min.",
@@ -1587,6 +1675,10 @@
     "en": "Increases the critical strike chance of your Flamestrike spell by 15%.",
     "tr": "Flamestrike büyünün kritik vuruş şansını %15 artırır."
   },
+  "5455a16f197d7ce2": {
+    "en": "Move from Tier 1 to Tier 2. Numerical adjustments: 4 points (Classic Era: 2 points), 8 points (Classic Era: 4 points), 12 points (Classic Era: 6 points).",
+    "tr": "Tier 1'den tier 2'ye taşındı. Sayısal ayarlar: 4 puan (Classic Era: 2 puan), 8 puan (Classic Era: 4 puan), 12 puan (Classic Era: 6 puan)."
+  },
   "54d13bd13427d582": {
     "en": "Gives your arcane and nature spells a 70% chance to not lose cast time when you take damage.",
     "tr": "Arcane ve Nature büyülerinin, hasar aldığında cast süresini kaybetmeme şansını %70 yapar."
@@ -1599,9 +1691,9 @@
     "en": "Gives you a 40% chance after Blocking and a 100% chance after receiving a non-periodic critical strike to gain an extra attack. Stores up to 4 extra attacks. Cannot occur from Blocks more than once every 1.5 sec.",
     "tr": "Blok yaptıktan sonra %40, periyodik olmayan bir kritik vuruş aldıktan sonra %100 şansla fazladan bir saldırı kazanırsın. En fazla 4 ekstra saldırı depolar. Bloklardan 1,5 saniyede en fazla bir kez tetiklenir."
   },
-  "5574655a76d971d9": {
-    "en": "Increases the damage done by your Arcane and Nature spells by 10%.",
-    "tr": "Arcane ve Nature büyülerinin verdiği hasarı %10 artırır."
+  "55720c70d94a4810": {
+    "en": "Increases the time before your Rage begins to decay after leaving combat by 6 sec.",
+    "tr": "Savaştan çıktıktan sonra Öfke'nin azalmaya başlamasından önceki süreyi 6 saniye uzatır."
   },
   "558acfec31d9762c": {
     "en": "Slam the target with your shield, causing 421 to 439 damage, increased by your Block Value, and has a 50% chance of dispelling 1 magic effect on the target. Causes a very high amount of threat.",
@@ -1639,6 +1731,10 @@
     "en": "Summons a Forsaken Warhorse as a mount.",
     "tr": "Binek olarak bir Forsaken savaş atı çağırır."
   },
+  "56a90d40836a15ff": {
+    "en": "Increases the time before your Rage begins to decay after leaving combat by 2 sec.",
+    "tr": "Savaştan çıktıktan sonra Öfke'nin azalmaya başlamasından önceki süreyi 2 saniye uzatır."
+  },
   "56d9ad4156eeeefe": {
     "en": "Place a Frost trap that creates an ice slick around itself for 30 sec when the first enemy approaches it. All enemies within 10 yards will be slowed by 60% while in the area of effect. Trap will exist for 1 min. Only one Frost trap can be active at a time.",
     "tr": "İlk düşman yaklaşınca çevresinde 30 saniye süren buzlu bir zemin oluşturan bir Frost tuzağı kurar. Alandaki 10 yard içindeki tüm düşmanlar %60 yavaşlar. Tuzak 1 dakika kalır. Aynı anda yalnızca bir Frost tuzağı aktif olabilir."
@@ -1659,10 +1755,6 @@
     "en": "Purifies the friendly target, removing 1 disease effect and 1 poison effect.",
     "tr": "Dost hedefi arındırır; 1 hastalık ve 1 zehir etkisini kaldırır."
   },
-  "57b5bc77833a621e": {
-    "en": "Value adjustment: 15%(Classic Era: 8%).",
-    "tr": "Değer ayarı: %15 (Classic Era: %8)."
-  },
   "57b8dc7c85a0e25d": {
     "en": "Shapeshift into Travel Form, increasing movement speed by 40%. Also protects the caster from Polymorph effects. Only useable outdoors. The act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
     "tr": "Travel Form'a dönüşür ve hareket hızı %40 artar. Ayrıca Polymorph etkilerinden korur. Yalnızca açık alanda kullanılabilir. Dönüşüm, Polymorph ve hareket kısıtlayan etkileri kaldırır."
@@ -1671,21 +1763,17 @@
     "en": "Reduces the cooldown of your Sprint and Evasion abilities by 60%.",
     "tr": "Sprint ve Evasion yeteneklerinin bekleme süresini %60 azaltır."
   },
+  "59572ac82004a14e": {
+    "en": "Increases your chance to hit with off-hand attacks by 10%.",
+    "tr": "Off-hand saldırılarının isabet şansını %10 artırır."
+  },
   "5976d3a0a17e7db5": {
     "en": "Max rank changed from 3 to 2. Moved from tier 2 to tier 3. Effect override.",
     "tr": "Maksimum rank 3'ten 2'ye düştü. Tier 2'den Tier 3'e taşındı. Etki değişti."
   },
-  "5977cdde52c2bf2a": {
-    "en": "Rank 5:Value: 196 (Classic Era: 140), 45 seconds (Classic Era: 30)",
-    "tr": "Rank 5: Değer 196 (Classic Era: 140), 45 saniye (Classic Era: 30)"
-  },
   "5a0420b72dd03983": {
     "en": "Levels 2 to 4 no longer exist (Classic Era up to Level 4)",
     "tr": "Seviye 2-4 artık yok (Classic Era'da seviye 4'e kadar)"
-  },
-  "5a407230d494dd68": {
-    "en": "Make an oath to protect an allied target for 5 minutes, increasing the healing of your Holy Light, Flash of Light, and Holy Shock by your level. Paladins can only make one Holy Oath at a time.",
-    "tr": "Bir müttefik hedefi 5 dakika boyunca korumak için yemin et; Holy Light, Flash of Light ve Holy Shock iyileştirmeni seviyen kadar artırır. Paladin'ler aynı anda yalnızca bir Holy Oath edebilir."
   },
   "5a4b3af6092d051f": {
     "en": "Instantly attacks with both weapons for 75% weapon damage plus an additional 17 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points.",
@@ -1727,9 +1815,9 @@
     "en": "Increases the critical strike chance of all your spells and attacks by 2%.",
     "tr": "Tüm büyü ve saldırılarının kritik vuruş şansını %2 artırır."
   },
-  "5c7f912c1cd951f2": {
-    "en": "Your Mind Blast and Fully Guided Mind Flay trigger Dark Enlightenment, increasing your and party members 'Spirit by 3% for 10 seconds.",
-    "tr": "Mind Blast ve Fully Guided Mind Flay, Dark Enlightenment'ı tetikler; senin ve grup üyelerinin Spirit'ini 10 saniye boyunca %3 artırır."
+  "5bf6ef3596385e91": {
+    "en": "Maximum rating changed from 2 to 3. Moved from column 4 to column 1. Numerical adjustments: 23%(Classic Era: 35%), 10%(Classic Era: 15%), 47%(Classic Era: 70%).",
+    "tr": "Maksimum rank 2'den 3'e değişti. Sütun 4'ten sütun 1'e taşındı. Sayısal ayarlar: %23 (Classic Era: %35), %10 (Classic Era: %15), %47 (Classic Era: %70)."
   },
   "5c8df3ac26f23989": {
     "en": "Increases your melee attack speed by 25% for your next 3 swings after dealing a melee critical strike.",
@@ -1755,9 +1843,9 @@
     "en": "Reduces the cooldown of your Reincarnation spell by 20 min, increases your maximum health by 4%, and increases the amount of health and Mana you reincarnate with by an additional 20%.",
     "tr": "Reincarnation büyünün bekleme süresini 20 dakika azaltır, maksimum canını %4 artırır ve dirildiğin can ile Mana miktarını ek %20 artırır."
   },
-  "5d25f4bbe5d98169": {
-    "en": "Move from column 3 to column 1.",
-    "tr": "Sütun 3'ten sütun 1'e taşındı."
+  "5d1d60f7381b3cd1": {
+    "en": "Reduces the movement speed penalty of Stealth by 15% and reduces the cooldown of Stealth by 6 seconds.",
+    "tr": "Stealth'in hareket hızı cezasını %15 azaltır ve Stealth'in bekleme süresini 6 saniye kısaltır."
   },
   "5d556b9236e0fcbe": {
     "en": "Increases the effect of your next Curse of Weakness or Bane of Agony by 50%, or your next Curse of Exhaustion by 0%. Lasts 30 sec.",
@@ -1787,10 +1875,6 @@
     "en": "Upon death, the priest becomes the Spirit of Redemption for 15 sec. The Spirit of Redemption cannot move, attack, be attacked or targeted by any spells or effects. While in this form the priest can cast any healing spell free of cost. When the effect ends, the priest dies.",
     "tr": "Öldüğünde priest 15 saniye boyunca Spirit of Redemption'a dönüşür. Spirit of Redemption hareket edemez, saldıramaz, saldırıya uğramaz ve hiçbir büyü veya etkiyle hedef alınamaz. Bu formdayken priest her iyileştirme büyüsünü maliyetsiz cast edebilir. Etki bitince priest ölür."
   },
-  "5f00ea4fbf1ccd6c": {
-    "en": "Immerse a weapon with poison. Lasts for 30 minutes.\nEach attack has a 30% chance to poison the enemy, reducing all healing effects by 165 for 15 seconds. Stacks up to 5 times on a single target. Can be used 160 times.",
-    "tr": "Silaha zehir sürer. 30 dakika sürer.\nHer saldırının düşmanı zehirleme şansı %30'dur; tüm iyileştirme etkileri 15 saniye boyunca 165 azalır. Tek bir hedefte en fazla 5 kez birikir. 160 kez kullanılabilir."
-  },
   "5f1e818dfd052571": {
     "en": "Physical damage caused by the target is reduced by 37 for 2 min. Only one Curse per Warlock can be active on any one target.",
     "tr": "Hedefin verdiği fiziksel hasar 2 dakika boyunca 37 azalır. Bir hedefte her Warlock'un yalnızca bir Curse'ü aktif olabilir."
@@ -1799,17 +1883,9 @@
     "en": "Silences the target, preventing them from casting spells for 5 sec and interrupting their spellcasts for 3 sec.",
     "tr": "Hedefi susturur; 5 saniye boyunca büyü yapmasını engeller ve büyü cast'ini 3 saniye keser."
   },
-  "5f6298c94f8c98db": {
-    "en": "Rank 7:Value: 293 (Classic Era: 517), 309 points (Classic Era: 545 points)",
-    "tr": "Rank 7: Değer 293 (Classic Era: 517), 309 puan (Classic Era: 545 puan)"
-  },
   "5f724e770e638b80": {
     "en": "Causes 75 damage, stops your attack, and incapacitates the target for 4 sec. The target must be facing you. Any damage taken will break the effect. Awards 1 combo point.",
     "tr": "75 hasar verir, saldırını durdurur ve hedefi 4 saniye etkisiz bırakır. Hedef sana dönük olmalıdır. Alınan herhangi bir hasar etkiyi bozar. 1 combo puanı kazandırır."
-  },
-  "5f7dfda5bdde2703": {
-    "en": "Rank 4:Value: 611 (Classic Era: 712), 691 points (Classic Era: 804 points)",
-    "tr": "Rank 4: Değer 611 (Classic Era: 712), 691 puan (Classic Era: 804 puan)"
   },
   "5f8caf9f6f1e8fb8": {
     "en": "Max rank changed from 5 to 3. Effect override.",
@@ -1818,6 +1894,10 @@
   "5fc380ce4cfec88b": {
     "en": "Increases the damage you deal with two-handed melee weapons by 3%.",
     "tr": "İki elli yakın dövüş silahlarıyla verdiğin hasarı %3 artırır."
+  },
+  "5fc839b8885e7275": {
+    "en": "Reduces the cast time of your Starfire by 0.1 sec and gives it an 8% chance to stun the target for 3 sec.",
+    "tr": "Starfire'ın cast süresini 0,1 saniye kısaltır ve ona %8 şansla hedefi 3 saniye sersemletme etkisi verir."
   },
   "5fe0b695a93feb41": {
     "en": "Turn an enemy into a bull and cause it to roam around for up to 50 seconds. During this time, the bull cannot attack or cast spells, but heals health quickly. Any damage will return the bull to normal. Each mage can only transform one target at a time. Can only be cast on beasts, humanoid creatures, and small animals.",
@@ -1862,6 +1942,10 @@
   "6181f9fef1b709fb": {
     "en": "After killing a non-trivial enemy, gives you a 40% increased critical strike chance on your next Sinister Strike, Backstab, Ambush, Mutilate, or Ghostly Strike. Lasts 20 sec.",
     "tr": "Önemsiz olmayan bir düşmanı öldürdükten sonra bir sonraki Sinister Strike, Backstab, Ambush, Mutilate veya Ghostly Strike'ının kritik vuruş şansı %40 artar. 20 saniye sürer."
+  },
+  "61a6a6a0eb6667ee": {
+    "en": "Classic Era named Improved Bite. Moved from Surprise tree to Combat tree. Effect rewritten.",
+    "tr": "Classic Era'da Improved Eviscerate idi. Assassination ağacından Combat ağacına taşındı. Efekt yeniden yazıldı."
   },
   "61b76ed668aced27": {
     "en": "After death, he becomes an elf, increasing his movement speed by 75%.",
@@ -1975,10 +2059,6 @@
     "en": "Reduces the energy cost of your next ability by 10 when you are fully charged and not in combat.",
     "tr": "Enerjin doluyken ve savaş dışındayken bir sonraki yeteneğinin enerji maliyetini 10 azaltır."
   },
-  "65825d6084d64343": {
-    "en": "Rank 7:Value: 350 (Classic Era: 496), 412 points (Classic Era: 584 points)",
-    "tr": "Rank 7: Değer 350 (Classic Era: 496), 412 puan (Classic Era: 584 puan)"
-  },
   "65a992cdcc575c1b": {
     "en": "Launches Arcane Missiles at the enemy, causing 209 (+28.6% of spell power) Arcane damage each second for 5 sec.",
     "tr": "Düşmana Arcane Missiles fırlatır; 5 saniye boyunca her saniye 209 (+büyü gücünün %28.6'sı) Arcane hasarı verir."
@@ -2035,14 +2115,6 @@
     "en": "Reduces the cooldown on your Power Word: Shield spell by 4 sec and reduces its mana cost by 15%.",
     "tr": "Power Word: Shield büyünün bekleme süresini 4 saniye, mana maliyetini %15 azaltır."
   },
-  "68248ea47c0ddbab": {
-    "en": "Increases the hit chance of your secondary attack by 4%.",
-    "tr": "İkincil saldırının isabet ihtimalini %4 artırır."
-  },
-  "682bc2b57c41da94": {
-    "en": "Rank 5:Value: 193 (Classic Era: 130)",
-    "tr": "Rank 5: Değer 193 (Classic Era: 130)"
-  },
   "682df428280b51b0": {
     "en": "Blasts the target with energy, dealing 218 to 254 (+42.9% of spell power) Arcane damage. Each time you cast Arcane Blast, you gain 15% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 175%. Effect stacks up to 4 times and lasts 15 sec from time of initial application.",
     "tr": "Hedefe enerji patlaması gönderir; 218 ile 254 arasında (+büyü gücünün %42,9'u) Arcane hasarı verir. Arcane Blast her cast edildiğinde Intellect değerinin %15'ini Büyü Hasarı olarak kazanırsın ve Arcane Blast'in mana maliyeti %175 artar. Etki en fazla 4 kez birikir ve ilk uygulanmasından itibaren 15 saniye sürer."
@@ -2050,6 +2122,10 @@
   "687a630aabc4b190": {
     "en": "Returns the spirit to the body, restoring a dead target to life with 2200 health and 2800 mana.",
     "tr": "Ruhu bedene döndürür; ölü hedefi 2200 can ve 2800 mana ile diriltir."
+  },
+  "688e34622c9896db": {
+    "en": "Finish skill. Mark the target. For each combo point, store a portion of the damage your attacks deal to the target. Double the damage stored for Garrote and Split. After 6 seconds, deal the stored damage to the target, but the damage does not exceed the upper limit determined by attack power and critical hit chance: 1: Store 12% damage, damage cap 165 + 4% melee attack power. 2 Points: Store 24% damage. Damage cap is 267 + 8% melee attack power. 3 Points: 36% damage stored. Maximum damage is 369 + 12% melee attack power. 4 points: Stores 48% of damage, with a maximum damage limit of 471 + 16% of melee attack strength. 5 Points: Store 60% damage. Damage cap is 573 + 20% melee attack power.",
+    "tr": "Bitirici yetenek. Hedefi işaretler. Her Combo Point için saldırılarının hedefe verdiği hasarın bir kısmını depolar; Garrote ve Rupture için depolanan hasar iki katıdır. 6 saniye sonra depolanan hasarı hedefe verir, ancak hasar attack power ve kritik vuruş şansıyla belirlenen sınırı aşmaz: 1: Hasarın %12'sini depolar, hasar sınırı 165 + yakın dövüş attack power'ın %4'ü. 2 puan: Hasarın %24'ünü depolar, hasar sınırı 267 + yakın dövüş attack power'ın %8'i. 3 puan: Hasarın %36'sını depolar, hasar sınırı 369 + yakın dövüş attack power'ın %12'si. 4 puan: Hasarın %48'ini depolar, hasar sınırı 471 + yakın dövüş attack power'ın %16'sı. 5 puan: Hasarın %60'ını depolar, hasar sınırı 573 + yakın dövüş attack power'ın %20'si."
   },
   "689fd2581aeb6efb": {
     "en": "Balance talent in Classic Era; can now be learned without talent",
@@ -2075,6 +2151,10 @@
     "en": "Displays the location of all nearby elemental creatures on a minimap. Only one tracking ability can be activated at a time.",
     "tr": "Yakındaki tüm elemental yaratıkların yerini minimap'te gösterir. Aynı anda yalnızca bir izleme yeteneği aktif olabilir."
   },
+  "69bbacf02e6c77b4": {
+    "en": "Reduces the movement speed penalty when you are in Stealth by 5%, and shortens the cooldown of Stealth by 2 seconds.",
+    "tr": "Stealth'teyken hareket hızı cezasını %5 azaltır ve Stealth'in bekleme süresini 2 saniye kısaltır."
+  },
   "69dcab1f2558e2db": {
     "en": "Increases movement speed by 2% every 5 seconds while moving, up to 60%. Taking damage or standing still reduces this effect.",
     "tr": "Hareket ederken her 5 saniyede hareket hızını %2 artırır, en fazla %60. Hasar almak ya da durmak bu etkiyi azaltır."
@@ -2091,17 +2171,9 @@
     "en": "Begins a ritual that summons the targeted group member. Requires the caster and 2 additional party members to complete the ritual. In order to participate, all players must be out of combat and right-click the portal and not move until the ritual is complete.",
     "tr": "Hedef grup üyesini çağıran bir ritüel başlatır. Ritüeli tamamlamak için cast eden ve 2 ek grup üyesi gerekir. Katılmak için tüm oyuncular savaş dışında olmalı, portala sağ tıklamalı ve ritüel bitene kadar hareket etmemelidir."
   },
-  "6aa74861bd87e373": {
-    "en": "Numerical adjustments: 95 (Classic Era: 141), 125 points (Classic Era: 187), 44 points (Classic Era: 56).",
-    "tr": "Sayısal ayar: 95 (Classic Era: 141), 125 puan (Classic Era: 187), 44 puan (Classic Era: 56)."
-  },
   "6aac80b00982834e": {
     "en": "Breathing underwater 300% longer.",
     "tr": "Su altında %300 daha uzun nefes tutabilirsin."
-  },
-  "6b0cc21b44e72607": {
-    "en": "Your Mind Blast and Fully Guided Mind Flay trigger Dark Enlightenment, increasing your and party members 'Spirit by 9% for 10 seconds.",
-    "tr": "Mind Blast ve Fully Guided Mind Flay, Dark Enlightenment'ı tetikler; senin ve grup üyelerinin Spirit'ini 10 saniye boyunca %9 artırır."
   },
   "6b32416d3e7d8852": {
     "en": "Increases your Stealth detection as if you were 1 level higher and reduces your chance to be hit by spells and ranged attacks by 2%.",
@@ -2134,6 +2206,10 @@
   "6d102d6b751b2696": {
     "en": "Hurls an immense fiery boulder that causes 520 to 646 (+100% of spell power) Fire damage and an additional 212 (+60% of spell power) Fire damage over 12 sec.",
     "tr": "Devasa alevli bir kaya fırlatır; 520 - 646 (+büyü gücünün %100'ü) Fire hasarı ve 12 saniye boyunca ek 212 (+büyü gücünün %60'ı) Fire hasarı verir."
+  },
+  "6d213996ff0a0f7b": {
+    "en": "Make an oath to protect an allied target for 1 hour, increasing the healing of your Holy Light, Flash of Light, and Holy Shock by your level. Paladins can only make one Holy Oath at a time.",
+    "tr": "Müttefik bir hedefi 1 saat korumak için yemin edersin; Holy Light, Flash of Light ve Holy Shock'unun ona yaptığı iyileştirmeyi seviyen kadar artırır. Paladin aynı anda yalnızca bir Holy Oath edebilir."
   },
   "6d34235ca3e97c17": {
     "en": "Increases the critical strike chance of your Holy Shock and Holy Strike spells by 15%, and all other spells by 5%.",
@@ -2199,6 +2275,10 @@
     "en": "Zooms in the hunter's vision. Only usable outdoors. Lasts 1 min.",
     "tr": "Hunter'ın görüşünü yakınlaştırır. Yalnızca açık alanda kullanılabilir. 1 dakika sürer."
   },
+  "6facce2c0d0668d2": {
+    "en": "Move from Tier 2 to Tier 4. Value adjustment: 90 seconds (Classic Era: 1.5 minutes).",
+    "tr": "Tier 2'den tier 4'e taşındı. Değer ayarı: 90 saniye (Classic Era: 1,5 dakika)."
+  },
   "6fc147c922217cdc": {
     "en": "You deal 20% increased damage with all attacks while you do not have an active pet.",
     "tr": "Aktif pet'in yokken tüm saldırılarla %20 daha fazla hasar verirsin."
@@ -2226,10 +2306,6 @@
   "70e28578aaed6591": {
     "en": "Gives you an 80% chance to gain 10 rage when transforming into Bear Form or Dire Bear Form. When transforming into Cat Form, restores 80% of the energy you had when you were last in Cat Form, and restores 8 additional energy per second depending on how long you have been away from Bear Form and Dire Bear Form, for a total of up to 80 energy.",
     "tr": "Ayı Formu veya Dire Bear Formu'na dönüşürken %80 ihtimalle 10 Öfke kazanırsın. Kedi Formu'na dönüşürken en son Kedi Formu'nda sahip olduğun Enerji'nin %80'sini geri kazanırsın; ayrıca Ayı Formu ve Dire Bear Formu'ndan ne kadar uzak kaldığına bağlı olarak saniyede 8 ek Enerji geri kazanırsın (toplamda en fazla 80 Enerji)."
-  },
-  "7103e3169ea32894": {
-    "en": "Increases the energy cost of Be Poisoned To by 10 points.",
-    "tr": "Poised yeteneğinin enerji maliyeti indirimini 10 puan artırır."
   },
   "7115f0c5db22586f": {
     "en": "Rank 3:Value: 474 (Classic Era: 504), 522 points (Classic Era: 556 points)",
@@ -2283,6 +2359,10 @@
     "en": "Increases the damage you deal with two-handed melee weapons by 6%.",
     "tr": "İki elli yakın dövüş silahlarıyla verdiğin hasarı %6 artırır."
   },
+  "732d7684b723abc1": {
+    "en": "When Holy Shock is cast on allies unaffected by your Oath of Light, the critical strike chance increases by 30%.",
+    "tr": "Oath of Light'ın etkilemediği müttefiklere Holy Shock cast edildiğinde kritik vuruş şansı %30 artar."
+  },
   "735de07ef5f2956b": {
     "en": "Sends a shadowy bolt at the enemy, causing 253 to 283 (+85.7% of spell power) Shadow damage.",
     "tr": "Düşmana gölgeli bir ok gönderir; 253 - 283 (+büyü gücünün %85.7'si) Shadow hasarı verir."
@@ -2295,9 +2375,17 @@
     "en": "Classic Era: Demon Intelligence. Max rank increased from 5 to 3. Effect rewritten.",
     "tr": "Classic Era'daki adı Demon Intelligence. Maksimum rank 5'ten 3'e değişti. Efekt yeniden yazıldı."
   },
+  "73a32aa93f5e0dd7": {
+    "en": "Gives you a 100% chance to gain an additional 5 Rage any time you get a critical strike while in Bear Form or Dire Bear Form. In addition, your non-periodic critical strikes from Cat Form abilities that generate Combo Points have a 100% chance to add an additional Combo Point.",
+    "tr": "Bear Form ya da Dire Bear Form'dayken her kritik vuruşta %100 şansla 5 ek Öfke kazanırsın. Ayrıca Cat Form'da Combo Point üreten yeteneklerle yaptığın periyodik olmayan kritik vuruşlar %100 şansla ek bir Combo Point ekler."
+  },
   "74272081daa0282b": {
     "en": "Increases your Physical and Holy damage dealt by 2% for 30 sec after landing a non-periodic critical strike. Stacks up to 3 times.",
     "tr": "Periyodik olmayan bir kritik vuruş yaptıktan sonra 30 saniye boyunca Physical ve Holy hasarını %2 artırır. En fazla 3 kez birikir."
+  },
+  "747472b3d881e867": {
+    "en": "Move from Tier 2 to Tier 3. Value adjustment: 3%(Classic Era: 4%).",
+    "tr": "Tier 2'den tier 3'e taşındı. Değer ayarı: %3 (Classic Era: %4)."
   },
   "74840a6d0796f8a1": {
     "en": "Max rank changed from 5 to 3. Moved from tier 1 to tier 2. Effect override.",
@@ -2306,10 +2394,6 @@
   "74b0017ecc6a3d19": {
     "en": "In Classic Era, it is called Deadly Shot. Moved from layer 2 to layer 1. The value remains unchanged, and the wording is adjusted.",
     "tr": "Classic Era'daki adı Deadly Shot. Katman 2'den katman 1'e taşındı. Değer aynı, metin düzenlendi."
-  },
-  "74d6b968de72bcf8": {
-    "en": "Increases the energy generated by your Lancing skill by 6 points and reduces the cooldown by 0.8 seconds.",
-    "tr": "Shank yeteneğinin ürettiği enerjiyi 6 puan artırır ve bekleme süresini 0,8 saniye kısaltır."
   },
   "74e6e3e4407ef83c": {
     "en": "Absorbs 913 Fire damage. Lasts 30 sec.",
@@ -2358,6 +2442,10 @@
   "768042829c1500ea": {
     "en": "An instant strike that causes 68 damage in addition to your normal weapon damage. Awards 1 combo point.",
     "tr": "Normal silah hasarına ek olarak 68 hasar veren anlık bir vuruş. 1 combo puanı kazandırır."
+  },
+  "76a11616c8cbce12": {
+    "en": "Reduces the cast time of your Starfire by 0.2 sec and gives it a 15% chance to stun the target for 3 sec.",
+    "tr": "Starfire'ın cast süresini 0,2 saniye kısaltır ve ona %15 şansla hedefi 3 saniye sersemletme etkisi verir."
   },
   "76ea9c8fd069a96b": {
     "en": "Gives a 100% chance to remove all movement impairing effects when you activate your Sprint ability.",
@@ -2463,6 +2551,10 @@
     "en": "Simultaneously places up to 4 totems specified in the Totem Bar. Can call different totems than Call of the Elements or Call of the Ancestors.",
     "tr": "Totem Bar'da belirtilen en fazla 4 totemi aynı anda yerleştirir. Call of the Elements veya Call of the Ancestors'tan farklı totemler çağırabilir."
   },
+  "79ad3a538e37aac9": {
+    "en": "Rank 3:Value: 157 (Classic Era: 143), 181 points (Classic Era: 165 points)",
+    "tr": "Rank 3: Değer 157 (Classic Era: 143), 181 puan (Classic Era: 165 puan)"
+  },
   "79b85592950ade56": {
     "en": "Instantly generates 10 Rage and another 20 Rage over 10 sec, but reduces base armor by 27% in Bear Form and 16% in Dire Bear Form. The druid is considered in combat for the duration.",
     "tr": "Anında 10 Öfke ve 10 saniye boyunca 20 Öfke daha üretir, ancak temel Armor'u Bear Form'da %27, Dire Bear Form'da %16 azaltır. Druid süre boyunca savaşta sayılır."
@@ -2475,17 +2567,9 @@
     "en": "Increases the health of your Stoneclaw Totem by 50%, and Earthbind Totem's AOE by 20%.",
     "tr": "Stoneclaw Totem'in canını %50, Earthbind Totem'in etki alanını %20 artırır."
   },
-  "79ce439c650e380e": {
-    "en": "Immerse a weapon with poison. Lasts for 30 minutes.\nEach attack has a 20% chance to poison the enemy, instantly dealing 76 to 100 Nature damage. Can be used 175 times.",
-    "tr": "Silaha zehir sürer. 30 dakika sürer.\nHer saldırının düşmanı zehirleme şansı %20'dir; zehir anında 76 - 100 Nature hasarı verir. 175 kez kullanılabilir."
-  },
   "7a416f4411bf2665": {
     "en": "Shapeshift into Moonkin Form, increasing Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their spell Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells. The act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
     "tr": "Moonkin Form'a dönüşür; Omen of Clarity'nin tetiklenme şansını %100, eşyalardan gelen Zırh katkısını %360 artırır ve 45 yard içindeki tüm parti veya raid üyelerinin büyü kritik vuruş şansını %3 artırır. Ayrıca büyücüyü Polymorph etkilerinden korur ve iyileştirme büyülerinin kullanımını engeller. Şekil değiştirme eylemi büyücüyü Polymorph ve Hareketi Engelleyen etkilerden kurtarır."
-  },
-  "7a52e702163368a1": {
-    "en": "Move from Tier 5 to Tier 4. Value adjustment: 30 seconds (Classic Era: 1 minute).",
-    "tr": "Tier 5'ten Tier 4'e taşınır. Değer ayarı: 30 saniye (Classic Era: 1 dakika)."
   },
   "7a66440bbd3d73ce": {
     "en": "Rank 5:Cost: None (Classic Era: 245 mana)",
@@ -2507,10 +2591,6 @@
     "en": "Scorch the enemy for 166 to 196 (+42.9% of spell power) Fire damage.",
     "tr": "Düşmanı kavurarak 166 - 196 (+büyü gücünün %42.9'u) Fire hasarı verir."
   },
-  "7aa7beec231e2770": {
-    "en": "Moved from Tier 2 to Tier 3. Values unchanged, wording adjusted.",
-    "tr": "Tier 2'den tier 3'e taşındı. Değerler aynı, metin düzenlendi."
-  },
   "7ab85c77aa9b6e8c": {
     "en": "Reduces the Mana cost of your healing spells by 5% and improves your chance to hit by 5%.",
     "tr": "İyileştirme büyülerinin mana maliyetini %5 azaltır ve isabet şansını %5 artırır."
@@ -2522,10 +2602,6 @@
   "7b29063ca645133d": {
     "en": "Finishing move that causes damage over time, increased by your Attack Power. Lasts longer per combo point: 1 point : 159 damage over 8 secs 2 points: 222 damage over 10 secs 3 points: 295 damage over 12 secs 4 points: 377 damage over 14 secs 5 points: 469 damage over 16 secs",
     "tr": "Zamanla hasar veren, Attack Power ile artan bitirici hamle. Combo puanı başına daha uzun sürer: 1 puan: 8 saniyede 159 hasar, 2 puan: 10 saniyede 222 hasar, 3 puan: 12 saniyede 295 hasar, 4 puan: 14 saniyede 377 hasar, 5 puan: 16 saniyede 469 hasar."
-  },
-  "7b77e182bec40ce1": {
-    "en": "Gives you a 50% chance to gain an additional 5 rage when you deal critical strikes under Bear Form or Dire Bear Form. In addition, aperiodic critical strikes on skills that generate combo points under Cat Form have a 50% chance to gain an additional combo point.",
-    "tr": "Ayı Formu veya Dire Bear Formu'nda kritik vuruş yaptığında %50 ihtimalle 5 ek Öfke kazanırsın. Ayrıca Kedi Formu'nda kombo puanı veren yeteneklerle yaptığın periyodik olmayan kritik vuruşlar %50 ihtimalle 1 ek kombo puanı kazandırır."
   },
   "7b937c9ecf5cd437": {
     "en": "Converts 424 Health into 424 Mana for you. Spirit increases the amount converted.",
@@ -2543,10 +2619,6 @@
     "en": "Rank 9:Cost: 525 mana (Classic Era: 880 mana)",
     "tr": "Rank 9: Maliyet 525 mana (Classic Era: 880 mana)"
   },
-  "7c7d1130218cd8b3": {
-    "en": "When Holy Shock is cast on allies unaffected by Holy Oath, the critical strike chance increases by 15%.",
-    "tr": "Holy Shock, Holy Oath'tan etkilenmeyen müttefiklere atıldığında kritik vuruş şansı %15 artar."
-  },
   "7cf0a7d4e82d9ae9": {
     "en": "Reduces the mana cost of your Shock, Lightning Bolt, Lava Burst, and Chain Lightning spells by 10%.",
     "tr": "Shock, Lightning Bolt, Lava Burst ve Chain Lightning büyülerinin mana maliyetini %10 azaltır."
@@ -2559,21 +2631,17 @@
     "en": "Causes the target's wound to bleed continuously, dealing 406 damage over 21 seconds.",
     "tr": "Hedefin yarasının sürekli kanamasına neden olur; 21 saniye boyunca 406 hasar verir."
   },
-  "7d2ec799f8f000df": {
-    "en": "Causes the target's wound to bleed continuously, dealing 147 damage over 21 seconds.",
-    "tr": "Hedefin yarasının sürekli kanamasına neden olur; 21 saniye boyunca 147 hasar verir."
-  },
   "7d4db2dae6d2cbb4": {
     "en": "Rank 3:Cooldown: 15 seconds (Classic Era: None)",
     "tr": "Rank 3: Bekleme süresi 15 saniye (Classic Era: yok)"
   },
-  "7d9e8865e0bd9e3e": {
-    "en": "Maximum rating changed from 5 to 2. Moved from column 3 to column 2. Numerical adjustment: 25%(Classic Era: 10%).",
-    "tr": "Maksimum rank 5'ten 2'ye değişti. Sütun 3'ten sütun 2'ye taşındı. Sayısal ayar: %25 (Classic Era: %10)."
-  },
   "7da48cbfe6e17275": {
     "en": "Moved from Tier 4 to Tier 1. Values unchanged, wording adjusted.",
     "tr": "Tier 4'ten tier 1'e taşındı. Değerler aynı, metin düzenlendi."
+  },
+  "7dc8f56748898c23": {
+    "en": "Non-periodic critical strikes with Fireball, Frostfire Bolt, Fire Blast, and Scorch reduce the cast time of your next Pyroblast cast within 20 sec by 25%, stacking up to 3 times. Fire Blast grants an additional stack every time it deals damage.",
+    "tr": "Fireball, Frostfire Bolt, Fire Blast ve Scorch ile yaptığın periyodik olmayan kritik vuruşlar, 20 saniye içinde cast ettiğin bir sonraki Pyroblast'ın cast süresini %25 kısaltır; en fazla 3 kez birikir. Fire Blast her hasar verdiğinde ek bir birikim verir."
   },
   "7e137f6a3a1dec71": {
     "en": "Rank 6:Effect Description Override",
@@ -2586,10 +2654,6 @@
   "7e3df7be3004a2b6": {
     "en": "Adds a Chill effect to your Blizzard spell. This effect lowers the target's movement speed by 40% for 1.5 sec.",
     "tr": "Blizzard büyüne bir Chill etkisi ekler. Bu etki hedefin hareket hızını 1.5 saniye boyunca %40 azaltır."
-  },
-  "7e43b9f687a4f2db": {
-    "en": "Rank 4:Value: 275 (Classic Era: 486), 291 points (Classic Era: 514 points)",
-    "tr": "Rank 4: Değer 275 (Classic Era: 486), 291 puan (Classic Era: 514 puan)"
   },
   "7e490433c5b92f32": {
     "en": "Reduces all spell damage taken by 10%.",
@@ -2606,10 +2670,6 @@
   "7ef2326c9f7ce291": {
     "en": "The warrior enters a berserker rage, becoming immune to Fear and Incapacitate effects and generating extra rage when taking damage. Lasts 10 sec.",
     "tr": "Warrior çılgın bir öfkeye girer; korku ve etkisiz bırakma etkilerine bağışık olur ve hasar aldığında ek öfke üretir. 10 saniye sürer."
-  },
-  "7f3490e26662721f": {
-    "en": "Instantly convert $c mana points into 40 energy points. The effect of reducing the cost of transformation spells will also reduce the cost of transformation power.",
-    "tr": "Anında $c mana puanını 40 enerji puanına dönüştürür. Dönüşüm büyülerinin maliyetini azaltan etki, dönüşüm gücünün maliyetini de azaltır."
   },
   "7f6e70de5a6a7f0b": {
     "en": "Classic Era is called Healing Focus. Max rank changed from 2 to 3. Effect rewritten.",
@@ -2635,13 +2695,13 @@
     "en": "Gives you a 100% chance to gain Focused Casting for 6 sec after being the victim of a melee or ranged critical strike. The Focused Casting effect prevents you from losing casting time when taking damage and increases your resistance to Interrupt effects by 20%.",
     "tr": "Yakın dövüş veya menzilli kritik vuruşa maruz kaldıktan sonra %100 şansla 6 saniye boyunca Focused Casting kazanırsın. Focused Casting, hasar aldığında cast süresi kaybetmeni engeller ve kesinti etkilerine direncini %20 artırır."
   },
+  "7fc9b1b1b65d0503": {
+    "en": "Your non-periodic damage spell critical strikes allow 60% of your mana regeneration to continue while casting for 8 sec.",
+    "tr": "Periyodik olmayan hasar büyülerinle yaptığın kritik vuruşlar, 8 saniye boyunca cast ederken mana yenilenmenin %60'ının devam etmesini sağlar."
+  },
   "7fd470c4be6f4a3f": {
     "en": "Gives you a 10% chance of entering a Clearcasting state after any damage spell hits a target. The Clearcasting state reduces the mana cost of your next damage spell by 100%.",
     "tr": "Herhangi bir hasar büyün hedefe isabet ettikten sonra %10 şansla Clearcasting durumuna girersin. Clearcasting bir sonraki hasar büyünün mana maliyetini %100 azaltır."
-  },
-  "805959ccb97f9fe7": {
-    "en": "Rank 4:Value: 61 points (Classic Era: 58 points), 102 points (Classic Era: 96 points)",
-    "tr": "Rank 4: Değer 61 puan (Classic Era: 58 puan), 102 puan (Classic Era: 96 puan)"
   },
   "80675eaf55a8bbed": {
     "en": "Your Mongoose Bite also causes the target to Bleed for damage equal to 40% of the damage done by Mongoose Bite over 21 sec",
@@ -2678,10 +2738,6 @@
   "81127fac5d4f4837": {
     "en": "Consumes the enemy in holy flames that cause 184 to 232 (+75% of spell power) Holy damage and an additional 75 (+25% of spell power) Holy damage over 10 sec.",
     "tr": "Düşmanı kutsal alevlere boğar; 184 - 232 (+büyü gücünün %75'i) Holy hasar ve 10 saniye boyunca ek 75 (+büyü gücünün %25'i) Holy hasar verir."
-  },
-  "8132a6b3a235ff81": {
-    "en": "Your Lancing ability has a 60% chance to add 2 combo points to your target.",
-    "tr": "Shank yeteneğin hedefe %60 şansla 2 combo point ekler."
   },
   "814fbdd72eb4b008": {
     "en": "Reduces the duration of Stun and Charm effects by 10%.",
@@ -2731,10 +2787,6 @@
     "en": "Immerse a weapon with poison. Lasts for 30 minutes.\nEach attack has a 30% chance to poison the enemy, reducing their movement speed by 70% for 12 seconds.",
     "tr": "Silaha zehir sürer. 30 dakika sürer.\nHer saldırının düşmanı zehirleme şansı %30'dur; düşmanın hareket hızı 12 saniye boyunca %70 azalır."
   },
-  "8444f58d4605ae25": {
-    "en": "Your Mind Blast and fully guided Mind Flay will trigger Dark Inspiration, increasing the spirit of you and your team members by 15% for 10 seconds.",
-    "tr": "Mind Blast ve tamamen kanallanan Mind Flay, Dark Enlightenment'ı tetikler; 10 saniye boyunca senin ve takım arkadaşlarının Spirit'ini %15 artırır."
-  },
   "845e9a535124ce29": {
     "en": "Teleports the caster to Darnassus.",
     "tr": "Cast edeni Darnassus'a ışınlar."
@@ -2754,10 +2806,6 @@
   "85b1ded8e2d2b53e": {
     "en": "Reduces the cast time of your Ghost Wolf spell by 3.0 sec, and Ghost Wolf may be used indoors.",
     "tr": "Ghost Wolf büyünün cast süresini 3.0 saniye kısaltır; Ghost Wolf kapalı alanda da kullanılabilir."
-  },
-  "85cc73a4edb1fa37": {
-    "en": "When in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 3 additional base armor per level; each defense skill point that exceeds your level five times also provides 2.00 base armor. This number is further multiplied by these forms.",
-    "tr": "Bear Form, Cat Form, Dire Bear Form veya Moonkin Form'dayken seviye başına 3 ek temel Armor kazanırsın; seviyenin beş katını aşan her Defense beceri puanı da 2.00 temel Armor sağlar. Bu değer formların çarpanıyla ayrıca artar."
   },
   "85ecdddcb0a17440": {
     "en": "An instant strike that causes 50% weapon damage plus an additional 81 to 105 as Holy damage.",
@@ -2790,10 +2838,6 @@
   "875af495c6f14937": {
     "en": "Rank 3:Value: 40 seconds (Classic Era: 10 seconds)",
     "tr": "Rank 3: Değer 40 saniye (Classic Era: 10 saniye)"
-  },
-  "877a07b143aab230": {
-    "en": "Move from Tier 2 to Tier 3. Value adjustment: 20%(Classic Era: 15%).",
-    "tr": "Tier 2'den tier 3'e taşındı. Değer ayarı: %20 (Classic Era: %15)."
   },
   "877e18e4d53a34c5": {
     "en": "You can make and mix poisons from a variety of materials.",
@@ -2831,17 +2875,13 @@
     "en": "Gives your Chill effects a 15% chance to grant you the Fingers of Frost effect, which treats your next 2 spells cast as if the target were Frozen. Lasts 15 sec.",
     "tr": "Chill etkilerine sana Fingers of Frost etkisi verme şansı %15 verir; bu etki, cast ettiğin sonraki 2 büyüde hedefi donmuş sayar. 15 saniye sürer."
   },
-  "88c81b83054cef6f": {
-    "en": "Rank 4:Cost: 315 mana (Classic Era: 605 mana)",
-    "tr": "Rank 4: Maliyet 315 mana (Classic Era: 605 mana)"
-  },
-  "88cdc94daa23afab": {
-    "en": "Gain mastery over Fire and Lightning, reducing the cast time of Lightning Bolt and Lava Burst by 0.5 sec, and removing the cooldown from Chain Lightning. Lasts 15 sec.",
-    "tr": "Fire ve Lightning üzerinde ustalık kazanırsın; Lightning Bolt ve Lava Burst'ün cast süresini 0,5 saniye azaltır ve Chain Lightning'in bekleme süresini kaldırır. 15 saniye sürer."
-  },
   "88deb971464ea150": {
     "en": "Power infuses the target, increasing their Stamina by 70 for 1 hour.",
     "tr": "Hedefe güç aşılar; 1 saat boyunca Stamina'sını 70 artırır."
+  },
+  "88e6782c4714a945": {
+    "en": "Increases Poisoned's reduced energy cost by 10 points.",
+    "tr": "Poised'ın Enerji maliyeti indirimini 10 puan artırır."
   },
   "88ec3ecd6c58cbfe": {
     "en": "Reduces the mana cost of your Shock and Lightning Shield spells by 45%.",
@@ -2863,10 +2903,6 @@
     "en": "Moved from tier 6 to tier 5. Effect override.",
     "tr": "Tier 6'dan tier 5'e taşındı. Efekt değiştirildi."
   },
-  "8a0cf54c53507e4f": {
-    "en": "Rank 6:Value: 232 (Classic Era: 243), 252 points (Classic Era: 263 points)",
-    "tr": "Rank 6: Değer 232 (Classic Era: 243), 252 puan (Classic Era: 263 puan)"
-  },
   "8a80652da8ab417b": {
     "en": "Reduces the Energy cost of your Sap and Blind abilities by 50%.",
     "tr": "Sap ve Blind yeteneklerinin Enerji maliyetini %50 azaltır."
@@ -2879,10 +2915,6 @@
     "en": "Increases your chance to Block attacks with your shield by 1% and grants you a 20% chance to generate 5 Rage when you Block.",
     "tr": "Kalkanınla saldırıları Block etme ihtimalini %1 artırır ve Block yaptığında %20 ihtimalle 5 Öfke kazandırır."
   },
-  "8aa6909f1a6e94f1": {
-    "en": "Your Lancing ability has a 100% chance to add 2 combo points to your target.",
-    "tr": "Shank yeteneğin hedefe %100 şansla 2 combo point ekler."
-  },
   "8aa8b80e419c293c": {
     "en": "Instantly removes and becomes immune to all bleed, poison, and disease effects, and reduces all physical damage taken by 10% for 8 seconds.",
     "tr": "Tüm kanama, zehir ve hastalık etkilerini anında kaldırır ve bunlara bağışıklık kazandırır; ayrıca 8 saniye boyunca alınan tüm fiziksel hasarı %10 azaltır."
@@ -2890,6 +2922,10 @@
   "8adf9a9ab2ccaf58": {
     "en": "Reduces threat caused by Tranquility by 100% and its cooldown by 60%.",
     "tr": "Tranquility'nin ürettiği tehdidi %100, bekleme süresini %60 azaltır."
+  },
+  "8b0901187a8588c7": {
+    "en": "Rank 10:Values: 129 (Classic Era: 195), 150 (Classic Era: 227), 240 (Classic Era: 384)",
+    "tr": "Rank 10: Değerler 129 (Classic Era: 195), 150 (Classic Era: 227), 240 (Classic Era: 384)"
   },
   "8b2a45d221535d8b": {
     "en": "Rank 7:Effect Description Override",
@@ -2963,17 +2999,13 @@
     "en": "Increases damage done by your sidekick weapon by 50%.",
     "tr": "Off-hand silahının verdiği hasarı %50 artırır."
   },
-  "8e0579590d077c93": {
-    "en": "Effective at the time of service opening: adjusted according to Blizzard's development instructions on November 2, client data is not included yet; new talent name is temporarily translated from this site, subject to the game after service opening.",
-    "tr": "Hizmet açılışında geçerli: Blizzard'ın 2 Kasım geliştirme açıklamalarına göre ayarlandı, istemci verisi henüz dahil değil; yeni talent adı geçici olarak bu siteden çevrildi, hizmet açılışından sonra oyundaki ad geçerli olur."
-  },
-  "8e962ca962c6065e": {
-    "en": "Move from Tier 3 to Tier 4. Value adjustment: 20 points (Classic Era: 10 points).",
-    "tr": "3. kademeden 4. kademeye taşındı. Değer ayarı: 20 puan (Classic Era: 10 puan)."
-  },
   "8ed5cdd438eb6489": {
     "en": "Stings the target, causing 555 Nature damage over 15 sec. Only one Sting per Hunter can be active on any one target.",
     "tr": "Hedefi sokar; 15 saniye boyunca 555 Nature hasarı verir. Bir hedefte her Hunter'ın yalnızca bir Sting'i aktif olabilir."
+  },
+  "8efeb4dafe38384f": {
+    "en": "Wounds the target causing them to bleed for 147 damage over 21 sec.",
+    "tr": "Hedefi yaralar ve 21 saniye boyunca 147 kanama hasarı verir."
   },
   "8f14772197f3f2f5": {
     "en": "Rank 7:Value: 438 (Classic Era: 822)",
@@ -2983,6 +3015,10 @@
     "en": "Classic Era is called Magic Harmony. Effect rewrite.",
     "tr": "Classic Era'daki adı Magic Harmony. Efekt yeniden yazıldı."
   },
+  "8f5b9af1f85ba576": {
+    "en": "Move from Tier 1 to Tier 2. Numerical adjustments: 8 points (Classic Era: 5 points), 15%(Classic Era: 20%), 15 points (Classic Era: 10 points).",
+    "tr": "Tier 1'den tier 2'ye taşındı. Sayısal ayarlar: 8 puan (Classic Era: 5 puan), %15 (Classic Era: %20), 15 puan (Classic Era: 10 puan)."
+  },
   "8f8a7a46a6d44079": {
     "en": "Gives your Lightning Bolt, Chain Lightning, and Lava Burst spells a 70% chance to not lose casting time when you take damage.",
     "tr": "Lightning Bolt, Chain Lightning ve Lava Burst büyülerine hasar aldığında %70 şansla cast süresini kaybetmeme özelliği verir."
@@ -2990,6 +3026,10 @@
   "8f9ea398752042e8": {
     "en": "Increases your Stamina by 10%.",
     "tr": "Stamina'nı %10 artırır."
+  },
+  "8fbb46d13d54a68f": {
+    "en": "Max level changed from 5 to 2. Moved from Tier 4 to Tier 5. Value adjustments: 25%(Classic Era: 10%), 50%(Classic Era: 20%).",
+    "tr": "Maksimum rank 5'ten 2'ye değişti. Tier 4'ten tier 5'e taşındı. Değer ayarları: %25 (Classic Era: %10), %50 (Classic Era: %20)."
   },
   "900e57be28bc6bee": {
     "en": "Increases the damage dealt by critical attacks of your Frost spells by 60%.",
@@ -3011,6 +3051,10 @@
     "en": "Fills the Paladin with holy spirit for 30 sec, granting each melee attack an additional 22 to 75 Holy damage. Slower weapons cause more Holy damage per swing. Only one Seal can be active on the Paladin at any one time. Unleashing this Seal's energy will cause 170 to 187 (+42.9% of spell power) Holy damage to an enemy.",
     "tr": "Paladini 30 saniye boyunca kutsal ruhla doldurur; her yakın dövüş saldırısına ek 22 ile 75 arasında Holy hasarı kazandırır. Yavaş silahlar vuruş başına daha fazla Holy hasarı verir. Paladinde aynı anda yalnızca bir Seal etkin olabilir. Bu Seal'in enerjisini serbest bırakmak düşmana 170 ile 187 arasında (+büyü gücünün %42,9'u) Holy hasarı verir."
   },
+  "904fa09382a0eb26": {
+    "en": "Maximum rating changed from 5 to 2. Moved from column 3 to column 2. Numerical adjustments: 13%(Classic Era: 5%), 25%(Classic Era: 10%).",
+    "tr": "Maksimum rank 5'ten 2'ye değişti. Sütun 3'ten sütun 2'ye taşındı. Sayısal ayarlar: %13 (Classic Era: %5), %25 (Classic Era: %10)."
+  },
   "905c158a3acc4882": {
     "en": "Increases the damage dealt by your Bite ability by 20%. Increases the damage and storage rate of Death Mark by 20%.",
     "tr": "Eviscerate hasarını %20 artırır. Death Mark'ın hasarını ve depolama oranını %20 artırır."
@@ -3031,10 +3075,6 @@
     "en": "Your finishing skill has a 4% chance to recover 25 energy for every combo point it costs.",
     "tr": "Bitirici yeteneğin harcadığı her combo point için %4 şansla 25 Enerji geri verir."
   },
-  "9151fd5daa2676c1": {
-    "en": "Bite the target, dealing 100% normal damage plus 42 damage, and generating a large threat.",
-    "tr": "Hedefi ısırarak normal hasarın %100'ü artı 42 hasar verir ve çok tehdit yaratır."
-  },
   "91537e5948733b85": {
     "en": "Gives your arcane and nature spells a 42% chance to not lose cast time when you take damage.",
     "tr": "Arcane ve Nature büyülerinin, hasar aldığında cast süresini kaybetmeme şansını %42 yapar."
@@ -3054,10 +3094,6 @@
   "922ac0988d2fdd00": {
     "en": "Gives 60 additional Shadow resistance to all party and raid members within 30 yards. Players may only have one Aura on them per Paladin at any one time.",
     "tr": "30 yard içindeki tüm grup ve raid üyelerine 60 ek Shadow direnci verir. Bir oyuncunun üzerinde her Paladin'den aynı anda yalnızca bir Aura olabilir."
-  },
-  "9265da2a098e3cf3": {
-    "en": "Value adjustment: 100%(Classic Era: 75%).",
-    "tr": "Değer ayarı: %100 (Classic Era: %75)."
   },
   "92c35d6522b8b4ef": {
     "en": "Increases the initial damage of your Immolate by 40%, and your Burn has an 80% chance to stun the target and reduce movement speed by 50% for 5 seconds.",
@@ -3091,9 +3127,9 @@
     "en": "Gives your damaging melee attacks a chance to reduce the target's Attack Power by 204, and increase your Attack Power by 3% for 30 sec.",
     "tr": "Hasar veren yakın dövüş saldırılarına, 30 saniye boyunca hedefin Attack Power'ını 204 azaltma ve senin Attack Power'ını %3 artırma şansı verir."
   },
-  "93d1129dcc452f14": {
-    "en": "Delays rage decay by 6 seconds after you leave combat.",
-    "tr": "Savaştan çıktıktan sonra Öfke'nin azalmasını 6 saniye geciktirir."
+  "94095e48f17897d0": {
+    "en": "Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by 12% for 10 sec.",
+    "tr": "Mind Blast ve tam kanallanan Mind Flay, Dark Inspiration'ı tetikler; senin ve grubunun Spirit'ini 10 saniye boyunca %12 artırır."
   },
   "944bd5e94ee2254d": {
     "en": "Gives you a 45% chance to add one combo point to a target after dodging attacks or completely resisting spells.",
@@ -3102,6 +3138,10 @@
   "94503b98f52f2a45": {
     "en": "Reduces the threat generated by your spells by 15%.",
     "tr": "Büyülerinin ürettiği tehdidi %15 azaltır."
+  },
+  "94fa7b9cde5e8928": {
+    "en": "Increases your chance to hit with off-hand attacks by 7%.",
+    "tr": "Off-hand saldırılarının isabet şansını %7 artırır."
   },
   "95040c0eaea40916": {
     "en": "Increases the effectiveness of your healing spells by 10%.",
@@ -3131,6 +3171,10 @@
     "en": "Reduces the duration of Fear and Disorient effects on you by 30%.",
     "tr": "Üzerindeki korku ve şaşkınlık etkilerinin süresini %30 azaltır."
   },
+  "9669df6c2a74d988": {
+    "en": "Max rank changed from 1 to 5. Moved from tier 3 to tier 5. Effect override.",
+    "tr": "Maksimum rank 1'den 5'e değişti. Tier 3'ten tier 5'e taşındı. Efekt değiştirildi."
+  },
   "967ce61f7c8fba3d": {
     "en": "Revive Pet's casting time is reduced by 6 sec, mana cost is reduced by 40%, and increases the health your pet returns with by an additional 30%.",
     "tr": "Revive Pet'in cast süresi 6 saniye kısalır, mana maliyeti %40 azalır ve pet'in %30 ek canla geri döner."
@@ -3146,10 +3190,6 @@
   "971e8ae17861772a": {
     "en": "Gives your Corruption, Drain Soul, Drain Life, and Wrack spells a 4% chance to cause you to enter a Shadow Trance after damaging the opponent. The Shadow Trance reduces the casting time of your next Shadow Bolt spell by 100%.",
     "tr": "Corruption, Drain Soul, Drain Life ve Wrack büyülerine rakibe hasar verdikten sonra seni Shadow Trance'a sokma şansı %4 verir. Shadow Trance bir sonraki Shadow Bolt büyünün cast süresini %100 azaltır."
-  },
-  "97492c6d68621fbd": {
-    "en": "When Holy Shock is cast on allies unaffected by Holy Oath, the critical strike chance increases by 30%.",
-    "tr": "Holy Shock, Holy Oath'tan etkilenmeyen müttefiklere atıldığında kritik vuruş şansı %30 artar."
   },
   "975c2d90b81d0478": {
     "en": "Increases the amount healed by your spells by 10%.",
@@ -3174,6 +3214,10 @@
   "980af2c527c09788": {
     "en": "Afflicts the target with agony, causing 552 (+159.6% of spell power) Shadow damage over 24 sec. This damage is dealt slowly at first, and builds up as the Bane reaches its full duration. Only one Bane per Warlock can be active on any one target.",
     "tr": "Hedefe ıstırap verir; 24 saniye boyunca 552 (+büyü gücünün %159.6'sı) Shadow hasarı verir. Hasar başta yavaş verilir ve Bane sonuna yaklaştıkça artar. Bir hedefte her Warlock'un yalnızca bir Bane'i aktif olabilir."
+  },
+  "982b045c39d3ea6f": {
+    "en": "Moved from Tier 2 to Tier 3. Value adjustment: 17%(Classic Era: 16%).",
+    "tr": "Tier 2'den tier 3'e taşındı. Değer ayarı: %17 (Classic Era: %16)."
   },
   "982ce47ae1dd099a": {
     "en": "Afflicts your target with Shadow energy that causes all party members to be healed for 20% of any Shadow spell damage you deal for 30 sec.",
@@ -3207,6 +3251,10 @@
     "en": "Increases damage done by your sidekick weapon by 25%.",
     "tr": "Off-hand silahının verdiği hasarı %25 artırır."
   },
+  "9991858e3a398d57": {
+    "en": "Maximum rating changed from 5 to 3. Numerical adjustments: 2%(Classic Era: 1%), 4%(Classic Era: 2%), 6%(Classic Era: 3%).",
+    "tr": "Maksimum rank 5'ten 3'e değişti. Sayısal ayarlar: %2 (Classic Era: %1), %4 (Classic Era: %2), %6 (Classic Era: %3)."
+  },
   "999566da73aa92bc": {
     "en": "Fills the Paladin with the spirit of justice for 30 sec, giving each melee attack a chance to stun for 2 sec. Only one Seal can be active on the Paladin at any one time. Unleashing this Seal's energy will judge an enemy for 10 sec, preventing them from fleeing. Your melee strikes will refresh the spell's duration. Only one Judgement per Paladin can be active at any one time.",
     "tr": "Paladin'i 30 saniye boyunca adalet ruhuyla doldurur; her yakın dövüş saldırısına 2 saniye sersemletme şansı verir. Paladin üzerinde aynı anda yalnızca bir Seal aktif olabilir. Bu Seal'in enerjisini salmak bir düşmanı 10 saniye yargılar ve kaçmasını engeller. Yakın dövüş vuruşların süreyi yeniler. Her Paladin'in aynı anda yalnızca bir Judgement'ı aktif olabilir."
@@ -3214,10 +3262,6 @@
   "99c49ba2b495e4d9": {
     "en": "Decrease the armor of the target by 505 for 40 sec. While affected, the target cannot stealth or turn invisible.",
     "tr": "Hedefin Armor'unu 40 saniye boyunca 505 azaltır. Etki altındaki hedef stealth'e giremez veya görünmez olamaz."
-  },
-  "9a4b182cc6f815fd": {
-    "en": "Finish skill. Mark the target. Store part of the damage dealt by your attacks according to combo points. Garrote and Split damage are stored at twice the rate. After 6 seconds, the stored damage will be dealt once. The maximum damage increases with attack power and critical strike chance. Curse effect. 25 Energy, 20 yards range, 10 seconds cooldown.",
-    "tr": "Bitirici yetenek. Hedefi işaretler; saldırılarının verdiği hasarın bir kısmını combo point'e göre depolar. Garrote ve Rupture hasarı iki kat oranında depolanır. 6 saniye sonra depolanan hasar bir kerede verilir. En yüksek hasar attack power ve kritik vuruş şansıyla artar. Curse etkisi. 25 Enerji, 20 yard menzil, 10 saniye bekleme süresi."
   },
   "9a636d117e0b5040": {
     "en": "You are protected from all physical attacks and spells for 8 sec, but during that time you cannot attack or use physical abilities yourself. Applies Forbearance for 1 min. Cannot be cast while Forbearance is active.",
@@ -3235,6 +3279,10 @@
     "en": "Gives you a 60% chance to increase your Spirit by 100% for 15 sec after killing a non-trivial target or when an enemy afflicted by your Vampiric Embrace dies. For the duration, 50% of your Mana regeneration will continue while casting.",
     "tr": "Önemsiz olmayan bir hedefi öldürdükten sonra ya da Vampiric Embrace'in etkisindeki bir düşman öldüğünde %60 ihtimalle 15 saniye boyunca Spirit'ini %100 artırır. Bu süre boyunca Mana yenilenmenin %50'si cast ederken devam eder."
   },
+  "9b6e3ad377392498": {
+    "en": "Instantly convert 55% of base Mana into 40 Energy. Shifting Power's cost is reduced by effects that reduce the cost of Shapeshifting.",
+    "tr": "Temel Mana'nın %55'ini anında 40 Enerji'ye çevirir. Shifting Power'ın maliyeti, şekil değiştirme maliyetini azaltan etkilerle düşer."
+  },
   "9b7b5587e1499f8c": {
     "en": "The caster lets out a psychic scream, causing 5 enemies within 8 yards to flee for 8 sec. Damage caused may interrupt the effect.",
     "tr": "Cast eden psişik bir çığlık atar; 8 yard içindeki 5 düşman 8 saniye boyunca kaçar. Verilen hasar etkiyi bozabilir."
@@ -3246,6 +3294,10 @@
   "9bac7d80300e414f": {
     "en": "Reduces the cooldown of your Soul Fire spell by 90%. When you cast Shadow Bolt or Searing Pain on an enemy below 35% health, they deal 6% increased damage, and for the next 10 sec your Soul Fire spell has its cast time reduced by 40% and costs no Soul Shards.",
     "tr": "Soul Fire büyünün bekleme süresini %90 azaltır. Canı %35'in altındaki bir düşmana Shadow Bolt veya Searing Pain cast ettiğinde %6 daha fazla hasar verirler ve sonraki 10 saniye boyunca Soul Fire büyünün cast süresi %40 kısalır ve Soul Shard harcamaz."
+  },
+  "9bd6f869765b4b2c": {
+    "en": "Increases Poisoned's reduced energy cost by 5 points.",
+    "tr": "Poised'ın Enerji maliyeti indirimini 5 puan artırır."
   },
   "9bef446e931ac04f": {
     "en": "Increases the damage done by your Multi-Shot, Aimed Shot, and Volley abilities by 10%.",
@@ -3266,10 +3318,6 @@
   "9c7a9f0cb9934152": {
     "en": "Gives you a 40% chance to gain 10 rage when transforming into Bear Form or Dire Bear Form. When transforming into Cat Form, restores 40% of the energy you had when you were last in Cat Form, and restores 4 additional energy per second depending on how long you have been away from Bear Form and Dire Bear Form, for a total of up to 40 energy.",
     "tr": "Ayı Formu veya Dire Bear Formu'na dönüşürken %40 ihtimalle 10 Öfke kazanırsın. Kedi Formu'na dönüşürken en son Kedi Formu'nda sahip olduğun Enerji'nin %40'sini geri kazanırsın; ayrıca Ayı Formu ve Dire Bear Formu'ndan ne kadar uzak kaldığına bağlı olarak saniyede 4 ek Enerji geri kazanırsın (toplamda en fazla 40 Enerji)."
-  },
-  "9c833f6bbba56483": {
-    "en": "Move your activated totems to their designated locations.",
-    "tr": "Aktif totemlerini belirlenen konumlara taşır."
   },
   "9c875592cb78ede6": {
     "en": "Instantly attack the target causing damage equal to 45% of your Attack Power plus 30 and increasing your movement speed by 10% for 10 sec.",
@@ -3303,13 +3351,17 @@
     "en": "Increases your damage with Wands by 25%.",
     "tr": "Wand'larla verdiğin hasarı %25 artırır."
   },
-  "9dc19306a834091c": {
-    "en": "Rank 6:Value: 166 (Classic Era: 292), 176 (Classic Era: 320)",
-    "tr": "Rank 6: Değer 166 (Classic Era: 292), 176 (Classic Era: 320)"
+  "9da190cff657be49": {
+    "en": "Classic Era is named Storm Coming. The value remains the same, but the wording is adjusted.",
+    "tr": "Classic Era'daki adı Storm Reach. Değer aynı, ifade düzenlendi."
   },
   "9de6739dda48ef5b": {
     "en": "Gives your Shield Bash ability a 100% chance to Silence the target for 3 sec.",
     "tr": "Shield Bash yeteneğine hedefi %100 şansla 3 saniye susturma özelliği verir."
+  },
+  "9dee9cb84bc111b8": {
+    "en": "Rank 8:Cost: 11% of base mana (Classic Era: 190 mana)",
+    "tr": "Rank 8: Maliyet temel mananın %11'i (Classic Era: 190 mana)"
   },
   "9dfd8751f806ed93": {
     "en": "Reduces the Rage cost of your Thunder Clap ability by 6.",
@@ -3323,6 +3375,10 @@
     "en": "Your non-periodic critical heals increase your target's Armor by 25% for 15 sec.",
     "tr": "Periyodik olmayan kritik iyileştirmelerin hedefinin Armor'unu 15 saniye boyunca %25 artırır."
   },
+  "9e5433f952d45b8a": {
+    "en": "Increases the damage done by your Fire Nova spell by 10% and reduces its cooldown by 2 sec, and increases the duration of your Magma Totem by 10 sec.",
+    "tr": "Fire Nova büyünün hasarını %10 artırır, bekleme süresini 2 saniye kısaltır ve Magma Totem'inin süresini 10 saniye uzatır."
+  },
   "9e8da9ad54f08fe6": {
     "en": "For the next 15 sec, your spells deal 30% more damage while costing 30% more mana to cast.",
     "tr": "Sonraki 15 saniye boyunca büyülerin %30 daha fazla hasar verir, ancak cast etmek %30 daha fazla manaya mal olur."
@@ -3335,13 +3391,17 @@
     "en": "Blasts the target with Holy energy, causing 334 to 362 (+42.9% of spell power) Holy damage to an enemy, or 307 to 333 (+42.9% of spell power) healing to an ally.",
     "tr": "Hedefi Holy enerjiyle vurur; düşmana 334 - 362 (+büyü gücünün %42.9'u) Holy hasar verir ya da müttefiki 307 - 333 (+büyü gücünün %42.9'u) iyileştirir."
   },
-  "9f712a899708a874": {
-    "en": "Rank 4:Value: 69 (Classic Era: 71), 77 points (Classic Era: 79 points)",
-    "tr": "Rank 4: Değer 69 (Classic Era: 71), 77 puan (Classic Era: 79 puan)"
+  "9f71fbc7dcb3908c": {
+    "en": "Move from Tier 2 to Tier 3. Numerical adjustments: 7%(Classic Era: 5%), 14%(Classic Era: 10%), 20%(Classic Era: 15%).",
+    "tr": "Tier 2'den tier 3'e taşındı. Sayısal ayarlar: %7 (Classic Era: %5), %14 (Classic Era: %10), %20 (Classic Era: %15)."
   },
   "9f72f22aa5021760": {
     "en": "Summons a warhorse, which serves as a mount.",
     "tr": "Binek olarak kullanılan bir savaş atı çağırır."
+  },
+  "9f85fdaafe31a9d1": {
+    "en": "Called Improved Moonfire in Classic Era. Max rank changed from 5 to 2. Values adjusted: 5% (Classic Era: 2%), 10% (Classic Era: 4%).",
+    "tr": "Classic Era'da Improved Moonfire idi. Maksimum rank 5'ten 2'ye değişti. Değerler ayarlandı: %5 (Classic Era: %2), %10 (Classic Era: %4)."
   },
   "9fa6d199e09b1019": {
     "en": "Your Smite and Penance spells deal 4% more damage to targets affected by your Holy Fire or Shadow Word: Pain.",
@@ -3362,10 +3422,6 @@
   "a007106863407b23": {
     "en": "Each level replaces Classic Era to create Primary Healing Stones, Secondary Healing Stones, Healing Stones, Greater Healing Stones, and Special Healing Stones",
     "tr": "Her seviye, Classic Era'daki Minor, Lesser, normal, Greater ve Major Healthstone yaratma büyülerinin yerini alıyor"
-  },
-  "a064860cf93535cc": {
-    "en": "Rank 3:Value: 151 (Classic Era: 135), 175 points (Classic Era: 157 points)",
-    "tr": "Rank 3: Değer 151 (Classic Era: 135), 175 puan (Classic Era: 157 puan)"
   },
   "a08a49d8305bf72a": {
     "en": "Heals a friendly target for 1508 to 1722 (+85.7% of spell power).",
@@ -3411,6 +3467,10 @@
     "en": "Immerse a weapon with poison. Lasts for 30 minutes.\nEach attack has a 30% chance of poisoning the enemy, causing 36 natural damage within 12 seconds. It can be stacked up to 5 times on a single target. It can be used 115 times.",
     "tr": "Silaha zehir sürer. 30 dakika sürer.\nHer saldırının düşmanı zehirleme şansı %30'dur; zehir 12 saniye içinde 36 Nature hasarı verir. Tek bir hedefte en fazla 5 kez birikir. 115 kez kullanılabilir."
   },
+  "a245ba759e2ac4ec": {
+    "en": "Max rank changed from 5 to 1. Moved from tier 6 to tier 7. Effect override.",
+    "tr": "Maksimum rank 5'ten 1'e değişti. Tier 6'dan tier 7'ye taşındı. Efekt değiştirildi."
+  },
   "a27fdd0afdc4a236": {
     "en": "Creates a violent storm in the target area causing 132 (+3% of spell power) Nature damage to enemies every 1 sec, and increasing the time between attacks by 20%. Lasts 10 sec. Druid must channel to maintain the spell.",
     "tr": "Hedef alanda şiddetli bir fırtına yaratır; 10 saniye boyunca her 1 saniyede düşmanlara 132 (+büyü gücünün %3'ü) Nature hasarı verir ve saldırılar arasındaki süreyi %20 artırır. Druid büyüyü sürdürmek için kanallamalıdır."
@@ -3455,6 +3515,10 @@
     "en": "Blasts the enemy for 415 to 491 (+42.9% of spell power) Fire damage.",
     "tr": "Düşmana 415 - 491 (+büyü gücünün %42.9'u) Fire hasarı verir."
   },
+  "a41a871359d3e32c": {
+    "en": "Rank 5:Value: 204 points (Classic Era: 146 points), 45 seconds (Classic Era: 30 seconds)",
+    "tr": "Rank 5: Değer 204 puan (Classic Era: 146 puan), 45 saniye (Classic Era: 30 saniye)"
+  },
   "a4c3d8471144bffe": {
     "en": "Ignites the area surrounding the caster, causing 210 (+2.2% of spell power) Fire damage to himself and 210 (+2.2% of spell power) Fire damage to all nearby enemies every 1 sec. Lasts 15 sec.",
     "tr": "Cast edenin çevresindeki alanı tutuşturur; 15 saniye boyunca her 1 saniyede hem kendine 210 (+büyü gücünün %2.2'si) Fire hasarı hem de yakındaki tüm düşmanlara 210 (+büyü gücünün %2.2'si) Fire hasarı verir."
@@ -3470,6 +3534,10 @@
   "a534b6eaa79bb7ec": {
     "en": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage. Only one Seal can be active on the Paladin at any one time. Lasts 30 sec. Unleashing this Seal's energy will judge an enemy, instantly causing 68 to 74 (+42.9% of spell power) Holy damage, 136 to 148 (+42.9% of spell power) if the target is stunned or incapacitated.",
     "tr": "Paladin'e normal silah hasarının %70'i kadar ek Holy hasar verme şansı kazandırır. Paladin üzerinde aynı anda yalnızca bir Seal aktif olabilir. 30 saniye sürer. Bu Seal'in enerjisini salmak bir düşmanı yargılar ve anında 68 - 74 (+büyü gücünün %42.9'u) Holy hasar verir; hedef sersemlemiş veya etkisizse 136 - 148 (+büyü gücünün %42.9'u)."
+  },
+  "a55bb90ae8bf9f5c": {
+    "en": "Your non-periodic damage spell critical strikes allow 80% of your mana regeneration to continue while casting for 8 sec.",
+    "tr": "Periyodik olmayan hasar büyülerinle yaptığın kritik vuruşlar, 8 saniye boyunca cast ederken mana yenilenmenin %80'inin devam etmesini sağlar."
   },
   "a55ec11419571d18": {
     "en": "A long-range shot that deals ranged damage plus 160 and increases the range of your next 3 Shots by 10 yards for 10 sec.",
@@ -3498,6 +3566,18 @@
   "a7d6064c15a572b2": {
     "en": "Your Charge ability is now usable while in Defensive Stance.",
     "tr": "Charge yeteneği artık Defensive Stance'te de kullanılabilir."
+  },
+  "a7d8b81667cd195a": {
+    "en": "Rank 6:Value: 380 (Classic Era: 371), 402 (Classic Era: 393)",
+    "tr": "Rank 6: Değer 380 (Classic Era: 371), 402 (Classic Era: 393)"
+  },
+  "a7e5583de13f4c4d": {
+    "en": "Your jab has a 100% chance to add 2 combo points to your target.",
+    "tr": "Shank'in hedefine %100 şansla 2 Combo Point ekler."
+  },
+  "a7eb12f40078058c": {
+    "en": "Move from column 2 to column 4. Numerical adjustment: 3 points (Classic Era: 2 points).",
+    "tr": "Sütun 2'den sütun 4'e taşındı. Sayısal ayar: 3 puan (Classic Era: 2 puan)."
   },
   "a8371b8b0697ad38": {
     "en": "Summons a Tremor Totem with 5 health at the feet of the caster that shakes the ground around it, removing Fear, Charm and Sleep effects from party members within 30 yards. Lasts 5 min.",
@@ -3571,6 +3651,10 @@
     "en": "Shortens the cast time of your Turn Undead by 1.0 seconds, reduces its cooldown by 10 seconds, and also makes it effective against demons.",
     "tr": "Turn Undead cast süresini 1,0 saniye, bekleme süresini 10 saniye kısaltır ve Demon'lara karşı da etkili olmasını sağlar."
   },
+  "aa88785440ab835c": {
+    "en": "Rank 4:Value: 495 (Classic Era: 492), 524 (Classic Era: 520)",
+    "tr": "Rank 4: Değer 495 (Classic Era: 492), 524 (Classic Era: 520)"
+  },
   "aa92d54e58f1fe24": {
     "en": "Increases the damage done by your Lightning Bolt, Chain Lightning, and Earth Shock spells by 5%.",
     "tr": "Lightning Bolt, Chain Lightning ve Earth Shock büyülerinin verdiği hasarı %5 artırır."
@@ -3586,6 +3670,10 @@
   "aaca179f233c0d23": {
     "en": "Reduces the Energy cost of your Eviscerate ability by 10.",
     "tr": "Eviscerate yeteneğinin Enerji maliyetini 10 azaltır."
+  },
+  "aafdbbf3a19f7551": {
+    "en": "Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by 6% for 10 sec.",
+    "tr": "Mind Blast ve tam kanallanan Mind Flay, Dark Inspiration'ı tetikler; senin ve grubunun Spirit'ini 10 saniye boyunca %6 artırır."
   },
   "ab4a738e86135e99": {
     "en": "Increases the damage of your Serpent Sting ability by 20%, reduces the cooldown of your Viper Sting ability by 6 sec, and increases the duration of your Scorpid Sting ability by 45 sec.",
@@ -3631,6 +3719,10 @@
     "en": "Instantly strike for normal weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec.",
     "tr": "Anında normal silah hasarıyla vurur ve 12 saniye boyunca hedefe bir sonraki Lightning Bolt, Chain Lightning veya Earth Shock büyünle verdiğin hasarı %20 artırır."
   },
+  "ad223fe146267d57": {
+    "en": "Increases the energy generated by your Stabbing ability by 12 points and reduces the cooldown by 1.6 seconds.",
+    "tr": "Shank'in ürettiği Enerji'yi 12 puan artırır ve bekleme süresini 1,6 saniye kısaltır."
+  },
   "ad3a66e6b46020cf": {
     "en": "Increases your spell damage by up to 36% of your Intelligence and reduces the cast time of your Hammer of Wrath by 0.6 seconds.",
     "tr": "Büyü hasarını Intellect'inin en fazla %36'sı kadar artırır ve Hammer of Wrath cast süresini 0,6 saniye kısaltır."
@@ -3638,6 +3730,10 @@
   "ad3f1758a8d79169": {
     "en": "Increases your dodge chance by 4%, and gives you a 80% chance to gain 5 Rage each time you dodge.",
     "tr": "Savuşturma ihtimalini %4 artırır ve her savuşturduğunda %80 ihtimalle 5 Öfke kazandırır."
+  },
+  "ad78cdbef5caacbc": {
+    "en": "Classic Era is named Tactical Mastery. Maximum rating changed from 5 to 3. Value unchanged, wording changed.",
+    "tr": "Classic Era'daki adı Tactical Mastery. Maksimum rank 5'ten 3'e değişti. Değer aynı, ifade değişti."
   },
   "ad84e1b2e892391b": {
     "en": "Gives you a 10% chance to enter a Clearcasting state after casting any Fire, Frost, or Nature damage spell. The Clearcasting state reduces the mana cost of your next damage spell by 100%.",
@@ -3671,6 +3767,10 @@
     "en": "Gives you a 60% chance to generate 1 additional Rage when you deal melee damage with a weapon.",
     "tr": "Silahla yakın dövüş hasarı verdiğinde %60 şansla 1 ek Öfke üretirsin."
   },
+  "aef19045e2c75c7d": {
+    "en": "Rank 5:Value: 254 (Classic Era: 244)",
+    "tr": "Rank 5: Değer 254 (Classic Era: 244)"
+  },
   "af2db6cda2c3de7d": {
     "en": "Increases the maximum health and Mana of your Imp, Voidwalker, Succubus, Incubus, and Felhunter by 15%, and increases your maximum Mana by 15%.",
     "tr": "Imp, Voidwalker, Succubus, Incubus ve Felhunter'ının maksimum canını ve Mana'sını %15 artırır; ayrıca senin maksimum Mana'nı %15 artırır."
@@ -3687,9 +3787,9 @@
     "en": "Reduces the Mana cost of your damaging spells by 25%.",
     "tr": "Hasar veren büyülerinin mana maliyetini %25 azaltır."
   },
-  "affbe05d1a6df41c": {
-    "en": "Rank 8:Value: 160 (Classic Era: 371), 180 (Classic Era: 415)",
-    "tr": "Rank 8: Değer 160 (Classic Era: 371), 180 (Classic Era: 415)"
+  "afee0bacc1073ba5": {
+    "en": "Move from Tier 3 to Tier 4. Numerical adjustments: 4 points (Classic Era: 2 points), 8 points (Classic Era: 4 points), 12 points (Classic Era: 6 points).",
+    "tr": "Tier 3'ten tier 4'e taşındı. Sayısal ayarlar: 4 puan (Classic Era: 2 puan), 8 puan (Classic Era: 4 puan), 12 puan (Classic Era: 6 puan)."
   },
   "b01282011c62916b": {
     "en": "Gives 735 additional armor to party members within 30 yards. Players may only have one Aura on them per Paladin at any one time.",
@@ -3727,9 +3827,9 @@
     "en": "Attack and Spell Strength increased by 10%. Lasts for 15 seconds.",
     "tr": "Attack Power ve büyü gücü %10 artar. 15 saniye sürer."
   },
-  "b1fdf0d4ff74ddd1": {
-    "en": "Your Lancing ability has a 20% chance to add 2 combo points to your target.",
-    "tr": "Shank yeteneğin hedefe %20 şansla 2 combo point ekler."
+  "b29d6598691176a7": {
+    "en": "Increases the time before your Rage begins to decay after leaving combat by 4 sec.",
+    "tr": "Savaştan çıktıktan sonra Öfke'nin azalmaya başlamasından önceki süreyi 4 saniye uzatır."
   },
   "b29f4492fa3405e4": {
     "en": "Rank 10:Effect Description Override",
@@ -3746,6 +3846,10 @@
   "b2d7bf5ff2ced660": {
     "en": "Reduces the casting time of your Shadow Bolt, Immolate, and Incinerate spells by 0.5 sec and your Soul Fire spell by 2 sec.",
     "tr": "Shadow Bolt, Immolate ve Incinerate büyülerinin cast süresini 0.5 saniye, Soul Fire büyünün cast süresini 2 saniye kısaltır."
+  },
+  "b30fdb5616317315": {
+    "en": "Numerical adjustments: 33%(Classic Era: 25%), 67%(Classic Era: 50%), 100%(Classic Era: 75%).",
+    "tr": "Sayısal ayarlar: %33 (Classic Era: %25), %67 (Classic Era: %50), %100 (Classic Era: %75)."
   },
   "b361c45747354a83": {
     "en": "Moved from tier 4 to tier 3. Effect override.",
@@ -3779,6 +3883,10 @@
     "en": "An aggressive stance. Critical strike chance increased by 3% and all damage taken is increased by 10%.",
     "tr": "Saldırgan bir duruş. Kritik vuruş şansı %3 artar ve alınan tüm hasar %10 artar."
   },
+  "b4eef0dd72728d8a": {
+    "en": "Classic Era is called Enhanced Sinister Strike. Values remain unchanged, wording adjusted.",
+    "tr": "Classic Era'daki adı Improved Sinister Strike. Değerler aynı, ifade düzenlendi."
+  },
   "b527ba164ef4df7d": {
     "en": "Heals the target and their party for 679 (+23.1% of spell power) over 7 sec. Party members must be within 43.5 yds of target. The amount healed is applied quickly at first, and slows down as Wild Growth reaches its full duration.",
     "tr": "Hedefi ve grubunu 7 saniye boyunca 679 (+büyü gücünün %23.1'i) iyileştirir. Grup üyeleri hedefe 43.5 yard mesafede olmalıdır. İyileştirme başta hızlı uygulanır, Wild Growth sonuna yaklaştıkça yavaşlar."
@@ -3794,10 +3902,6 @@
   "b5f15f1f932369eb": {
     "en": "You take on the aspects of a beast, becoming untrackable and increasing Melee Attack Power by 110. Only one Aspect can be active at a time.",
     "tr": "Bir canavarın özelliklerini kuşanırsın; izlenemez olursun ve yakın dövüş Saldırı Gücünü 110 artırırsın. Aynı anda yalnızca bir Aspect etkin olabilir."
-  },
-  "b63c83fd6b2b5a7a": {
-    "en": "Move from layer 3 to layer 2. Numerical adjustment: 50%(Classic Era: 15%).",
-    "tr": "3. katmandan 2. katmana taşındı. Sayısal ayar: %50 (Classic Era: %15)."
   },
   "b6586e2081ed72f1": {
     "en": "Moved from tier 5 to tier 2. Effect override.",
@@ -3815,6 +3919,10 @@
     "en": "Instantly attacks with both weapons for 75% weapon damage plus an additional 50 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points.",
     "tr": "İki silahla anında saldırır; her silahla silah hasarının %75'i artı 50 ek hasar verir. Zehirli hedeflere hasar %20 artar. 2 combo puanı kazandırır."
   },
+  "b6d07676f91c7a7e": {
+    "en": "Numerical adjustments: 69 points (Classic Era: 68.5 points), 138 points (Classic Era: 137 points), 146 points (Classic Era: 145 points).",
+    "tr": "Sayısal ayarlar: 69 puan (Classic Era: 68,5 puan), 138 puan (Classic Era: 137 puan), 146 puan (Classic Era: 145 puan)."
+  },
   "b6e98210b36e378f": {
     "en": "Increases critical damage bonus of your Destruction spells by 80%.",
     "tr": "Destruction büyülerinin kritik hasar bonusunu %80 artırır."
@@ -3826,10 +3934,6 @@
   "b72dbd29c260f1cf": {
     "en": "Reduces the casting time of your Frostbolt and Frost Blast spells by 0.5 sec.",
     "tr": "Frostbolt ve Frost Blast büyülerinin cast süresini 0,5 saniye azaltır."
-  },
-  "b817011738b4d906": {
-    "en": "Rank 2:Value: 383 (Classic Era: 703), 479 points (Classic Era: 881 points)",
-    "tr": "Rank 2: Değer 383 (Classic Era: 703), 479 puan (Classic Era: 881 puan)"
   },
   "b86712fb884b0682": {
     "en": "Increases the damage of your Imp's Firebolt spell by 30% and the effect of its Fire Shield spell by 30%.",
@@ -3874,6 +3978,10 @@
   "b9d96f9b7754926c": {
     "en": "Classic Era is called Improved Shred. Max rank increased from 2 to 3. Moved from Tier 4 to Tier 3. Effect rewritten.",
     "tr": "Classic Era'daki adı Improved Shred. Maksimum rank 2'den 3'e çıktı. Tier 4'ten tier 3'e taşındı. Efekt yeniden yazıldı."
+  },
+  "b9daf704ad84e0e9": {
+    "en": "Bite the target, dealing 100% normal damage plus 77 and generating a high amount of threat.",
+    "tr": "Hedefi ısırır, normal hasarın %100'ü artı 77 hasar verir ve yüksek miktarda tehdit üretir."
   },
   "ba278495e7400af1": {
     "en": "Increases the critical strike chance of your Overpower ability by 50%.",
@@ -3963,10 +4071,6 @@
     "en": "Causes 350 to 412 (+100% of spell power) Arcane damage to the target.",
     "tr": "Hedefe 350 - 412 (+büyü gücünün %100'ü) Arcane hasarı verir."
   },
-  "beeac0d64ebf7235": {
-    "en": "Rank 8:Value: 280 (Classic Era: 183)",
-    "tr": "Rank 8: Değer 280 (Classic Era: 183)"
-  },
   "bf06a898e8239532": {
     "en": "Increases the critical strike chance of all your spells and attacks by 10% for 15 seconds.",
     "tr": "15 saniye boyunca tüm büyü ve saldırılarının kritik vuruş şansını %10 artırır."
@@ -4018,6 +4122,10 @@
   "c0681dee88869a87": {
     "en": "Rank 3:Value: 30 yards (Classic Era: 20 yards), 5 minutes (Classic Era: 2 minutes)",
     "tr": "Rank 3: Değer 30 yard (Classic Era: 20 yard), 5 dakika (Classic Era: 2 dakika)"
+  },
+  "c0a695324892c9bf": {
+    "en": "Immerse a weapon with poison. Lasts for 30 minutes.\nEach attack has a 20% chance to poison the enemy, increasing their casting time by 60% for 14 seconds. Can be used 225 times.",
+    "tr": "Silaha zehir sürer. 30 dakika sürer.\nHer saldırının %20 şansla düşmanı zehirleyip cast süresini 14 saniye boyunca %60 uzatma şansı vardır. 225 kez kullanılabilir."
   },
   "c0ae5f7281114235": {
     "en": "Allows you to maintain 30% mana regeneration while casting.",
@@ -4075,10 +4183,6 @@
     "en": "Rank 10:Value: 253 (Classic Era: 482), 283 points (Classic Era: 538 points)",
     "tr": "Rank 10: Değer 253 (Classic Era: 482), 283 puan (Classic Era: 538 puan)"
   },
-  "c273aef6a214c32f": {
-    "en": "Your Lancing ability has an 80% chance to add 2 combo points to your target.",
-    "tr": "Shank yeteneğin hedefe %80 şansla 2 combo point ekler."
-  },
   "c2eaa8fcffbdfe5a": {
     "en": "Increases your Parry chance by 6%.",
     "tr": "Parry şansını %6 artırır."
@@ -4091,9 +4195,9 @@
     "en": "Shortens the casting time of your Fireball, Frostfire Bolt and Arcane Wrath by 0.4 seconds.",
     "tr": "Fireball, Frostfire Bolt ve Arcane Wrath cast süresini 0,4 saniye kısaltır."
   },
-  "c36c48b2b874903b": {
-    "en": "Maximum rating changed from 5 to 3. Moved from column 3 to column 4. Numerical adjustment: 20%(Classic Era: 12%).",
-    "tr": "Maksimum rank 5'ten 3'e değişti. Sütun 3'ten sütun 4'e taşındı. Sayısal ayar: %20 (Classic Era: %12)."
+  "c37cabc0ca5fa97b": {
+    "en": "Move from column 3 to column 1. Numerical adjustments: 12%(Classic Era: 15%), 23%(Classic Era: 25%).",
+    "tr": "Sütun 3'ten sütun 1'e taşındı. Sayısal ayarlar: %12 (Classic Era: %15), %23 (Classic Era: %25)."
   },
   "c40326a93edd04f2": {
     "en": "Increases your target's armor value by 25% for 15 sec after getting a critical effect from one of your healing spells.",
@@ -4139,6 +4243,10 @@
     "en": "You gain 5% of your maximum Health and Mana over 10 sec each time you deliver the killing blow to a non-trivial enemy. Ineffective in dungeons, raids, and battlegrounds.",
     "tr": "Önemsiz olmayan bir düşmana son vuruşu her yaptığında 10 saniye boyunca maksimum can ve Mana'nın %5'ini kazanırsın. Dungeon, raid ve battleground'larda çalışmaz."
   },
+  "c6628de2c18c59f1": {
+    "en": "Immediately counters enemies, dealing 138 + 22.5% melee attack power to 168 + 22.5% melee attack power and dealing a lot of threat. Revenge can only be used after successfully blocking, dodging or parrying.",
+    "tr": "Düşmana anında karşı saldırı yapar, 138 + yakın dövüş attack power'ın %22,5'i ile 168 + yakın dövüş attack power'ın %22,5'i arasında hasar verir ve çok tehdit üretir. Revenge yalnızca başarılı bir blok, dodge ya da parry'den sonra kullanılabilir."
+  },
   "c66b21df108a992d": {
     "en": "Reduces the cast time of your Lightning Bolt, Chain Lightning, and Lava Burst spells by 0.50 sec.",
     "tr": "Lightning Bolt, Chain Lightning ve Lava Burst büyülerinin cast süresini 0.50 saniye kısaltır."
@@ -4159,6 +4267,14 @@
     "en": "Increases the initial damage of your Immolate by 20%, and your Burn has a 40% chance to stun the target and reduce movement speed by 50% for 5 seconds.",
     "tr": "Immolate'in başlangıç hasarını %20 artırır; Burn %40 ihtimalle hedefi sersemletir ve hareket hızını 5 saniye boyunca %50 azaltır."
   },
+  "c76f630f9365e504": {
+    "en": "Called Improved Wrath in Classic Era. Moved from column 1 to column 2. Effect rewritten.",
+    "tr": "Classic Era'da Improved Wrath idi. Sütun 1'den sütun 2'ye taşındı. Efekt yeniden yazıldı."
+  },
+  "c78709c062978f32": {
+    "en": "When you are in Bear Form, Cat Form, Dire Bear Form or Moonkin Form, you gain 180 additional points of base armor per level; after your defensive skills exceed five times your level, each point will provide 2.00 points of base armor. This value can be further increased by the magnification of these forms.",
+    "tr": "Bear Form, Cat Form, Dire Bear Form ya da Moonkin Form'dayken seviye başına 180 ek temel zırh kazanırsın; savunma becerin seviyenin beş katını aştıktan sonra her puanı 2,00 temel zırh verir. Bu değer formların çarpanlarıyla daha da artabilir."
+  },
   "c7a33069b80318c9": {
     "en": "Increases the damage you deal with ranged weapons by 5%.",
     "tr": "Menzilli silahlarla verdiğin hasarı %5 artırır."
@@ -4171,9 +4287,9 @@
     "en": "Teleports the caster to Orgrimmar.",
     "tr": "Cast edeni Orgrimmar'a ışınlar."
   },
-  "c8ec8ecde0ebe582": {
-    "en": "Increases your movement speed while Stealth by 5%, and reduces the cooldown of Stealth by 2 seconds.",
-    "tr": "Stealth'tayken hareket hızını %5 artırır ve Stealth bekleme süresini 2 saniye kısaltır."
+  "c810eea916e06f8d": {
+    "en": "Rank 6:Value: 107 (Classic Era: 208), 126 (Classic Era: 244)",
+    "tr": "Rank 6: Değer 107 (Classic Era: 208), 126 (Classic Era: 244)"
   },
   "c8f8c49d3666780a": {
     "en": "Increases your spell damage by up to 12% of your Intelligence and reduces the cast time of your Hammer of Wrath by 0.2 seconds.",
@@ -4183,6 +4299,10 @@
     "en": "Gives your arcane and nature spells a 28% chance to not lose cast time when you take damage.",
     "tr": "Arcane ve Nature büyülerinin, hasar aldığında cast süresini kaybetmeme şansını %28 yapar."
   },
+  "c9174e2cb67f3ce1": {
+    "en": "Your non-periodic damage spell critical strikes allow 20% of your mana regeneration to continue while casting for 8 sec.",
+    "tr": "Periyodik olmayan hasar büyülerinle yaptığın kritik vuruşlar, 8 saniye boyunca cast ederken mana yenilenmenin %20'sinin devam etmesini sağlar."
+  },
   "c95245bf268d3237": {
     "en": "Causes an explosion of holy light around the caster, causing 26 to 30 (+10.7% of spell power) Holy damage to all enemy targets within 10 yards and healing all party members within 10 yards for 50 to 57 (+10.7% of spell power). These effects cause no threat.",
     "tr": "Cast edenin çevresinde kutsal ışık patlaması yaratır; 10 yard içindeki tüm düşmanlara 26 - 30 (+büyü gücünün %10.7'si) Holy hasar verir ve 10 yard içindeki tüm grup üyelerini 50 - 57 (+büyü gücünün %10.7'si) iyileştirir. Bu etkiler tehdit üretmez."
@@ -4191,9 +4311,9 @@
     "en": "All critical strikes against you cause 10% of the damage taken to the attacker as well. The damage caused by Eye for an Eye will not exceed 50% of the Paladin's total health.",
     "tr": "Sana yapılan tüm kritik vuruşlarda, alınan hasarın %10'u saldırgana da verilir. Eye for an Eye'ın verdiği hasar Paladin'in toplam canının %50'sini geçemez."
   },
-  "c97aefb1e004e2fa": {
-    "en": "Rank 6:Value: 105 (Classic Era: 204), 123 (Classic Era: 240)",
-    "tr": "Rank 6: Değer 105 (Classic Era: 204), 123 (Classic Era: 240)"
+  "c98a62973af65405": {
+    "en": "Rank 3:Value: 474 (Classic Era: 567), 539 points (Classic Era: 645 points)",
+    "tr": "Rank 3: Değer 474 (Classic Era: 567), 539 puan (Classic Era: 645 puan)"
   },
   "c9b1d810e7439c91": {
     "en": "While tracking Beasts, Demons, Dragonkin, Elementals, Giants, Humanoids, or Undead, all damage you deal to the tracked creature type is increased by 5%.",
@@ -4207,9 +4327,13 @@
     "en": "When a melee attack deals a critical hit, it increases the melee attack speed of your next 3 attacks by 10%.",
     "tr": "Yakın dövüş saldırısı kritik vuruş yaptığında sonraki 3 saldırının yakın dövüş saldırı hızını %10 artırır."
   },
-  "ca1d118359293a89": {
-    "en": "Increases the energy generated by your Lancing ability by 12 points and reduces the cooldown by 1.6 seconds.",
-    "tr": "Shank yeteneğinin ürettiği enerjiyi 12 puan artırır ve bekleme süresini 1,6 saniye kısaltır."
+  "c9f32d76e68436f9": {
+    "en": "Value adjustment: 67%(Classic Era: 66%).",
+    "tr": "Değer ayarı: %67 (Classic Era: %66)."
+  },
+  "ca559f5cb7c4a9fe": {
+    "en": "Increases the time before your Rage begins to decay after leaving combat by 10 sec.",
+    "tr": "Savaştan çıktıktan sonra Öfke'nin azalmaya başlamasından önceki süreyi 10 saniye uzatır."
   },
   "ca73c1660fbe50a4": {
     "en": "Slows falling speed for 30 sec.",
@@ -4251,6 +4375,14 @@
     "en": "Humans can no longer learn.",
     "tr": "Human'lar artık öğrenemiyor."
   },
+  "cc6eb6c529b70b9a": {
+    "en": "Rank 7:Value: 774 (Classic Era: 828), 910 points (Classic Era: 974 points)",
+    "tr": "Rank 7: Değer 774 (Classic Era: 828), 910 puan (Classic Era: 974 puan)"
+  },
+  "cc818d3a05acf352": {
+    "en": "Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by 3% for 10 sec.",
+    "tr": "Mind Blast ve tam kanallanan Mind Flay, Dark Inspiration'ı tetikler; senin ve grubunun Spirit'ini 10 saniye boyunca %3 artırır."
+  },
   "cc939c34ee27008e": {
     "en": "Gather information about the target beast. The tooltip will display damage, health, armor, any special resistances, and diet.",
     "tr": "Hedef beast hakkında bilgi toplar. Tooltip hasarını, canını, Armor'unu, özel dirençlerini ve beslenme türünü gösterir."
@@ -4287,10 +4419,6 @@
     "en": "Increases the amount healed by your Healing Wave spell by 25%.",
     "tr": "Healing Wave büyünün iyileştirme miktarını %25 artırır."
   },
-  "cddc518f1138e8d9": {
-    "en": "Maximum rating changed from 5 to 3. Value adjustment: 6%(Classic Era: 3%).",
-    "tr": "Maksimum rank 5'ten 3'e değişti. Değer ayarı: %6 (Classic Era: %3)."
-  },
   "ce038d86769fb7dd": {
     "en": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 88 mana every 3 seconds to group members within 30 yards.",
     "tr": "Cast edenin ayağının dibine 12 saniyeliğine 5 canlı bir Mana Tide Totem çağırır; 30 yard içindeki grup üyelerine her 3 saniyede 88 mana yeniler."
@@ -4310,6 +4438,10 @@
   "ce80800dd8b0cb0e": {
     "en": "Reduces the cooldown of your Arcane Shot by 1.5 sec. Does not affect the cooldown of abilities which share a cooldown with Arcane Shot.",
     "tr": "Arcane Shot'ın bekleme süresini 1.5 saniye azaltır. Arcane Shot ile bekleme süresini paylaşan yetenekleri etkilemez."
+  },
+  "cebaee5c5b8585ca": {
+    "en": "Moved from Tier 5 to Tier 3. Value adjustment: 13%(Classic Era: 14%).",
+    "tr": "Tier 5'ten tier 3'e taşındı. Değer ayarı: %13 (Classic Era: %14)."
   },
   "cecb01dba68d3f4a": {
     "en": "Gives you a 40% chance to increase your Spirit by 100% for 15 sec after killing a non-trivial target or when an enemy afflicted by your Vampiric Embrace dies. For the duration, 50% of your Mana regeneration will continue while casting.",
@@ -4387,9 +4519,17 @@
     "en": "Your Gnome Intelligence reduces your chance of failure or backlash when using engineering devices by 20%.",
     "tr": "Gnome zekâsı, mühendislik cihazlarını kullanırken başarısızlık veya geri tepme şansını %20 azaltır."
   },
+  "d14012fa72e54e65": {
+    "en": "Moved from tier 2 to tier 4. Effect override.",
+    "tr": "Tier 2'den tier 4'e taşındı. Efekt değiştirildi."
+  },
   "d17650c3a33d5c52": {
     "en": "Increases your chance to hit with your Trap and Feign Death abilities by 10%.",
     "tr": "Tuzak ve Feign Death yeteneklerinin isabet şansını %10 artırır."
+  },
+  "d1cf9eaefce243fc": {
+    "en": "Bite the target, dealing 100% normal damage plus 26 and generating a high amount of threat.",
+    "tr": "Hedefi ısırır, normal hasarın %100'ü artı 26 hasar verir ve yüksek miktarda tehdit üretir."
   },
   "d20013df8f140f58": {
     "en": "Ignites a target that is already afflicted by your Immolate spell, dealing 251 to 313 (+42.9% of spell power) Fire damage and consuming your Immolate effect.",
@@ -4399,13 +4539,25 @@
     "en": "Instantly blasts the target for 65 to 74 (+42.9% of spell power) Shadow damage. If a non-trivial target dies within 8 sec of being hit with Shadowburn, the caster gains a Soul Shard.",
     "tr": "Hedefe anında 65 - 74 (+büyü gücünün %42.9'u) Shadow hasarı verir. Önemsiz olmayan bir hedef Shadowburn isabetinden sonraki 8 saniye içinde ölürse cast eden bir Soul Shard kazanır."
   },
+  "d26340b03087b339": {
+    "en": "Maximum rank changed from 5 to 3. Moved from column 3 to column 2. Effect override.",
+    "tr": "Maksimum rank 5'ten 3'e değişti. Sütun 3'ten sütun 2'ye taşındı. Efekt değiştirildi."
+  },
   "d2907ae1f12c453c": {
     "en": "Increases your chance to hit Holy spells by 4%, and reduces the duration of your Silence by 10%.",
     "tr": "Holy büyülerinin isabet şansını %4 artırır ve Silence etkisinin süresini %10 kısaltır."
   },
+  "d3105839f8796873": {
+    "en": "Immerse a weapon with poison. Lasts for 30 minutes.\nEach attack has a 20% chance to poison the enemy, instantly dealing 76 to 100 Nature damage. Can be used 250 times.",
+    "tr": "Silaha zehir sürer. 30 dakika sürer.\nHer saldırının %20 şansla düşmanı zehirleyip anında 76 ila 100 Nature hasarı verme şansı vardır. 250 kez kullanılabilir."
+  },
   "d33cf54c8f1e6c3b": {
     "en": "Command a hawk to dive-bomb your targeted enemy, dealing 32 (+5% of ranged attack power) Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
     "tr": "Bir şahine hedef düşmanına dalış yaptırır; 32 (+menzilli Attack Power'ın %5'i) fiziksel hasar verir ve saldırıyı 18 saniye sürdürür. Aynı anda yalnızca 2 şahin aktif olabilir. Summon Hawk, bekleme süresini Arcane Shot ile paylaşır."
+  },
+  "d369cef81fd5ba91": {
+    "en": "Rank 7:Value: 490 (Classic Era: 496), 576 points (Classic Era: 584 points)",
+    "tr": "Rank 7: Değer 490 (Classic Era: 496), 576 puan (Classic Era: 584 puan)"
   },
   "d3a6695d9318a1e2": {
     "en": "Summons a Frost Resistance Totem with 5 health at the feet of the caster for 5 min. The totem increases party and raid members' frost resistance by 60, if within 30 yards.",
@@ -4474,10 +4626,6 @@
   "d55dc70d0168bd0a": {
     "en": "Forever is classified as a Poison secondary skill (same as First Aid);Classic Era is a Thief skill",
     "tr": "Forever'da Poison ikincil yeteneği (First Aid gibi) altında; Classic Era'da Rogue yeteneğiydi"
-  },
-  "d58093dad7073926": {
-    "en": "Maximum rating changed from 5 to 2. Value adjustment: 10%(Classic Era: 4%).",
-    "tr": "Maksimum rank 5'ten 2'ye düştü. Değer ayarı: %10 (Classic Era: %4)."
   },
   "d5be05352f632ded": {
     "en": "Increases the critical strike damage bonus of your melee abilities by 20% and increases your spell healing by 25% of your Intellect.",
@@ -4559,6 +4707,10 @@
     "en": "A vicious strike that deals weapon damage plus 85 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
     "tr": "Silah hasarı artı 85 hasar veren ve hedefi yaralayarak 10 saniye boyunca tüm iyileştirmelerin etkinliğini %50 azaltan acımasız bir vuruş."
   },
+  "d9f1c2e3729e8a27": {
+    "en": "Rank 5:Value: 204 (Classic Era: 138)",
+    "tr": "Rank 5: Değer 204 (Classic Era: 138)"
+  },
   "da154f08a6de9f66": {
     "en": "Damaging melee attacks against you have a 10% chance to increase your chance to block by 20%. Lasts 10 sec or 5 blocks.",
     "tr": "Sana yapılan hasar veren yakın dövüş saldırılarının blok şansını %20 artırma şansı %10'dur. 10 saniye ya da 5 blok boyunca sürer."
@@ -4566,10 +4718,6 @@
   "da2d823967bbf5cb": {
     "en": "Increases your Defense Skill by 20.",
     "tr": "Defense becerini 20 artırır."
-  },
-  "da479f9020648255": {
-    "en": "Delays the decay of your rage after you leave combat by 8 seconds.",
-    "tr": "Savaştan çıktıktan sonra Öfke'nin azalmasını 8 saniye geciktirir."
   },
   "da58816c61aaf71f": {
     "en": "The next 1 melee attack that strikes the caster will afflict the attacker with Entangling Roots (Rank 6). Castable while shapeshifted. Lasts 45 sec.",
@@ -4619,6 +4767,10 @@
     "en": "Cleanses a friendly target, removing 1 poison effect, 1 disease effect, and 1 magic effect.",
     "tr": "Dost hedefi arındırır; 1 zehir, 1 hastalık ve 1 büyü etkisini kaldırır."
   },
+  "dbf2938b3da84e3c": {
+    "en": "Numerical adjustment: 12%(Classic Era: 15%), 23%(Classic Era: 25%).",
+    "tr": "Sayısal ayar: %12 (Classic Era: %15), %23 (Classic Era: %25)."
+  },
   "dc3c5d1aca659d60": {
     "en": "Increases your Intellect by 10%.",
     "tr": "Intellect'ini %10 artırır."
@@ -4635,17 +4787,9 @@
     "en": "Puts the enemy target in a state of meditation, incapacitating them for up to 6 sec. Any damage caused will awaken the target. Only works against Humanoids.",
     "tr": "Düşman hedefi meditasyon haline sokar ve onu en fazla 6 saniye etkisiz bırakır. Verilen herhangi bir hasar hedefi uyandırır. Yalnızca Humanoid'lere karşı çalışır."
   },
-  "dced704a89196708": {
-    "en": "Gives you a 100% chance to gain an additional 5 rage when you make critical strikes under Bear Form or Dire Bear Form. In addition, aperiodic critical strikes on skills that generate combo points under Cat Form have a 100% chance to gain an additional combo point.",
-    "tr": "Bear Form veya Dire Bear Form'dayken kritik vuruş yaptığında %100 şansla ek 5 öfke kazanırsın. Ayrıca Cat Form'dayken combo point üreten yeteneklerde periyodik olmayan kritik vuruşlar %100 şansla ek bir combo point kazandırır."
-  },
   "dd0e945eee774923": {
     "en": "A targeted party member is protected from all physical attacks for 10 sec, but during that time they cannot attack or use physical abilities. Players may only have one Blessing on them per Paladin at any one time. Applies Forbearance for 1 min. Cannot be cast while Forbearance is active.",
     "tr": "Hedef grup üyesi 10 saniye boyunca tüm fiziksel saldırılardan korunur, ancak bu sürede saldıramaz veya fiziksel yetenek kullanamaz. Bir oyuncunun üzerinde her Paladin'den aynı anda yalnızca bir Blessing olabilir. 1 dakika boyunca Forbearance uygular. Forbearance aktifken kullanılamaz."
-  },
-  "dd1bcbe5dd5960d5": {
-    "en": "Immerse a weapon with poison. Lasts for 30 minutes.\nEach attack has a 30% chance to poison the enemy, dealing 92 Nature damage over 12 seconds. Can stack up to 5 times on a single target. Can be used 180 times.",
-    "tr": "Silaha zehir sürer. 30 dakika sürer.\nHer saldırının düşmanı zehirleme şansı %30'dur; zehir 12 saniye boyunca 92 Nature hasarı verir. Tek bir hedefte en fazla 5 kez birikir. 180 kez kullanılabilir."
   },
   "dd654ec03856b75e": {
     "en": "Improves your chance to hit by 5% and reduces all threat you generate by 20%.",
@@ -4658,10 +4802,6 @@
   "de0ae3fd4d73f05a": {
     "en": "Draws on the soul of the party member to shield them, absorbing 928 damage. Lasts 30 sec. While the shield holds, spellcasting will not be interrupted by damage. Once shielded, the target cannot be shielded again for 15 sec.",
     "tr": "Grup üyesinin ruhundan güç alarak onu kalkanla korur; 928 hasar emer. 30 saniye sürer. Kalkan dayandığı sürece hasar büyü cast'ini kesmez. Kalkanlanan hedef 15 saniye boyunca tekrar kalkanlanamaz."
-  },
-  "de247d39e33667b1": {
-    "en": "Increases your movement speed while Stealth by 10%, and reduces the cooldown of Stealth by 4 seconds.",
-    "tr": "Stealth'tayken hareket hızını %10 artırır ve Stealth bekleme süresini 4 saniye kısaltır."
   },
   "de524fe7cf8cb9ca": {
     "en": "Applies Light's Vigil to the target for 30 sec. Your next Holy Shock cast on them triggers no cooldown and causes enemy targets to suffer 175 to 189 (+42.9% of spell power) Holy damage and refund 75% of Light's Vigil's Mana cost, or allied targets to heal their party for 325 to 344 (+14.3% of spell power). You may only have one Light's Vigil active per party.",
@@ -4686,6 +4826,10 @@
   "dec4e53777d625ee": {
     "en": "Increases damage done by your melee abilities on Bleeding targets by 10%.",
     "tr": "Kanayan hedeflere yakın dövüş yeteneklerinle verdiğin hasarı %10 artırır."
+  },
+  "dec60781519f8679": {
+    "en": "Rank 8:Value: 167 (Classic Era: 384), 186 points (Classic Era: 428 points)",
+    "tr": "Rank 8: Değer 167 (Classic Era: 384), 186 puan (Classic Era: 428 puan)"
   },
   "df1c3869db7007fc": {
     "en": "Gives your Concussive Shot a 20% chance to stun the target for 3 sec.",
@@ -4715,9 +4859,9 @@
     "en": "Gives your melee weapon attacks a benefit depending on the weapon. Axe/Polearm: Increases your critical strike chance by 5%. Mace/Staff: Your attacks ignore 15% of your target's armor. Sword: Your successful melee attacks have a 5% chance to trigger an extra attack on the target.",
     "tr": "Yakın dövüş silah saldırılarına silaha göre bir avantaj verir. Axe/Polearm: kritik vuruş şansını %5 artırır. Mace/Staff: saldırıların hedefin Armor'unun %15'ini yok sayar. Sword: başarılı yakın dövüş saldırılarının hedefe ek bir saldırı tetikleme şansı %5'tir."
   },
-  "e0325aff9717e10c": {
-    "en": "Increases the energy generated by your Lancing ability by 3 points and reduces the cooldown by 0.4 seconds.",
-    "tr": "Shank yeteneğinin ürettiği enerjiyi 3 puan artırır ve bekleme süresini 0,4 saniye kısaltır."
+  "e049994c7ac771dd": {
+    "en": "Rank 4:Value: 72 (Classic Era: 73), 79 points (Classic Era: 81 points)",
+    "tr": "Rank 4: Değer 72 (Classic Era: 73), 79 puan (Classic Era: 81 puan)"
   },
   "e07dec0499c8e5f0": {
     "en": "Moved from Tier 5 to Tier 2. Values unchanged, wording adjusted.",
@@ -4730,10 +4874,6 @@
   "e0ad91ed2dfff66a": {
     "en": "Increases the damage done or health drained by your Drain Life, Drain Soul, and Wrack spells by 12% per each of your other Affliction effects active on the target, up to a maximum increase of 36%.",
     "tr": "Hedefteki diğer her Affliction etkin başına Drain Life, Drain Soul ve Wrack büyülerinin verdiği hasarı veya emdiği canı %12 artırır; en fazla %36."
-  },
-  "e0b7aff56ddc76f5": {
-    "en": "Increases the energy cost of Be Poisoned To by 5 points.",
-    "tr": "Poised yeteneğinin enerji maliyeti indirimini 5 puan artırır."
   },
   "e0ea202d70daf806": {
     "en": "Increases the duration of your Shadow Word: Pain spell by 6 sec.",
@@ -4843,6 +4983,10 @@
     "en": "A word of darkness that causes 762 (+120% of spell power) Shadow damage over 18 sec.",
     "tr": "Karanlık bir sözle 18 saniye boyunca 762 (+büyü gücünün %120'si) Shadow hasarı verir."
   },
+  "e3ff438f601ca033": {
+    "en": "Rank 9:Value: 477 (Classic Era: 508), 503 points (Classic Era: 536 points)",
+    "tr": "Rank 9: Değer 477 (Classic Era: 508), 503 puan (Classic Era: 536 puan)"
+  },
   "e407f8b276a7e3f6": {
     "en": "Gives your Flash of Light, Holy Light and Light's Vigil a 70% chance to take damage without losing cast time.",
     "tr": "Flash of Light, Holy Light ve Light's Vigil büyülerine, hasar alırken cast süresini kaybetmeme şansını %70 verir."
@@ -4850,6 +4994,10 @@
   "e42e834524a3bf7d": {
     "en": "Increases your chance to Block attacks with your shield by 3% and grants you a 60% chance to generate 5 Rage when you Block.",
     "tr": "Kalkanınla saldırıları Block etme ihtimalini %3 artırır ve Block yaptığında %60 ihtimalle 5 Öfke kazandırır."
+  },
+  "e454b032197eef2d": {
+    "en": "Your jab has an 80% chance to add 2 combo points to your target.",
+    "tr": "Shank'in hedefine %80 şansla 2 Combo Point ekler."
   },
   "e46fefa859547ccb": {
     "en": "The caster is surrounded by shadows. When a spell, melee or ranged attack hits the caster, the attacker will be struck for 96 (+26.7% of spell power) Shadow damage. Attackers can only be damaged once every few seconds. This damage causes no threat. 3 charges. Lasts 10 min.",
@@ -4907,6 +5055,10 @@
     "en": "Generates 1 Rage every 3 sec while in combat, and reduces Rage loss while out of combat by 30%.",
     "tr": "Savaştayken her 3 saniyede 1 Öfke üretir ve savaş dışında Öfke kaybını %30 azaltır."
   },
+  "e632ab720cc33e74": {
+    "en": "Maximum level changed from 3 to 2. Moved from Tier 4 to Tier 2. Value adjustments: 10%(Classic Era: 6%), 20%(Classic Era: 13%).",
+    "tr": "Maksimum rank 3'ten 2'ye değişti. Tier 4'ten tier 2'ye taşındı. Değer ayarları: %10 (Classic Era: %6), %20 (Classic Era: %13)."
+  },
   "e646fc1aa0d8aa0e": {
     "en": "Increases the Rage generated by your Charge ability by 6.",
     "tr": "Charge yeteneğinin ürettiği Öfkeyi 6 artırır."
@@ -4915,9 +5067,9 @@
     "en": "Rank 4:Value: 113 points (Classic Era: 75 points), 225 points (Classic Era: 150 points)",
     "tr": "Rank 4: Değer 113 puan (Classic Era: 75 puan), 225 puan (Classic Era: 150 puan)"
   },
-  "e6d6a7898a4ba3af": {
-    "en": "Max level changed from 5 to 3. Moved from tier 1 to tier 2. Value adjustment: 10%(Classic Era: 3%).",
-    "tr": "Maksimum seviye 5'ten 3'e değişti. Tier 1'den tier 2'ye taşındı. Değer ayarı: %10 (Classic Era: %3)."
+  "e68262518c4306d7": {
+    "en": "Max rank changed from 5 to 2. Moved from rage tree to weapon tree. Moved from tier 5 to tier 6. Effect rewritten.",
+    "tr": "Maksimum rank 5'ten 2'ye değişti. Fury ağacından Arms ağacına taşındı. Tier 5'ten tier 6'ya taşındı. Efekt yeniden yazıldı."
   },
   "e6ed583a985ab0cd": {
     "en": "Shows the location of all nearby humanoids on the minimap. Only one form of tracking can be active at a time.",
@@ -4930,6 +5082,10 @@
   "e77af078366b15ec": {
     "en": "Attempts to drain the power of a nearby magic net energy line, increasing your health and mana regeneration by 50% for 15 seconds. If there is a magic net energy line nearby, you gain resonance for 1 hour, increasing the effect of this ability by 100% during that time.",
     "tr": "Yakındaki bir sihir ağı enerji hattının gücünü çekmeye çalışır; 15 saniye boyunca can ve mana yenilenmeni %50 artırır. Yakında bir enerji hattı varsa 1 saat süren bir rezonans kazanırsın ve bu sürede yeteneğin etkisi %100 artar."
+  },
+  "e77f58bf36500a4a": {
+    "en": "Rank 6:Value: 239 (Classic Era: 249), 258 points (Classic Era: 269 points)",
+    "tr": "Rank 6: Değer 239 (Classic Era: 249), 258 puan (Classic Era: 269 puan)"
   },
   "e7a41dbb330c6dca": {
     "en": "Increases the Dodge bonus of your Aspect of the Monkey by 6%. Additionally, your pet gains 50% of the effect of your Aspect of the Monkey ability.",
@@ -4950,6 +5106,10 @@
   "e8a76a7260fecfbc": {
     "en": "Increases the effect of your Mana Spring Totem by 25% and increases the effect of your Healing Stream Totem by 50%.",
     "tr": "Mana Spring Totem'in etkisini %25, Healing Stream Totem'in etkisini %50 artırır."
+  },
+  "e8ab0a199b682ba0": {
+    "en": "Value adjustment: 20%(Classic Era: 10%).",
+    "tr": "Değer ayarı: %20 (Classic Era: %10)."
   },
   "e8c48030dbee5b99": {
     "en": "Max rank changed from 1 to 5. Moved from tier 5 to tier 6. Effect override.",
@@ -4979,6 +5139,10 @@
     "en": "Rank 5:No change in values, no change in description wording",
     "tr": "Rank 5: Değerlerde ve açıklama metninde değişiklik yok"
   },
+  "ea28e08bd85c51cc": {
+    "en": "Rank 7:Value: 417 (Classic Era: 446), 489 points (Classic Era: 524 points)",
+    "tr": "Rank 7: Değer 417 (Classic Era: 446), 489 puan (Classic Era: 524 puan)"
+  },
   "ea3d82800735f0f5": {
     "en": "Bless friendly targets, increasing all stats by 10% for 1 hour. Each paladin can only bestow one blessing on a target at a time. Blessings of the same type cannot overlap.",
     "tr": "Dost hedefleri kutsar; 1 saat boyunca tüm özelliklerini %10 artırır. Her Paladin bir hedefe aynı anda yalnızca bir Blessing verebilir. Aynı türden Blessing'ler üst üste binmez."
@@ -4987,9 +5151,9 @@
     "en": "Your Smite and Penance spells deal 8% more damage to targets affected by your Holy Fire or Shadow Word: Pain.",
     "tr": "Smite ve Penance büyülerin, Holy Fire veya Shadow Word: Pain'in etkisindeki hedeflere %8 daha fazla hasar verir."
   },
-  "eacaff1228a1f6f6": {
-    "en": "Increases the damage dealt by your Fire Nova by 20%, reduces the cooldown by 4 seconds, and increases the duration of your Magma Totem by 20 seconds.",
-    "tr": "Fire Nova'nın verdiği hasarı %20 artırır, bekleme süresini 4 saniye azaltır ve Magma Totem'in süresini 20 saniye uzatır."
+  "eaa1121a5a8ae9dc": {
+    "en": "Move from column 4 to column 3. Numerical adjustments: 17%(Classic Era: 5%), 33%(Classic Era: 10%), 50%(Classic Era: 15%).",
+    "tr": "Sütun 4'ten sütun 3'e taşındı. Sayısal ayarlar: %17 (Classic Era: %5), %33 (Classic Era: %10), %50 (Classic Era: %15)."
   },
   "eafd053fc8791b88": {
     "en": "Gives your Fire spells a 70% chance to not lose casting time when you take damage and reduces the threat caused by your Fire spells by 30%.",
@@ -4999,6 +5163,18 @@
     "en": "The priest becomes surrounded with anti-magic energy. Any successful spell cast against the priest will burn 105 of the attacker's Mana, causing 1 Shadow damage for each point of Mana burned. Lasts 15 sec.",
     "tr": "Priest'i anti-büyü enerjisi sarar. Priest'e karşı başarılı olan her büyü, saldırganın 105 manasını yakar ve yakılan her mana puanı için 1 Shadow hasarı verir. 15 saniye sürer."
   },
+  "eb27299fbd0ff1fe": {
+    "en": "Numerical adjustments: 6%(Classic Era: 10%), 12%(Classic Era: 15%), 18%(Classic Era: 20%).",
+    "tr": "Sayısal ayarlar: %6 (Classic Era: %10), %12 (Classic Era: %15), %18 (Classic Era: %20)."
+  },
+  "eb2b2b69deb1e8e4": {
+    "en": "Max rank changed from 5 to 3. Moved from tier 6 to tier 5. Effect override.",
+    "tr": "Maksimum rank 5'ten 3'e değişti. Tier 6'dan tier 5'e taşındı. Efekt değiştirildi."
+  },
+  "eb3399d6cecefff3": {
+    "en": "Increases your chance to hit with off-hand attacks by 4%.",
+    "tr": "Off-hand saldırılarının isabet şansını %4 artırır."
+  },
   "eb7ea2093fb327d0": {
     "en": "Burns the enemy for 129 to 150 (+15% of spell power) Arcane damage and then an additional 240 (+52% of spell power) Arcane damage over 12 sec.",
     "tr": "Düşmanı 129 - 150 (+büyü gücünün %15'i) Arcane hasarıyla yakar, ardından 12 saniye boyunca ek 240 (+büyü gücünün %52'si) Arcane hasarı verir."
@@ -5006,6 +5182,10 @@
   "ebb55ee33ac916dd": {
     "en": "Increases the chance to apply Poisons to your target by 10%, and gives Poison applications a 50% chance to not consume a charge.",
     "tr": "Hedefine Poison uygulama şansını %10 artırır ve Poison uygulamalarının şarj tüketmeme şansı %50 olur."
+  },
+  "ebc545ead4bab41d": {
+    "en": "Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by 15% for 10 sec.",
+    "tr": "Mind Blast ve tam kanallanan Mind Flay, Dark Inspiration'ı tetikler; senin ve grubunun Spirit'ini 10 saniye boyunca %15 artırır."
   },
   "ebe6690957e55840": {
     "en": "Classic Era is called Trap Mastery. Value unchanged, wording adjusted.",
@@ -5031,9 +5211,21 @@
     "en": "The paladin sacrifices himself to remove the targeted party member from harms way. Enemies will stop attacking the protected party member, who will be immune to all harmful attacks but cannot take any action for 3 min.",
     "tr": "Paladin kendini feda ederek hedef grup üyesini tehlikeden uzaklaştırır. Düşmanlar korunan üyeye saldırmayı bırakır; üye tüm zararlı saldırılara bağışık olur ama 3 dakika boyunca hiçbir eylem yapamaz."
   },
+  "ec7b0211924c4624": {
+    "en": "Immerse a weapon with poison. Lasts for 30 minutes.\nEach attack has a 30% chance to poison the enemy, dealing 72 Nature damage over 12 seconds. Can stack up to 5 times on a single target. Can be used 240 times.",
+    "tr": "Silaha zehir sürer. 30 dakika sürer.\nHer saldırının %30 şansla düşmanı zehirleyip 12 saniye boyunca 72 Nature hasarı verme şansı vardır. Tek bir hedefte en fazla 5 kez birikir. 240 kez kullanılabilir."
+  },
   "ec7cdf287babd182": {
     "en": "Moved from tier 1 to tier 2. Effect override.",
     "tr": "Tier 1'den tier 2'ye taşındı. Efekt değiştirildi."
+  },
+  "ecbc832d35ebd26c": {
+    "en": "Rank 3:Value: 210 (Classic Era: 212)",
+    "tr": "Rank 3: Değer 210 (Classic Era: 212)"
+  },
+  "ece5891f1177e9ef": {
+    "en": "Classic Era is called Lightning Mastery. Max level changed from 5 to 3. Moved from tier 6 to tier 2. Effect rewritten.",
+    "tr": "Classic Era'daki adı Lightning Mastery. Maksimum rank 5'ten 3'e değişti. Tier 6'dan tier 2'ye taşındı. Efekt yeniden yazıldı."
   },
   "ecf7e02781a61712": {
     "en": "Shortens stun duration by 20%.",
@@ -5103,13 +5295,9 @@
     "en": "Command your pet to Stun the target for 3 sec on its next successful attack, which also gains 100% increased critical strike chance. Generates high threat.",
     "tr": "Pet'ine bir sonraki başarılı saldırısında hedefi 3 saniye sersemletmesini emreder; bu saldırının kritik vuruş şansı %100 artar. Yüksek tehdit üretir."
   },
-  "eeaf4deb72a613e5": {
-    "en": "Move from column 2 to column 4.",
-    "tr": "Sütun 2'den sütun 4'e taşındı."
-  },
-  "eeb8a0119edb6121": {
-    "en": "Your Mind Blast and Fully Guided Mind Flay trigger Dark Enlightenment, increasing your and party members 'spirits by 12% for 10 seconds.",
-    "tr": "Mind Blast ve Fully Guided Mind Flay, Dark Enlightenment'ı tetikler; senin ve grup üyelerinin Spirit'ini 10 saniye boyunca %12 artırır."
+  "eeb7aae25f4d96d7": {
+    "en": "Gives you a 50% chance to gain an additional 5 Rage any time you get a critical strike while in Bear Form or Dire Bear Form. In addition, your non-periodic critical strikes from Cat Form abilities that generate Combo Points have a 50% chance to add an additional Combo Point.",
+    "tr": "Bear Form ya da Dire Bear Form'dayken her kritik vuruşta %50 şansla 5 ek Öfke kazanırsın. Ayrıca Cat Form'da Combo Point üreten yeteneklerle yaptığın periyodik olmayan kritik vuruşlar %50 şansla ek bir Combo Point ekler."
   },
   "eecee30560a2ca94": {
     "en": "Gives your arcane and nature spells a 14% chance to not lose cast time when you take damage.",
@@ -5139,17 +5327,9 @@
     "en": "Increases the initial damage of your Immolate by 30%, and your Burn has a 60% chance to stun the target and reduce movement speed by 50% for 5 seconds.",
     "tr": "Immolate'in başlangıç hasarını %30 artırır; Burn %60 ihtimalle hedefi sersemletir ve hareket hızını 5 saniye boyunca %50 azaltır."
   },
-  "f06029288530f0d2": {
-    "en": "Rank 7:Value: 163 (Classic Era: 233), 193 points (Classic Era: 275 points)",
-    "tr": "Rank 7: Değer 163 (Classic Era: 233), 193 puan (Classic Era: 275 puan)"
-  },
-  "f12dd2410636ad15": {
-    "en": "Rank 6:Value: 286 (Classic Era: 343), 320 points (Classic Era: 383 points)",
-    "tr": "Rank 6: Değer 286 (Classic Era: 343), 320 puan (Classic Era: 383 puan)"
-  },
-  "f1bcbb22b65579fd": {
-    "en": "Your Rage, Berserker Rage, Blood Fury, Death Wish, and Bloodlust abilities restore 0.5% of your maximum health for your next 3 melee attacks.",
-    "tr": "Rage, Berserker Rage, Blood Fury, Death Wish ve Bloodlust yeteneklerin, sonraki 3 yakın dövüş saldırın için azami canının %0.5'ini geri kazandırır."
+  "f112ee76d9eb5700": {
+    "en": "Rank 4:Value: 634 (Classic Era: 734), 713 points (Classic Era: 826 points)",
+    "tr": "Rank 4: Değer 634 (Classic Era: 734), 713 puan (Classic Era: 826 puan)"
   },
   "f1cb51ad99d1a995": {
     "en": "Reduces the casting time of your Imp, Voidwalker, Succubus, Incubus, and Felhunter Summoning spells by 4 sec and the Mana cost by 40%.",
@@ -5175,10 +5355,6 @@
     "en": "Increases the damage done by your pets and hawks by 15%.",
     "tr": "Pet'lerinin ve şahinlerinin verdiği hasarı %15 artırır."
   },
-  "f27a33b1d68b7235": {
-    "en": "Your Mind Blast and Fully Guided Mind Flay trigger Dark Enlightenment, increasing your and party members 'Spirit by 6% for 10 seconds.",
-    "tr": "Mind Blast ve Fully Guided Mind Flay, Dark Enlightenment'ı tetikler; senin ve grup üyelerinin Spirit'ini 10 saniye boyunca %6 artırır."
-  },
   "f2f5c4f9ca2cff3d": {
     "en": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 453 to 533 (+12.9% of spell power) Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
     "tr": "Cast edenden dışarıya bir alev dalgası yayılır; patlamaya yakalanan tüm düşmanlara 453 - 533 (+büyü gücünün %12.9'u) Fire hasarı verir ve 6 saniye boyunca hareket hızlarını %50 azaltarak sersemletir (Dazed)."
@@ -5187,13 +5363,9 @@
     "en": "Increases your Attack Power by an amount equal to 100% of your Intellect.",
     "tr": "Attack Power'ını Intellect'inin %100'ü kadar artırır."
   },
-  "f39a40b38f8ea03e": {
-    "en": "Fireball, Frostfire Bolt, Fire Blast, and Scorch aperiodic critical strikes reduce the cast time of your next Pyroblast cast in 20 seconds by 25%, stacking up to 3 times. Fire Blast also stacks the effect an additional layer for each damage it deals.",
-    "tr": "Fireball, Frostfire Bolt, Fire Blast ve Scorch'un periyodik olmayan kritik vuruşları, 20 saniye içindeki bir sonraki Pyroblast cast süresini %25 azaltır, en fazla 3 kez birikir. Fire Blast ayrıca verdiği her hasar için etkiye ek bir katman ekler."
-  },
-  "f3bd266baa0b3624": {
-    "en": "Immediately counters enemies, dealing 138 + 22.5% melee attack power to 168 + 22.5% melee attack power damage, and dealing a lot of threat. Revenge can only be used after a successful block, dodge, or parry.",
-    "tr": "Düşmana anında karşılık vererek 138 + yakın dövüş attack power'ın %22,5'i ile 168 + yakın dövüş attack power'ın %22,5'i arasında hasar verir ve çok tehdit yaratır. Revenge yalnızca başarılı bir blok, savuşturma ya da parry sonrası kullanılabilir."
+  "f49dda45550446bf": {
+    "en": "Value adjustment: 17%(Classic Era: 16%).",
+    "tr": "Değer ayarı: %17 (Classic Era: %16)."
   },
   "f4be4db0e5c020c0": {
     "en": "Increase the critical strike chance of your Fire Blast, Ice Lance, Arcane Blast and Scorch by 10%.",
@@ -5206,6 +5378,10 @@
   "f4d1915903d035de": {
     "en": "Increases the amount of damage reduced by your Stoneskin Totem and Windwall Totem by 20% and reduces the cooldown of your Grounding Totem by 2 sec.",
     "tr": "Stoneskin Totem ve Windwall Totem'in azalttığı hasar miktarını %20 artırır ve Grounding Totem'in bekleme süresini 2 saniye azaltır."
+  },
+  "f4f1077a6c8abb66": {
+    "en": "Increases the energy generated by your Stabbing ability by 9 points and reduces the cooldown by 1.2 seconds.",
+    "tr": "Shank'in ürettiği Enerji'yi 9 puan artırır ve bekleme süresini 1,2 saniye kısaltır."
   },
   "f5386d60f5269032": {
     "en": "A mocking attack that causes 93 damage, a moderate amount of threat and forces the target to focus attacks on you for 6 sec.",
@@ -5235,17 +5411,9 @@
     "en": "Increases the effect of your Rejuvenation spell by 15%.",
     "tr": "Rejuvenation büyünün etkisini %15 artırır."
   },
-  "f65947306439284e": {
-    "en": "Rank 3:Value: 458 (Classic Era: 551), 522 points (Classic Era: 629 points)",
-    "tr": "Rank 3: Değer 458 (Classic Era: 551), 522 puan (Classic Era: 629 puan)"
-  },
   "f69cfd219f64ed3f": {
     "en": "Power infuses all party and raid members, increasing their Shadow resistance by 60 for 20 min.",
     "tr": "Tüm grup ve raid üyelerine güç aşılar; 20 dakika boyunca Shadow dirençlerini 60 artırır."
-  },
-  "f69e1680db8fe05c": {
-    "en": "Increases your movement speed while Stealth by 15%, and reduces the cooldown of Stealth by 6 seconds.",
-    "tr": "Stealth'tayken hareket hızını %15 artırır ve Stealth bekleme süresini 6 saniye kısaltır."
   },
   "f6f9f908995d156f": {
     "en": "In a whirlwind of steel you attack up to 4 enemies within 8 yards, causing weapon damage from both melee weapons to each enemy.",
@@ -5258,6 +5426,10 @@
   "f745f893827ca82f": {
     "en": "The hunter takes on the aspects of a monkey, increasing chance to dodge by 8%. Only one Aspect can be active at a time.",
     "tr": "Hunter bir maymunun özelliklerini alır ve kaçınma şansı %8 artar. Aynı anda yalnızca bir Aspect aktif olabilir."
+  },
+  "f781d9e343f17333": {
+    "en": "Reduces the movement speed penalty of Stealth by 10% and reduces the cooldown of Stealth by 4 seconds.",
+    "tr": "Stealth'in hareket hızı cezasını %10 azaltır ve Stealth'in bekleme süresini 4 saniye kısaltır."
   },
   "f7a2fa70faf4e090": {
     "en": "Allows dwarves to sense the location of nearby treasures and display them on minimaps, sometimes gaining more treasures. Lasts $d.",
@@ -5315,10 +5487,6 @@
     "en": "Your finishing skill has a 12% chance to recover 25 energy for each combo point it consumes.",
     "tr": "Bitirici yeteneğin harcadığı her combo point için %12 şansla 25 Enerji geri verir."
   },
-  "fa2231e7a3f699ff": {
-    "en": "Immerse a weapon with poison. Lasts for 30 minutes.\nEach attack has a 20% chance of poisoning the enemy, extending the casting time by 60%, lasting for 14 seconds. Can be used 150 times.",
-    "tr": "Silaha zehir sürer. 30 dakika sürer.\nHer saldırının düşmanı zehirleme şansı %20'dir; düşmanın cast süresi 14 saniye boyunca %60 uzar. 150 kez kullanılabilir."
-  },
   "fa239cfedf151cf4": {
     "en": "Classic Era is called Enhanced Arcane Explosion. Values remain unchanged, wording adjusted.",
     "tr": "Classic Era'daki adı Improved Arcane Explosion. Değerler aynı, metin düzenlendi."
@@ -5347,6 +5515,10 @@
     "en": "Increases the damage dealt by your Bite ability by 13%, and increases the damage and storage rate of Death Mark by 13%.",
     "tr": "Eviscerate hasarını %13 artırır; Death Mark'ın hasarını ve depolama oranını %13 artırır."
   },
+  "fb94a7cd0c172b7e": {
+    "en": "Rank 4:Cost: 495 mana (Classic Era: 605 mana)",
+    "tr": "Rank 4: Maliyet 495 mana (Classic Era: 605 mana)"
+  },
   "fbd84a06956477b4": {
     "en": "Increases the threat generated by Holy Strike by 30%. Holy Strike also reduces damage taken by 6% for 6 seconds while Righteous Fury is active.",
     "tr": "Holy Strike'ın yarattığı tehdidi %30 artırır. Righteous Fury aktifken Holy Strike ayrıca 6 saniye boyunca aldığın hasarı %6 azaltır."
@@ -5359,10 +5531,6 @@
     "en": "Gives you a 100% chance to increase your Spirit by 100% for 15 sec after killing a non-trivial target or when an enemy afflicted by your Vampiric Embrace dies. For the duration, 50% of your Mana regeneration will continue while casting.",
     "tr": "Önemsiz olmayan bir hedefi öldürdükten sonra ya da Vampiric Embrace etkisindeki bir düşman öldüğünde %100 şansla 15 saniye boyunca Spirit'ini %100 artırır. Bu süre boyunca cast ederken mana yenilenmenin %50'si devam eder."
   },
-  "fc163a42b9339acb": {
-    "en": "Increases the energy generated by your Lancing ability by 15 points and reduces the cooldown by 2.0 seconds.",
-    "tr": "Shank yeteneğinin ürettiği enerjiyi 15 puan artırır ve bekleme süresini 2,0 saniye kısaltır."
-  },
   "fc2f93b9df17f511": {
     "en": "Automatically shoots the target until cancelled.",
     "tr": "İptal edilene kadar hedefe otomatik olarak ateş eder."
@@ -5374,6 +5542,10 @@
   "fc56d112270fc6ba": {
     "en": "Increases your spell damage by up to 24% of your Intelligence and reduces the cast time of your Hammer of Wrath by 0.4 seconds.",
     "tr": "Büyü hasarını Intellect'inin en fazla %24'ü kadar artırır ve Hammer of Wrath cast süresini 0,4 saniye kısaltır."
+  },
+  "fc74db21d9db54eb": {
+    "en": "Increases the energy generated by your Stabbing ability by 3 and reduces the cooldown by 0.4 seconds.",
+    "tr": "Shank'in ürettiği Enerji'yi 3 artırır ve bekleme süresini 0,4 saniye kısaltır."
   },
   "fc75402d26605ed3": {
     "en": "Your Scorch spell has a 100% chance to cause your target to be vulnerable to Fire damage. This vulnerability increases all Fire damage you deal to your target by 3% and lasts 30 sec, stacking up to 5 times.",
@@ -5427,10 +5599,6 @@
     "en": "Increases the critical strike damage bonus of your Arcane and Nature spells by 100%.",
     "tr": "Arcane ve Nature büyülerinin kritik vuruş hasar bonusunu %100 artırır."
   },
-  "fe65542d042a4a70": {
-    "en": "When in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 1 additional base armor point per level; each defense point that exceeds your level five times also provides 0.67 base armor points. This number is further multiplied by these forms.",
-    "tr": "Ayı Formu, Kedi Formu, Dire Bear Formu veya Moonkin Formu'ndayken seviye başına 1 ek temel zırh puanı kazanırsın; seviyeni aşan her savunma puanı ayrıca beş kez 0.67 temel zırh puanı sağlar. Bu değer bu formlar tarafından ayrıca çarpılır."
-  },
   "feaef7586dfd7972": {
     "en": "Launches a bolt of frost at the enemy, causing 457 to 493 (+81.4% of spell power) Frost damage and slowing movement speed by 40% for 9 sec.",
     "tr": "Düşmana bir buz oku fırlatır; 457 - 493 (+büyü gücünün %81.4'ü) Frost hasarı verir ve 9 saniye boyunca hareket hızını %40 yavaşlatır."
@@ -5438,10 +5606,6 @@
   "fec6b9c0821e2576": {
     "en": "Increases the periodic damage and healing done by your spells and abilities by 5%.",
     "tr": "Büyü ve yeteneklerinin periyodik hasarını ve iyileştirmesini %5 artırır."
-  },
-  "fedf343645cb96d3": {
-    "en": "Rank 6:Values: 243 (Classic Era: 270), 396 (Classic Era: 438), 549 (Classic Era: 606), 702 (Classic Era: 774)",
-    "tr": "Rank 6: Değerler 243 (Classic Era: 270), 396 (Classic Era: 438), 549 (Classic Era: 606), 702 (Classic Era: 774)"
   },
   "fee74d8f8ef64821": {
     "en": "Reduces the cooldown of your Psychic Scream spell by 4 sec.",
